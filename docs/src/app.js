@@ -1,15 +1,23 @@
-import {catalog,loadModel,address,specimen} from './animal.js';
-import {stage} from './stage.js';
+import {catalog,address,specimen,featured,modelFile} from './assets.js';
 import {icon,number,bytes,categories,showDetails,keywords,title,hash,selectedModel} from './ui.js';
 
 const $=selector=>document.querySelector(selector);
 const $$=selector=>document.querySelectorAll(selector);
-const first=['monarch','garden-snail','japanese-jewel-beetle','corn-snake','cross-orbweaver',
-  'chinese-mantis','indian-star-tortoise','honeybee','european-stag-beetle','japanese-carpenter-ant',
-  'bark-scorpion','leopard-slug','house-centipede','pill-woodlouse','peacock','bumblebee'];
 const canvas=$('canvas');
 let viewer;
-try {viewer=stage(canvas);} catch {canvas.hidden=true;}
+async function prepareGraphics() {
+  // Reserve the context with stage.js's settings. Three.js reuses it on this
+  // canvas. A still-only browser can skip the model request entirely.
+  const context=canvas.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true});
+  if(!context) throw Error('WebGL 2 unavailable');
+  const [{stage},{parseModel}]=await Promise.all([import('./stage.js'),import('./animal.js')]);
+  viewer=stage(canvas);
+  resize();
+  return parseModel;
+}
+// Fetch the selected file as soon as the catalog arrives, in parallel with Three.js.
+const graphics=prepareGraphics();
+graphics.catch(()=>{canvas.hidden=true;});
 let selected,level=0,rows=[],filtered=[],active,request,wire=false,alpha=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 let time=0,rate=1,previous=performance.now(),timer;
 function tell(text) {
@@ -76,7 +84,7 @@ function filter() {
     const item=document.createElement('button');
     item.className='item';
     item.dataset.id=r.id;
-    item.innerHTML='<img width="74" height="54" alt="" loading="lazy"><span><strong></strong><i></i></span>';
+    item.innerHTML='<img width="74" height="54" alt="" loading="lazy" fetchpriority="low"><span><strong></strong><i></i></span>';
     item.firstChild.src='cards/'+r.id+'.webp';
     item.querySelector('strong').textContent=r.name;
     item.querySelector('i').textContent=r.scientific||r.categories.join(' / ');
@@ -105,7 +113,7 @@ async function choose(base,l,variant='adult',write=true) {
   if(!base) return;
   const row=specimen(base,variant);
   const same=selected?.id===row.id && selected.variant===row.variant;
-  if(same && l===level && viewer?.model?.info===selected && viewer.model.level===l) return;
+  if(same && l===level && (request || viewer?.model?.info===selected)) return;
   selected=row;level=l;
   if(!same) time=0;
   const fragment=hash(row,l);
@@ -132,13 +140,24 @@ async function choose(base,l,variant='adult',write=true) {
   if(!same) showMotion(null);
   $('#fallback').hidden=true;
   $('#loading').hidden=false;
-  $('#loading').textContent='Loading model…';
+  $('#loading span').textContent='Loading model…';
+  $('#preview').hidden=true;
+  $('#preview').removeAttribute('src');
   if(!same) canvas.style.visibility='hidden';
   request?.abort();
   const task=request=new AbortController();
+  // Leave a live model in place for detail switches. Only request the small
+  // three-view sheet when an otherwise empty canvas is taking time to fill.
+  const preview=setTimeout(()=>{
+    if(task.signal.aborted || canvas.style.visibility!=='hidden') return;
+    $('#preview').src=$('#sheet').href;
+    $('#preview').hidden=false;
+  },250);
   try {
-    if(!viewer) throw Error('WebGL 2 unavailable');
-    const model=await loadModel(row,l,task.signal);
+    if(canvas.hidden) throw Error('WebGL 2 unavailable');
+    const [parse,file]=await Promise.all([graphics,modelFile(row,l,task.signal)]);
+    if(task.signal.aborted) return;
+    const model=await parse(row,l,file);
     if(task.signal.aborted){model.dispose();return;}
     const prior=viewer.model;
     if(prior?.info.id===row.id && prior.info.variant===row.variant && prior.clipIndex>0) model.selectClip(prior.clipIndex);
@@ -154,6 +173,7 @@ async function choose(base,l,variant='adult',write=true) {
     $('#photo').disabled=false;
   }catch(e) {
     if(task.signal.aborted) return;
+    task.abort();
     $('#loading').hidden=true;
     canvas.style.visibility='hidden';
     showMotion(null);
@@ -161,6 +181,9 @@ async function choose(base,l,variant='adult',write=true) {
     $('#fallback').hidden=false;
     tell('Showing still views. Use Download GLB for the source file.');
     console.warn(e);
+  }finally{
+    clearTimeout(preview);
+    if(request===task) request=null;
   }
 }
 function navigate() {
@@ -240,23 +263,27 @@ document.addEventListener('keydown',e=>{
 });
 // Fit between the overlays, including wrapped titles and two-row toolbars.
 // The canvas itself still covers the entire stage for orbiting and zooming.
-const layout=new ResizeObserver(()=>{
+function resize() {
   const bounds=$('#viewport').getBoundingClientRect();
   if(!bounds.width||!bounds.height||!viewer) return;
   viewer.resize(bounds.width,bounds.height,$('.top').getBoundingClientRect().bottom-bounds.top,
     bounds.bottom-$('.controls').getBoundingClientRect().top);
   if(viewer.model) viewer.render(time);
-});
+}
+const layout=new ResizeObserver(resize);
 for(const element of $$('#viewport,.top,.controls,footer')) layout.observe(element);
 try {
   rows=(await catalog()).map(r=>({...r,categories:categories(r)}));
-  const rank=id=>first.includes(id)?first.indexOf(id):first.length;
+  const rank=id=>featured.includes(id)?featured.indexOf(id):featured.length;
   rows.sort((a,b)=>rank(a.id)-rank(b.id)||a.name.localeCompare(b.name));
-  for (const family of [...new Set(rows.flatMap(r=>r.categories))].sort()) {
-    const n=rows.filter(r=>r.categories.includes(family)).length;
-    $('#family').add(new Option(family+' ('+n+')',family));
+  updatePlay();navigate();
+  if(!document.documentElement.classList.contains('embed')) {
+    for (const family of [...new Set(rows.flatMap(r=>r.categories))].sort()) {
+      const n=rows.filter(r=>r.categories.includes(family)).length;
+      $('#family').add(new Option(family+' ('+n+')',family));
+    }
+    filter();
   }
-  updatePlay();filter();navigate();
   addEventListener('hashchange',navigate);
   requestAnimationFrame(loop);
-}catch(error) {$('#loading').textContent='Could not load the model library.';console.error(error);}
+}catch(error) {$('#loading span').textContent='Could not load the model library.';console.error(error);}

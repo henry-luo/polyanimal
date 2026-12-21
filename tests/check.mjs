@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,statSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {gunzipSync} from 'node:zlib';
+import {packedPath} from '../docs/src/assets.js';
 import validator from 'gltf-validator';
 
 const hash=body=>createHash('sha256').update(body).digest('hex');
@@ -38,6 +40,17 @@ function files(root) {
 }
 assert.deepEqual(files('models').sort(),[...inventory.keys()].sort());
 if(!process.argv.includes('--models-only')) {
+  const packed=[];
+  for(const {asset} of inventory.values()) {
+    const path=packedPath(asset);
+    if(!path) continue;
+    packed.push('docs/'+path);
+    const body=readFileSync('docs/'+path);
+    assert(body.length<asset.bytes,path);
+    assert.equal(hash(gunzipSync(body)),asset.sha256,path);
+  }
+  assert.deepEqual(files('docs/packed').sort(),packed.sort());
+  console.log('Verified gzip copies',packed.length);
   for(const folder of ['cards','views']){
     const expected=[...keys].map(id=>'docs/'+folder+'/'+id+'.webp');
     assert.deepEqual(files('docs/'+folder).sort(),expected.sort());

@@ -11,15 +11,15 @@ await chrome(async (page,local)=>{
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.status()>=400) errors.push(r.status()+' '+r.url());});
   await page.setViewport({width:1440,height:900,deviceScaleFactor:1});
-  async function check(key,lod=0) {
+  async function check(key,lod=0,frame=page) {
     const model=rows.flatMap(r=>Object.values(r.variants)).find(v=>v.key===key);
     const asset=model.levels[lod];
-    await page.waitForFunction(name=>{
+    await frame.waitForFunction(name=>{
       const link=document.querySelector('#download');
       return link?.download===name && link.href.startsWith('blob:') &&
         document.querySelector('#loading').hidden && document.querySelector('#fallback').hidden;
     },{timeout:30000},asset.path.split('/').at(-1));
-    const digest=await page.evaluate(async()=>{
+    const digest=await frame.evaluate(async()=>{
       const file=await (await fetch(document.querySelector('#download').href)).arrayBuffer();
       const hash=await crypto.subtle.digest('SHA-256',file);
       return Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('');
@@ -54,9 +54,21 @@ await chrome(async (page,local)=>{
   await page.click('dialog button');
   await page.click('#wiki-link');
   await visible('article #views');
-  assert((await text('#metrics')).includes(larva));
-  await page.click('#variants a:first-child');
-  await page.waitForFunction(()=>document.querySelector('#variants [aria-current=true]')?.textContent==='Adult');
+  const embed=await page.$('article iframe');
+  if(embed) {
+    await embed.scrollIntoView();
+    const frame=await embed.contentFrame();
+    await check(larva,2,frame);
+    assert.equal(await frame.$$eval('#list .item',items=>items.length),0);
+    await page.click('.stages [data-stage="adult"]');
+    await check('monarch',2,frame);
+    assert.equal(await text('.stages [aria-current=true]'),'Adult');
+  }else{
+    // Published sites with the original single-page wiki.
+    assert((await text('#metrics')).includes(larva));
+    await page.click('#variants a:first-child');
+    await page.waitForFunction(()=>document.querySelector('#variants [aria-current=true]')?.textContent==='Adult');
+  }
   await page.click('article>a:first-child');
   await visible('#cards a');
   await page.type('#filter','Lissachatina');

@@ -8,6 +8,8 @@
   "engines": {"node": ">=22"},
   "scripts": {
     "start": "node tools/serve.mjs",
+    "pack:models": "node tools/pack.mjs",
+    "test:loading": "node tests/loading.mjs",
     "test": "node tests/check.mjs",
     "test:all": "node tests/check.mjs --all",
     "test:browser": "node tests/browser.mjs"
