@@ -52,27 +52,36 @@ await chrome(async (page,local)=>{
   await visible('dialog #views');
   assert((await text('#metrics')).includes(larva));
   await page.click('dialog button');
+  // Each animal has a static wiki page; the hash carries the stage and level.
   await page.click('#wiki-link');
   await visible('article #views');
+  assert.equal(page.url(),url+'wiki/monarch.html#stage=larva&lod=2');
+  assert.equal(await text('h1'),'Monarch');
+  assert.equal(await text('.stages [aria-current=true]'),'Larva');
+  assert.equal(await page.$eval('#views',el=>el.getAttribute('src')),'../views/'+larva+'.webp');
+  assert.equal(await page.$eval('a.editor-link',el=>el.getAttribute('href')),'../#monarch&stage=larva&lod=2');
   const embed=await page.$('article iframe');
-  if(embed) {
-    await embed.scrollIntoView();
-    const frame=await embed.contentFrame();
-    await check(larva,2,frame);
-    assert.equal(await frame.$$eval('#list .item',items=>items.length),0);
-    await page.click('.stages [data-stage="adult"]');
-    await check('monarch',2,frame);
-    assert.equal(await text('.stages [aria-current=true]'),'Adult');
-  }else{
-    // Published sites with the original single-page wiki.
-    assert((await text('#metrics')).includes(larva));
-    await page.click('#variants a:first-child');
-    await page.waitForFunction(()=>document.querySelector('#variants [aria-current=true]')?.textContent==='Adult');
-  }
+  await embed.scrollIntoView();
+  const frame=await embed.contentFrame();
+  await check(larva,2,frame);
+  assert.equal(await frame.evaluate(()=>location.search+location.hash),'?embed#monarch&stage=larva&lod=2');
+  assert(await frame.$eval('aside',el=>getComputedStyle(el).display==='none'));
+  assert.equal(await frame.$eval('#open-full',el=>el.getAttribute('href')),'./#monarch&stage=larva&lod=2');
+  await page.click('.stages [data-stage="adult"]');
+  await check('monarch',2,frame);
+  assert.equal(await text('.stages [aria-current=true]'),'Adult');
+  assert.equal(page.url(),url+'wiki/monarch.html#lod=2');
+  assert.equal(await page.$eval('#views',el=>el.getAttribute('src')),'../views/monarch.webp');
   await page.click('article>a:first-child');
   await visible('#cards a');
+  assert.equal(await text('#total'),rows.length.toLocaleString('en-US'));
   await page.type('#filter','Lissachatina');
   assert(Number(await text('#total'))>0 && Number(await text('#total'))<rows.length);
+  // Older links named the entry in the wiki index's hash.
+  await page.goto(url+'wiki/#american-bullfrog&stage=tadpole');
+  await page.waitForFunction(()=>location.pathname.endsWith('/american-bullfrog.html'));
+  await visible('article #views');
+  assert.equal(await text('.stages [aria-current=true]'),'Tadpole');
   await page.goto(url+'#japanese-carpenter-ant&stage=major+worker');
   await check('japanese-carpenter-ant-major');
   await page.click('#clips button:nth-child(4)');

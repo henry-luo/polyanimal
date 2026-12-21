@@ -30,7 +30,8 @@ This edition excludes birds and mammals. The 607 entries include some genus-leve
 - Press **/** to search by common or scientific name, family, order or action. Use the arrow keys to move through matches. On a phone, tap **Library**.
 - Use **Stage** to switch between available forms. Try the [house fly egg cluster](https://henry-luo.github.io/polyanimal/#house-fly&stage=clutch) or the [stag beetle pupa](https://henry-luo.github.io/polyanimal/#european-stag-beetle&stage=pupa).
 - Drag to orbit and scroll or pinch to zoom. Choose a motion in the toolbar, change speed, pause or inspect a wireframe. Switching detail preserves the camera and animation time. **Share** copies a link with the stage and level.
-- **Model details** and the **Wiki** show three views, sizes, motion names, credits and photographic reference links. Select **Download GLB** for the displayed asset or open its menu for a transparent PNG or a three-view sheet.
+- **Model details** shows three views, sizes, motion names, credits and photographic reference links. Select **Download GLB** for the displayed asset or open its menu for a transparent PNG or a three-view sheet.
+- Each animal has a [wiki page](https://henry-luo.github.io/polyanimal/wiki/) with notes on the species and its life cycle, a reference photo from Wikimedia Commons, three views of each stage and the live model. Try the [monarch](https://henry-luo.github.io/polyanimal/wiki/monarch.html#stage=larva) or the [American bullfrog](https://henry-luo.github.io/polyanimal/wiki/american-bullfrog.html#stage=tadpole).
 
 ## Use the files
 

@@ -4,6 +4,8 @@ import {icon,number,bytes,categories,showDetails,keywords,title,hash,selectedMod
 const $=selector=>document.querySelector(selector);
 const $$=selector=>document.querySelectorAll(selector);
 const canvas=$('canvas');
+// A wiki page frames the viewer with ?embed: no library, header or downloads.
+const embed=document.documentElement.classList.contains('embed');
 let viewer;
 async function prepareGraphics() {
   // Reserve the context with stage.js's settings. Three.js reuses it on this
@@ -117,7 +119,9 @@ async function choose(base,l,variant='adult',write=true) {
   selected=row;level=l;
   if(!same) time=0;
   const fragment=hash(row,l);
-  if(fragment!==location.hash) history[write?'pushState':'replaceState'](null,'',fragment);
+  // A framed viewer must not add entries to the wiki page's history.
+  if(fragment!==location.hash) history[write&&!embed?'pushState':'replaceState'](null,'',fragment);
+  $('#open-full').href='./'+fragment;
   reveal();
   const asset=row.levels[l];
   document.title=row.name+' · PolyAnimal';
@@ -134,7 +138,8 @@ async function choose(base,l,variant='adult',write=true) {
   if(downloadURL) URL.revokeObjectURL(downloadURL);
   link.href=address(asset);
   link.download=asset.path.split('/').at(-1);
-  $('#wiki-link').href='wiki/'+fragment;
+  const options=fragment.split('&').slice(1).join('&');
+  $('#wiki-link').href='wiki/'+row.id+'.html'+(options?'#'+options:'');
   $('#sheet').href='views/'+row.key+'.webp';
   $('#photo').disabled=true;
   if(!same) showMotion(null);
@@ -225,7 +230,12 @@ $('#wire').onclick=()=>{
   $('#wire').setAttribute('aria-pressed',wire);
   $('#motion').hidden=wire||!$('#loading').hidden||!$('#fallback').hidden||!viewer?.model?.clips.length;
 };
-$('#full').onclick=()=>$('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
+$('#full').onclick=()=>{
+  if(!embed) return $('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
+  if(document.fullscreenElement) document.exitFullscreen();
+  else $('#stage').requestFullscreen?.().catch(()=>tell('Full screen is unavailable here.'));
+};
+if(embed) document.addEventListener('fullscreenchange',()=>$('#full').setAttribute('aria-pressed',!!document.fullscreenElement));
 $('#share').onclick=async()=>{
   try{await navigator.clipboard.writeText(location.href);tell('Model link copied');}
   catch{window.prompt('Copy model link',location.href);}
@@ -249,7 +259,7 @@ document.addEventListener('keydown',e=>{
     toggleLibrary(false);menu(false);
     if(document.body.classList.contains('wide')) $('#full').click();
   }
-  if(e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input,select')) return;
+  if(embed || e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input,select')) return;
   if(e.key==='/') {
     e.preventDefault();
     if(matchMedia('(max-width:860px)').matches) toggleLibrary(true);
@@ -277,7 +287,7 @@ try {
   const rank=id=>featured.includes(id)?featured.indexOf(id):featured.length;
   rows.sort((a,b)=>rank(a.id)-rank(b.id)||a.name.localeCompare(b.name));
   updatePlay();navigate();
-  if(!document.documentElement.classList.contains('embed')) {
+  if(!embed) {
     for (const family of [...new Set(rows.flatMap(r=>r.categories))].sort()) {
       const n=rows.filter(r=>r.categories.includes(family)).length;
       $('#family').add(new Option(family+' ('+n+')',family));
