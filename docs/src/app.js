@@ -1,0 +1,262 @@
+import {catalog,loadModel,address,specimen} from './animal.js';
+import {stage} from './stage.js';
+import {icon,number,bytes,categories,showDetails,keywords,title,hash,selectedModel} from './ui.js';
+
+const $=selector=>document.querySelector(selector);
+const $$=selector=>document.querySelectorAll(selector);
+const first=['monarch','garden-snail','japanese-jewel-beetle','corn-snake','cross-orbweaver',
+  'chinese-mantis','indian-star-tortoise','honeybee','european-stag-beetle','japanese-carpenter-ant',
+  'bark-scorpion','leopard-slug','house-centipede','pill-woodlouse','peacock','bumblebee'];
+const canvas=$('canvas');
+let viewer;
+try {viewer=stage(canvas);} catch {canvas.hidden=true;}
+let selected,level=0,rows=[],filtered=[],active,request,wire=false,alpha=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+let time=0,rate=1,previous=performance.now(),timer;
+function tell(text) {
+  clearTimeout(timer);
+  $('#toast').textContent=text;
+  $('#toast').hidden=false;
+  timer=setTimeout(()=>$('#toast').hidden=true,2500);
+}
+function updatePlay() {
+  const label=playing?'Pause motion':'Play motion';
+  $('#play').title=label;
+  $('#play').setAttribute('aria-label',label);
+  icon($('#play'),playing?'pause':'play');
+}
+function showMotion(model) {
+  const group=$('#clips');
+  const clips=model?.clips||[];
+  $('#motion').hidden=wire || !clips.length;
+  group.hidden=clips.length<2;
+  group.replaceChildren();
+  if(group.hidden) return;
+  for(const [index,clip] of clips.entries()) {
+    const button=document.createElement('button');
+    button.textContent=button.title=title(clip.name);
+    button.setAttribute('aria-pressed',index===model.clipIndex);
+    button.onclick=()=>{
+      if(index===model.clipIndex) return;
+      viewer.clip(index);
+      time=0;
+      for(const b of group.children) b.setAttribute('aria-pressed',b===button);
+      viewer.render(time);
+    };
+    group.append(button);
+  }
+}
+function loop(now) {
+  if(viewer?.model && canvas.style.visibility!=='hidden') {
+    if(playing && !wire) time+=Math.min(.1,(now-previous)/1000)*rate;
+    viewer.render(time);
+  }
+  previous=now;
+  requestAnimationFrame(loop);
+}
+function toggleLibrary(open) {
+  document.body.classList.toggle('open',open);
+  $('#shade').hidden=!open;
+}
+function reveal() {
+  active?.removeAttribute('aria-current');
+  active=Array.from($('#list').children).find(el=>el.dataset.id===selected?.id);
+  if(active) {
+    active.setAttribute('aria-current','true');
+    active.scrollIntoView({block:'nearest'});
+  }
+}
+function filter() {
+  const key=$('#query').value.toLowerCase().trim(),family=$('#family').value;
+  filtered=rows.filter(r=>(!family||r.categories.includes(family))&&
+    keywords(r).includes(key));
+  if(alpha) filtered.sort((a,b)=>a.name.localeCompare(b.name));
+  $('#total').textContent=number(filtered.length);
+  const fragment=document.createDocumentFragment();
+  for(const r of filtered) {
+    const item=document.createElement('button');
+    item.className='item';
+    item.dataset.id=r.id;
+    item.innerHTML='<img width="74" height="54" alt="" loading="lazy"><span><strong></strong><i></i></span>';
+    item.firstChild.src='cards/'+r.id+'.webp';
+    item.querySelector('strong').textContent=r.name;
+    item.querySelector('i').textContent=r.scientific||r.categories.join(' / ');
+    item.title=r.name+' · '+(r.scientific||r.id);
+    item.onclick=()=>{toggleLibrary(false);choose(r,level);};
+    fragment.append(item);
+  }
+  $('#list').replaceChildren(fragment);
+  if(!filtered.length) $('#list').innerHTML='<p class="empty">No matches. Try another name or category.</p>';
+  $('#list').scrollTop=0;
+  if (!key) reveal();
+  else {
+    active=$('.item[data-id="'+selected?.id+'"]');
+    active?.setAttribute('aria-current','true');
+  }
+}
+function download(url,name) {
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=name;
+  a.click();
+  if(url.startsWith('blob:')) setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+let downloadURL;
+async function choose(base,l,variant='adult',write=true) {
+  if(!base) return;
+  const row=specimen(base,variant);
+  const same=selected?.id===row.id && selected.variant===row.variant;
+  if(same && l===level && viewer?.model?.info===selected && viewer.model.level===l) return;
+  selected=row;level=l;
+  if(!same) time=0;
+  const fragment=hash(row,l);
+  if(fragment!==location.hash) history[write?'pushState':'replaceState'](null,'',fragment);
+  reveal();
+  const asset=row.levels[l];
+  document.title=row.name+' · PolyAnimal';
+  $('#title').textContent=row.name;
+  $('#latin').textContent=row.scientific;
+  $('#group').textContent=[row.categories[0],row.order,row.family].filter(Boolean).join('  /  ');
+  $('#triangles').textContent=number(asset.triangles)+' triangles';
+  $('#size').textContent=bytes(asset.bytes);
+  for(const button of $$('[data-level]')) button.setAttribute('aria-pressed',+button.dataset.level===l);
+  $('#variant').replaceChildren(...Object.keys(row.variants).map(v=>new Option(title(v),v)));
+  $('#variant').value=row.variant;
+  $('#phases').hidden=$('#variant').options.length<2;
+  const link=$('#download');
+  if(downloadURL) URL.revokeObjectURL(downloadURL);
+  link.href=address(asset);
+  link.download=asset.path.split('/').at(-1);
+  $('#wiki-link').href='wiki/'+fragment;
+  $('#sheet').href='views/'+row.key+'.webp';
+  $('#photo').disabled=true;
+  if(!same) showMotion(null);
+  $('#fallback').hidden=true;
+  $('#loading').hidden=false;
+  $('#loading').textContent='Loading model…';
+  if(!same) canvas.style.visibility='hidden';
+  request?.abort();
+  const task=request=new AbortController();
+  try {
+    if(!viewer) throw Error('WebGL 2 unavailable');
+    const model=await loadModel(row,l,task.signal);
+    if(task.signal.aborted){model.dispose();return;}
+    const prior=viewer.model;
+    if(prior?.info.id===row.id && prior.info.variant===row.variant && prior.clipIndex>0) model.selectClip(prior.clipIndex);
+    model.mode(wire?'wire':'live');
+    viewer.show(model);
+    viewer.render(time);
+    showMotion(model);
+    canvas.style.visibility='visible';
+    $('#loading').hidden=true;
+    // A same-origin Blob lets the browser save the verified bytes directly.
+    downloadURL=URL.createObjectURL(new Blob([model.file],{type:'model/gltf-binary'}));
+    link.href=downloadURL;
+    $('#photo').disabled=false;
+  }catch(e) {
+    if(task.signal.aborted) return;
+    $('#loading').hidden=true;
+    canvas.style.visibility='hidden';
+    showMotion(null);
+    $('#fallback').src=$('#sheet').href;
+    $('#fallback').hidden=false;
+    tell('Showing still views. Use Download GLB for the source file.');
+    console.warn(e);
+  }
+}
+function navigate() {
+  const {row,level,variant}=selectedModel(rows,location.hash);
+  choose(row||rows[0],level,variant,false);
+}
+function update(l=level,variant=selected.variant) {
+  choose(rows.find(r=>r.id===selected.id),l,variant);
+}
+$('#variant').onchange=e=>update(level,e.target.value);
+function menu(show) {
+  $('#menu').hidden=!show;
+  $('#more').setAttribute('aria-expanded',show);
+}
+$('#more').onclick=()=>menu($('#menu').hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('#more')) menu(false);});
+$('#browse').onclick=()=>toggleLibrary(!document.body.classList.contains('open'));
+$('#shade').onclick=$('#close').onclick=()=>toggleLibrary(false);
+$('#query').oninput=$('#family').onchange=filter;
+$('#sort').onclick=()=>{
+  alpha=!alpha;
+  $('#sort').setAttribute('aria-pressed',alpha);
+  $('#sort').title=alpha?'Featured first':'Sort alphabetically';
+  filter();
+};
+for(const b of $$('[data-level]')) b.onclick=()=>selected && update(+b.dataset.level);
+for(const b of $$('[data-angle]')) b.onclick=()=>viewer?.fit(b.dataset.angle);
+$('#play').onclick=()=>{playing=!playing;updatePlay();};
+$('#rate').onclick=()=>{rate=rate===1?1.5:rate===1.5 ? .5 : 1;$('#rate').textContent=rate+'×';};
+$('#home').onclick=()=>viewer?.fit();
+$('#spin').onclick=()=>{
+  if(!viewer) return;
+  viewer.controls.autoRotate=!viewer.controls.autoRotate;
+  $('#spin').setAttribute('aria-pressed',viewer.controls.autoRotate);
+};
+$('#wire').onclick=()=>{
+  wire=!wire;
+  viewer?.model?.mode(wire?'wire':'live');
+  $('#wire').setAttribute('aria-pressed',wire);
+  $('#motion').hidden=wire||!$('#loading').hidden||!$('#fallback').hidden||!viewer?.model?.clips.length;
+};
+$('#full').onclick=()=>$('#full').setAttribute('aria-pressed',document.body.classList.toggle('wide'));
+$('#share').onclick=async()=>{
+  try{await navigator.clipboard.writeText(location.href);tell('Model link copied');}
+  catch{window.prompt('Copy model link',location.href);}
+};
+$('#photo').onclick=()=>{
+  viewer.render(time);
+  const name=selected.key+'.png';
+  canvas.toBlob(blob=>download(URL.createObjectURL(blob),name),'image/png');
+};
+$('#info').onclick=()=>{
+  const r=selected;
+  if(!r) return;
+  const motion=r.clips.map(title).join(' · ');
+  showDetails(r,level,motion);
+  $('dialog').showModal();
+};
+$('dialog button').onclick=()=>$('dialog').close();
+document.addEventListener('keydown',e=>{
+  if($('dialog').open) return;
+  if(e.key==='Escape') {
+    toggleLibrary(false);menu(false);
+    if(document.body.classList.contains('wide')) $('#full').click();
+  }
+  if(e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input,select')) return;
+  if(e.key==='/') {
+    e.preventDefault();
+    if(matchMedia('(max-width:860px)').matches) toggleLibrary(true);
+    $('#query').focus();
+  }
+  if(e.key==='ArrowUp'||e.key==='ArrowDown') {
+    e.preventDefault();
+    const i=filtered.findIndex(row=>row.id===selected?.id);
+    choose(filtered[i<0?0:(i+(e.key==='ArrowUp'?-1:1)+filtered.length)%filtered.length],level);
+  }
+});
+// Fit between the overlays, including wrapped titles and two-row toolbars.
+// The canvas itself still covers the entire stage for orbiting and zooming.
+const layout=new ResizeObserver(()=>{
+  const bounds=$('#viewport').getBoundingClientRect();
+  if(!bounds.width||!bounds.height||!viewer) return;
+  viewer.resize(bounds.width,bounds.height,$('.top').getBoundingClientRect().bottom-bounds.top,
+    bounds.bottom-$('.controls').getBoundingClientRect().top);
+  if(viewer.model) viewer.render(time);
+});
+for(const element of $$('#viewport,.top,.controls,footer')) layout.observe(element);
+try {
+  rows=(await catalog()).map(r=>({...r,categories:categories(r)}));
+  const rank=id=>first.includes(id)?first.indexOf(id):first.length;
+  rows.sort((a,b)=>rank(a.id)-rank(b.id)||a.name.localeCompare(b.name));
+  for (const family of [...new Set(rows.flatMap(r=>r.categories))].sort()) {
+    const n=rows.filter(r=>r.categories.includes(family)).length;
+    $('#family').add(new Option(family+' ('+n+')',family));
+  }
+  updatePlay();filter();navigate();
+  addEventListener('hashchange',navigate);
+  requestAnimationFrame(loop);
+}catch(error) {$('#loading').textContent='Could not load the model library.';console.error(error);}
