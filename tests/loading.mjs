@@ -6,13 +6,14 @@ import {chrome} from '../tools/chrome.mjs';
 const rows=JSON.parse(readFileSync('docs/data/models.json'));
 const asset=id=>rows.find(r=>r.id===id).variants.adult.levels[0];
 await chrome(async (page,url)=>{
-  const requests=[],errors=[];
+  const requests=[],sheets=[],errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.setViewport({width:1440,height:900});
   await page.setRequestInterception(true);
   let renderer,monarch;
   function intercept(req) {
     const {pathname,search}=new URL(req.url());
+    if(pathname.startsWith('/views/')) sheets.push(pathname);
     if(pathname.endsWith('/three.core.js')) {renderer=req;return;}
     if(pathname.endsWith('.glb')||pathname.endsWith('.gz')) requests.push(pathname+search);
     if(pathname.endsWith('/monarch.lod0.glb.gz')) {monarch=req;return;}
@@ -39,9 +40,14 @@ await chrome(async (page,url)=>{
     assert.equal(Buffer.from(data).toString('hex'),model.sha256);
   }
 
-  // Hold the renderer and the first GLB. Selection and preview must still work.
+  // Hold the renderer and the first GLB. Even a slow load should go straight to 3D.
   await page.goto(url,{waitUntil:'domcontentloaded'});
-  await page.waitForFunction(()=>document.querySelector('#preview')?.naturalWidth>0,{timeout:5000});
+  await page.waitForFunction(()=>document.querySelector('#loading')?.textContent==='Loading model…',{timeout:5000});
+  // Stay blocked beyond the former 250 ms delay, including on a cold cache.
+  await new Promise(resolve=>setTimeout(resolve,500));
+  assert.equal(await page.$eval('#loading',el=>!el.hidden && !el.querySelector('img')),true);
+  assert.equal(await page.$eval('#fallback',el=>el.hidden),true);
+  assert.deepEqual(sheets,[]);
   assert(renderer && monarch);
   assert.equal(requests.length,1);
   assert.equal(requests[0],'/packed/monarch.lod0.glb.gz?v='+asset('monarch').sha256.slice(0,16));
@@ -57,6 +63,7 @@ await chrome(async (page,url)=>{
   await ready('corn-snake');
   assert.equal(requests.length,4);
   assert.match(requests.at(-1),/^\/packed\/corn-snake\.lod0\.glb\.gz\?v=/);
+  assert.deepEqual(sheets,[]);
   // The still-view fallback must not start an unusable GLB transfer.
   page.off('request',intercept);
   await page.setRequestInterception(false);

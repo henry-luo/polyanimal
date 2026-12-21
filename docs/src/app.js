@@ -141,18 +141,9 @@ async function choose(base,l,variant='adult',write=true) {
   $('#fallback').hidden=true;
   $('#loading').hidden=false;
   $('#loading span').textContent='Loading model…';
-  $('#preview').hidden=true;
-  $('#preview').removeAttribute('src');
   if(!same) canvas.style.visibility='hidden';
   request?.abort();
   const task=request=new AbortController();
-  // Leave a live model in place for detail switches. Only request the small
-  // three-view sheet when an otherwise empty canvas is taking time to fill.
-  const preview=setTimeout(()=>{
-    if(task.signal.aborted || canvas.style.visibility!=='hidden') return;
-    $('#preview').src=$('#sheet').href;
-    $('#preview').hidden=false;
-  },250);
   try {
     if(canvas.hidden) throw Error('WebGL 2 unavailable');
     const [parse,file]=await Promise.all([graphics,modelFile(row,l,task.signal)]);
@@ -182,7 +173,6 @@ async function choose(base,l,variant='adult',write=true) {
     tell('Showing still views. Use Download GLB for the source file.');
     console.warn(e);
   }finally{
-    clearTimeout(preview);
     if(request===task) request=null;
   }
 }
