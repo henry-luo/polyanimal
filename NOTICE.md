@@ -4,7 +4,7 @@ The [MIT license](LICENSE) covers Henry Luo’s original models, animations, mat
 
 ## Reuse and attribution
 
-CC BY 4.0 material can be redistributed, adapted and used commercially. When sharing a model or render that contains it, retain the creator and source credit, link the license, identify changes and avoid implying endorsement. Use the variant credit from the catalog or GLB metadata, or provide equivalent information with the file. The CC BY license applies to the credited source material and its adaptations; it does not automatically relicense unrelated original Homer work.
+CC BY 4.0 material can be redistributed, adapted and used commercially. When sharing a model or render that contains it, retain the creator and source credit, link the license, identify changes and avoid implying endorsement. Use the variant credit from the catalog or GLB metadata, or provide equivalent information with the file. The CC BY license applies to the credited source material and its adaptations; it does not automatically relicense unrelated original PolyWorld work.
 
 In this catalog, CC BY 4.0 applies to wing-texture inputs in 75 adult variants and Antscan geometry data in nine adult and worker variants. The individual sources, changes and per-variant credits are listed below and embedded in the GLBs.
 
@@ -39,4 +39,4 @@ Reference links open the photographers’ pages. The photographers retain their 
 
 The wiki pages show reference photos hosted on [Wikimedia Commons](https://commons.wikimedia.org). Each photo links to its Commons page and names its author and license under the image. The repository records only the file names and credits in `docs/wiki/photos.json`. The wiki text was written for PolyAnimal and is covered by the MIT license.
 
-The current 607-entry catalog has no green sea turtle model. Homer Animal’s two green sea turtle photographs are reference-only and are not copied into PolyAnimal.
+The current 607-entry catalog has no green sea turtle model. The two green sea turtle photographs among PolyWorld’s Animal references are for reference only and are not copied into PolyAnimal.

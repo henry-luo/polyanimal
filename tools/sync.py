@@ -11,6 +11,7 @@ GROUPS = {'insect', 'arachnid', 'myriapod', 'mollusc', 'reptile', 'amphibian', '
 OMIT = {'bird', 'mammal'}
 ORIGINAL = 'Henry Luo · MIT for original work.'
 COPY = ('length', 'form', 'detail', 'scale', 'dimensionsMM', 'basis', 'clips', 'web')
+PUBLIC = 'PolyWorld'
 
 def check(test, message):
     if not test:
@@ -32,6 +33,23 @@ def header(data):
     gltf = json.loads(raw)
     check(not any('uri' in obj for key in ('images','buffers') for obj in gltf.get(key, [])), 'External URI')
     return gltf
+
+def publish(data, upstream):
+    """Credit PolyWorld in place of the authoring checkout's own name.
+
+    Only the GLB's JSON chunk can change; the binary chunk is copied as is.
+    """
+    count = struct.unpack_from('<I', data, 12)[0]
+    text = data[20:20+count].decode('utf-8').rstrip(' ')
+    if upstream not in text:
+        check(not re.search(re.escape(upstream), text, re.I), f'Unexpected spelling of {upstream}')
+        return data
+    text = text.replace(upstream, PUBLIC)
+    check(not re.search(re.escape(upstream), text, re.I), f'Unexpected spelling of {upstream}')
+    raw = text.encode('utf-8')
+    raw += b' ' * (-len(raw) % 4)
+    rest = data[20+count:]
+    return struct.pack('<4sII', b'glTF', 2, 20 + len(raw) + len(rest)) + struct.pack('<I4s', len(raw), b'JSON') + raw + rest
 
 def attribution(gltf):
     result = [ORIGINAL]
@@ -61,7 +79,7 @@ def wing_credits(rows):
             lines.append(f"| [{row['name']}](https://henry-luo.github.io/polyanimal/wiki/#{row['id']}) | [{name}]({url}) |")
     (ROOT/'licenses/wings.md').write_text('\n'.join(lines) + '\n')
 
-def main(source):
+def main(source, upstream):
     animal = source / 'animal'
     def read(path):
         return json.loads(path.read_bytes())
@@ -90,10 +108,11 @@ def main(source):
             level = m['level']
             path = (source / m['path']).resolve()
             check(any(path.is_relative_to(source / base) for base in
-                      ('animal/assets', 'asset/models/homer-animal')), path)
+                      ('animal/assets', f'asset/models/{upstream.lower()}-animal')), path)
             check(path.stem.split('.')[0] == key and path.suffix == '.glb', path)
             data = path.read_bytes()
             check(len(data) == m['bytes'] and sha(data) == m['sha256'] and m['sha256'] not in excluded, path)
+            data = publish(data, upstream)
             gltf = header(data)
             check([clip['name'] for clip in gltf.get('animations', [])] == item['clips'], path)
             check(all(node.get('extras', {}).get('kind') not in OMIT for node in gltf['nodes']), path)
@@ -104,10 +123,11 @@ def main(source):
             name = f'models/{kind}/{key}.lod{level}.glb'
             dest = ROOT / name
             dest.parent.mkdir(parents=True, exist_ok=True)
-            if not dest.exists() or sha(dest.read_bytes()) != m['sha256']:
+            published = {**m, 'path':name, 'bytes':len(data), 'sha256':sha(data)}
+            if not dest.exists() or sha(dest.read_bytes()) != published['sha256']:
                 dest.write_bytes(data)
-            model['levels'].append({**m, 'path':name})
-            inventory[name] = m['sha256']
+            model['levels'].append(published)
+            inventory[name] = published['sha256']
         return model
 
     for entry in catalog:
@@ -156,4 +176,6 @@ def main(source):
     print(len(rows), 'entries,', len(assets), 'unique models,', len(inventory), 'checked files')
 
 if __name__ == '__main__':
-    main(Path(sys.argv[1]).resolve())
+    # The checkout's folder name is the name its exports credit, unless given.
+    checkout = Path(sys.argv[1]).resolve()
+    main(checkout, sys.argv[2] if len(sys.argv) > 2 else checkout.name)
