@@ -31,13 +31,13 @@ This edition excludes birds and mammals. The 557 entries include some genus-leve
 
 ## Use the files
 
-[Browse the GLBs](models/) or read the [JSON catalog](docs/data/models.json). The viewer fetches one file at a time. A full checkout contains about 4.07 GB of GLBs.
+[Browse the GLBs](models/) or read the [JSON catalog](docs/data/models.json). The viewer fetches one file at a time. A full checkout contains about 4.19 GB of GLBs.
 
 | Level | Example | Maximum triangles | Combined size |
 |---|---|---:|---:|
-| L0 Full | [Monarch](models/insect/monarch.lod0.glb) | 52,044 | 2,345 MB |
-| L1 Game | [Monarch](models/insect/monarch.lod1.glb) | 26,188 | 1,142 MB |
-| L2 Mobile | [Monarch](models/insect/monarch.lod2.glb) | 9,900 | 581 MB |
+| L0 Full | [Monarch](models/insect/monarch.lod0.glb) | 52,044 | 2,413 MB |
+| L1 Game | [Monarch](models/insect/monarch.lod1.glb) | 26,188 | 1,174 MB |
+| L2 Mobile | [Monarch](models/insect/monarch.lod2.glb) | 9,900 | 598 MB |
 
 Each entry has a `variants` map. Start with `variants.adult`. Each variant has a stable `key`, available `clips` and three `levels` with repository-relative paths, triangle counts, texture memory estimates, byte counts and SHA-256 digests. GLBs use metres and Y up. For shared stages apply the variant’s uniform `scale` (default 1) to match the listed specimen. The downloaded file retains the original mesh scale and all its clips. For the orbweaver’s **Weave** clip the viewer also rotates the model around X by `web.rotation` radians.
 

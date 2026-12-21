@@ -16,7 +16,7 @@ Run `npm ci` for the development dependencies. The browser tests and preview too
 
 For a focused render, pass model keys such as `node tools/preview.mjs monarch larva-monarch`. Get keys from the catalog’s variant records. The tool writes pixel counts to `preview.log` and images to `docs/cards/` and `docs/views/`.
 
-The initial snapshot passed validation with zero errors. The validator reported generated tangent space for 855 files and unused joint indices with zero weight for 750 files. The sets overlap. The export retains the original GLB bytes, including these warnings. Applications may generate tangents for the normal maps.
+The reptile and mollusc exports include signed tangents for their normal maps. Their unused joint slots have zero indices and weights. Run `npm run test:all` to check every published GLB. The validator summary should show zero errors and an empty `filesByIssue` map.
 
 ## Refresh from the authoring checkout
 
