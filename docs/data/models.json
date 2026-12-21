@@ -68818,26 +68818,26 @@
      {
       "level": 0,
       "path": "models/reptile/corn-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2019748,
-      "sha256": "77fb1fea18202fb22efc616c4f139a8454e82c9664d5c8a0176971a62df27219"
+      "bytes": 2020392,
+      "sha256": "05797bf2b6e38b183bb6942e03ec46e3f32f81b49309315593ad33f601fe03f0"
      },
      {
       "level": 1,
       "path": "models/reptile/corn-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1031900,
-      "sha256": "4407e86b5b66e042aa63bfcdf55570701bde4d9c9f9f38761ff1bbfd0cca61c4"
+      "bytes": 1031416,
+      "sha256": "1f47d9db778274a3a7dde997f9614d721c9602909d910d29c85263829c2b1acc"
      },
      {
       "level": 2,
       "path": "models/reptile/corn-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 570332,
-      "sha256": "76c77fa4efe458d130e3ee97664b70a06afec395217143ef0c76df76249555b6"
+      "bytes": 567088,
+      "sha256": "6fa5a5547823ae0dd0dc3c8f427c80c719ece1b8cd5cbb61f4bedb6b2f25ff6f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -68896,26 +68896,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-corn-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2022276,
-      "sha256": "117cccbfc8a77eb88f70c196f57ede1e85087384f35fff7b8c0ad6e27a69e7d3"
+      "bytes": 2019336,
+      "sha256": "a52f7fff3655cfc835f62f2b4dba8fdba3dca169b8491c90e72235a82fffbb89"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-corn-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1034304,
-      "sha256": "1aff8a28e0f2b34784d86476599a8bea59988de0007dc4aa1f44a38d4e25cd4e"
+      "bytes": 1032972,
+      "sha256": "b3d6bff3045529f381ee2fd4bfd7a5c53a12b848978a33ba29128e7f028b5922"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-corn-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 571880,
-      "sha256": "a86b5d1772ae043497c55a31637cc3a7f85e2669342e4e474e30378e36b185c6"
+      "bytes": 568304,
+      "sha256": "65dc48098fc7fed6694ff6c538e03b562112010c084b6ad2eef845033c456643"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -68935,26 +68935,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-corn-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2021124,
-      "sha256": "105e3c476725791bf47130c97f7561839e153e492a5eba8107296cc719e624da"
+      "bytes": 2020532,
+      "sha256": "3161e184369f5e1a9067707750bbd69f16c1b6b60aedf5283078bede375de033"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-corn-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1032916,
-      "sha256": "44b210f87ff4ccfafe87d3326f8ebeaf8ab22228ce30c08c4457e35a5596e9b8"
+      "bytes": 1032452,
+      "sha256": "93889366f19a9345208026f5b904ce1ba67d58c7eb86a2e42d2a5333812d69cd"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-corn-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 571256,
-      "sha256": "c9c6ad4567ef87c085eff35a1873909324af164ab087e0d259c8a6362a94bb6a"
+      "bytes": 568124,
+      "sha256": "c37c5e05af45c6f1bc7e0517481620545eb12db61b3965cc199411cc515515c9"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -68991,26 +68991,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-milk-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2011204,
-      "sha256": "4e08ad95a892dfbd2df5ca463a86957365b1df5c6ae28f4fe96201324fb4c828"
+      "bytes": 2011820,
+      "sha256": "5d5950f18d1abd01beb13f6c592695654080996319501182c33d0d4f0dd11c91"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-milk-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1032400,
-      "sha256": "0dbe28f3f78247588ede4284ba6a21bb76273a2ec4ab0f7d8167ad813fcfaf3e"
+      "bytes": 1031916,
+      "sha256": "86091906762a565e49f17a506e422c08b96246fab885eead565cd935c7f29847"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-milk-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 570276,
-      "sha256": "6507959392f8ad2c7166594d10d3fef2abe067c30962c425f519445278d673e8"
+      "bytes": 567108,
+      "sha256": "da6d911dc34fbaa6c645e2605fe185f7715c423437ad4627f2dc319a5a8bda47"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69069,26 +69069,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-milk-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2014360,
-      "sha256": "ffb6a993f1b65a5fb4ed40d22ddccbc90636d95c2465baf6a6ba05e529dcf6c2"
+      "bytes": 2022020,
+      "sha256": "7d0c45098fb84baacf353d1ca43c49681fe63c7928ae5d86687ecf32d0b8785d"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-milk-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1032372,
-      "sha256": "8458bcdb471ed740d0f5681fa86ea73e6c13bea9144ad9c13530a7162f8aed00"
+      "bytes": 1037184,
+      "sha256": "7b2d4e72717ec955abf5215e1a39321ea0f97593ca25ee1f0801fb6bba6b8711"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-milk-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 570676,
-      "sha256": "db60966f70a22df19ce068b659a60a60be9b69bba3e0bd6349fa1683b2ce1ac3"
+      "bytes": 570740,
+      "sha256": "364c24ca9a973ced1746c7769c397b9be6836a3769dd1ac51b0757fa164ae0bc"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69108,26 +69108,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-milk-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2012656,
-      "sha256": "d19ee642f5e77abce2b67bc8933bb29c910a71168428bffda8e2f93d15c76744"
+      "bytes": 2016036,
+      "sha256": "68792749e0114ba5fa8b3ab7120e8417b9ed69906d02f96a1a053e419d2eacdd"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-milk-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1032464,
-      "sha256": "cb2bc8e2361ae12c6d1b1100ee9e49e36124fa3f921482228ab90d9e7e94faa7"
+      "bytes": 1034808,
+      "sha256": "173396e65a980212a5fd9e30f16e2013867f03d0b79b45f6aa3a21ee5a4836b6"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-milk-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 570740,
-      "sha256": "38de80eae5a89ed4438cf9e6b9d01777cd463e53fb35ce111e843a5517b3da8c"
+      "bytes": 569276,
+      "sha256": "5093d64d94bde216efbcabf773090103fad92196186024efb98ab583f7b8c263"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69164,26 +69164,26 @@
      {
       "level": 0,
       "path": "models/reptile/california-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1945284,
-      "sha256": "730cbd9ce9f98d12fa7e948b31f319684e2a3af9448f81e3a202e8df4571f2d5"
+      "bytes": 1945856,
+      "sha256": "3dc74e08064f14e5b9d0d2104dbcb35d8c428d2b146e8e09100ba9f4823b85ec"
      },
      {
       "level": 1,
       "path": "models/reptile/california-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 993304,
-      "sha256": "95b6896006b19fc7fbacaabe6cb2e8910c87a095cba9678a0c88d767c20b2324"
+      "bytes": 992852,
+      "sha256": "3c6b4c735ffe6e523a75a626c7ff7fbdaa777c92825e23058e04e1f27e9e77a8"
      },
      {
       "level": 2,
       "path": "models/reptile/california-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 549384,
-      "sha256": "1a36b11507366a932d59c82c021a23a0c66ad7befb67b480a04d264a1da09142"
+      "bytes": 546144,
+      "sha256": "5086c91c46d83ea4afde6c23a7632d372b634d553ca5d86c82547ee9d7544db3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69242,26 +69242,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-california-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1945472,
-      "sha256": "76967572f382b5668120fe785dedf511c7c9ef8cf45d24eb39ee39a1f924664b"
+      "bytes": 1946184,
+      "sha256": "108bd85511adf6921fb910f46c7367e282d5c5f2cc01ec2ce078b5835906f11f"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-california-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 993364,
-      "sha256": "c9926a6f72ba745412450f8910369a53891be41031163e155c06c7e7079f5cfc"
+      "bytes": 992980,
+      "sha256": "5232251a3140221b30edc9da349abde80f505aaecc3ea28011738773da6d633f"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-california-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 549408,
-      "sha256": "cb7127860dcae7542717abf77f463af00d9c058ac894c04c336991a46c0dbc2a"
+      "bytes": 546208,
+      "sha256": "c6dd4f535153dc6511a2b361606f0dae6d744ff3e3539058404c92c9727f4281"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69281,26 +69281,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-california-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1943476,
-      "sha256": "f743df410bd36cb5f0b9e5827d8eb5663c227aa2472a3ece39a07e4686ff19fa"
+      "bytes": 1943980,
+      "sha256": "678fa1724461f70b12811f2243c91b6d787b3ae74e736831bf83be14f274eadc"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-california-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 992132,
-      "sha256": "939abb49c07844b53146ce3c6182c1197bb23750af595294a14c7717c4c7cae2"
+      "bytes": 991792,
+      "sha256": "39cc3825e4c27872a46d77ff7257d85989297db46b7d3ead986980cb9f9a8127"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-california-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 548732,
-      "sha256": "e7a00883f90c411ecb5c60780205a651e7898f4cbccd1df4a5338b3f3d5043ca"
+      "bytes": 545516,
+      "sha256": "0846499a42a2243eceee659b4440c12bff0b73cc402b9cda18d0678d5d40768d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69337,26 +69337,26 @@
      {
       "level": 0,
       "path": "models/reptile/scarlet-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1985312,
-      "sha256": "4b3665d610d41b7f991d2cd990882d12f81eef5d747b73609eaf2b985f9d5438"
+      "bytes": 1985944,
+      "sha256": "6b3fbf17a7fc7f81ce561738f26c8c13acdb29f9d8de09f579fb9e6649d0469d"
      },
      {
       "level": 1,
       "path": "models/reptile/scarlet-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1014916,
-      "sha256": "0853a8d85a161a8a4b1fc66e53b41b7add97ed2dd2bb6aa91babeb569651bd2f"
+      "bytes": 1014424,
+      "sha256": "c1451c616301ffb71d5402d91ad14d81af1d80b617319f7b36e074f0865d997e"
      },
      {
       "level": 2,
       "path": "models/reptile/scarlet-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 560716,
-      "sha256": "2650b2b1629575e8a38d637965828fdaa0c3fd27c89ba6a64554e12460f653a0"
+      "bytes": 557480,
+      "sha256": "ff78fd9bc54c596cd01ffb785cc020dbc3cff680387156b40cc594cb09eea18f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69415,26 +69415,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-scarlet-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1985220,
-      "sha256": "2d208311f581e79b5892eb345d4e3a4f61bcb12dbd8e9488d183a44b917f409e"
+      "bytes": 1983976,
+      "sha256": "5871117cf58d072c0399d6472cfc788f503869ddf19966dec0943e0be42af554"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-scarlet-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1014368,
-      "sha256": "99cbc5efddae6786aedcbbf3808ce8896a53642baac520270cbf478363983748"
+      "bytes": 1013656,
+      "sha256": "98eb40bdec6a7292ee49cf486bb0ffc3fc30713586d219cf059bcae2debaa6c0"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-scarlet-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 560716,
-      "sha256": "d0f244665cbfef004809ba3f96f9060312e4a1a377a985c7f8356836bd6b142a"
+      "bytes": 557540,
+      "sha256": "d1d10a6e46e1d4014bd23b07309f41fce7bb53a55b047c2ac449aaf073f7b260"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69454,26 +69454,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-scarlet-kingsnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1985144,
-      "sha256": "2a377404b75a5ff1690af9a272a510853395ffedd56b0fc73aa500535906c657"
+      "bytes": 1986452,
+      "sha256": "444c00cae1e1d463eb0e31b23268dfe1f5e6683d9295544fc11e37109d4d8cd6"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-scarlet-kingsnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1015076,
-      "sha256": "79f6f7bf8bd1b7e267f3a847b3f36df003291724c5ab50bde6ad98b9f25c8a20"
+      "bytes": 1014832,
+      "sha256": "5f2eefe0ac7533308521e197c7e2a573ec1b8fd24fc144e167da56c202262b96"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-scarlet-kingsnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 560900,
-      "sha256": "cf7b79b721d0e12113a11c8b164fc8fd6fd25109d9c440cb2297ac655a90a82e"
+      "bytes": 557672,
+      "sha256": "cdd1c92848cc7a8512fed6bca9b816839523cf247c03abedc638ec8ba1f797df"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69510,26 +69510,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-coral-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1960344,
-      "sha256": "c1d3cb87d0a282b60695b8732bfb2c0c8c75878cd7cbdf8ee7d35cf83f28773e"
+      "bytes": 1960812,
+      "sha256": "87d1d114c7b9563a1fef7f8c0c08c220c158ef014984b77ebf712e2477fd85e0"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-coral-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1003396,
-      "sha256": "3e7a72bd152e5c4aef475850b33af52274a0e29d310d3ec3cb3d0e0d281b7641"
+      "bytes": 1002856,
+      "sha256": "792db4296fb6afc628d484da0ad321db91d342e2bdd97a8517c34dacf0aadbfa"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-coral-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 554084,
-      "sha256": "835cac7b79fdc4f27b9c727864298cc732e9fe144808da9414c089a95a1dea99"
+      "bytes": 550880,
+      "sha256": "ffe07cae3ebcfe4e5500f604a4a98a38a08ea71f267a99320f3d4f08ce24e573"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69588,26 +69588,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-coral-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1958132,
-      "sha256": "9ae9bd4da4663d4407cdb01cafc8bd114a0618d5b7e46f6919569d23db84283d"
+      "bytes": 1958660,
+      "sha256": "55fbbe072ef801da94e94f976501ee80748f2608ef4cf57fe4eeccfd38ed0be5"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-coral-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1002484,
-      "sha256": "d9961bed2fb19755a630a9beba7c3f68c809d646fa4d715c83430ce14ee60a4b"
+      "bytes": 1002080,
+      "sha256": "9189aaf12b0aecb4fe79c64767d0bea442b53aaae8a112ee5d29566ef90ab850"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-coral-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 553800,
-      "sha256": "fbdb1ea93a36a487373cb2d4664beed4ea73556638c88e06515014934a486bc7"
+      "bytes": 550592,
+      "sha256": "dfefd1d1354e80851e4ca4c4adfa1be7dc3efe223db9bcdceb78ec1ec09a3db3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69627,26 +69627,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-coral-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1959516,
-      "sha256": "fd8b99597fc31f756459eda0b86e0564481a6ef755e355f71d6f169f8dd2a3dc"
+      "bytes": 1959956,
+      "sha256": "48c1f9e178050516dc6c80cf8b7c5a0b2fd949cbbb4e74bc80596374359f1788"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-coral-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1002984,
-      "sha256": "e1d4025e6d6183a2e838608839d4467b8539132104682a06752ca50c55bee394"
+      "bytes": 1002540,
+      "sha256": "84ed656407f73cf3d3a3c18cc80b6f07d7c250f4603021ea7430c8a56a4380eb"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-coral-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 553984,
-      "sha256": "159e77a3fbe724ca2d01a954d42ffe19746e75b778fe21b9cf95d395522ee28f"
+      "bytes": 550696,
+      "sha256": "a54f96738aa62ad46b7c1826604d5d4cd4fd58e5b1f542934c3e28ea678bbbb6"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69683,26 +69683,26 @@
      {
       "level": 0,
       "path": "models/reptile/banded-krait.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1965420,
-      "sha256": "9f575498dcb68d66a397ee1ad35537b7d9312e90c6335b999ee6dbf7a3ab1ffe"
+      "bytes": 1965996,
+      "sha256": "dec76246612662085a4d29371f2b2b5fb2a33714b3aa44770dc143c46874ec6c"
      },
      {
       "level": 1,
       "path": "models/reptile/banded-krait.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 999704,
-      "sha256": "5ae58cd068f66166c5a981cd92834808d9fa8d13fc5adc91fc20374461a94ef0"
+      "bytes": 999268,
+      "sha256": "3e350a7cde5e852034eda03516617c5d46ce64a0c5c08fdb3b31f233d181a406"
      },
      {
       "level": 2,
       "path": "models/reptile/banded-krait.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 552708,
-      "sha256": "43c738f39015c8b1902b6a528225cc57722f50e726470470ca0f63c79e64d870"
+      "bytes": 549436,
+      "sha256": "65893d782bbaecddd4f041003e2cf8420aaea8de235f6b05369f01f000657efc"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69761,26 +69761,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-banded-krait.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1964816,
-      "sha256": "0fe6f997fb5adc059007a93d653f736e0979e9410f081d5d06f2c66f573f199b"
+      "bytes": 1965340,
+      "sha256": "181a311a743ca6c0b8da3f0a40ebd470453c1fd7917fcc1cded0521688c17521"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-banded-krait.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 999620,
-      "sha256": "2c23ba7c3ea5765e1318350a7c3c74354a2608a1c19fd3a5cc20552af36c335d"
+      "bytes": 999220,
+      "sha256": "66ed7166e3b7e655757ffe00fbcde4434199e76859025950ff66fab00a9ed48a"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-banded-krait.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 553000,
-      "sha256": "58c550d26aed80098d5d6d2c6f155d80c3b4a02d41ce7da28a6bd21c9cbe8217"
+      "bytes": 549724,
+      "sha256": "c05a2c101ad9584fa75326bb36a321c8c7adc69e97dbd99a8b097dd4599c78fa"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69800,26 +69800,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-banded-krait.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1965888,
-      "sha256": "642b65b8bc0b7f19232a0f80a17f8e9985d57ef1508614f50a8a5a87ca54d450"
+      "bytes": 1966572,
+      "sha256": "33cc74e6b1704076ce2bc214715ba7e9800ff8f8d59980af9cbcd80045863bb3"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-banded-krait.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 999928,
-      "sha256": "842a6728e658145b21732bfc84714649f9300dce19b1c95b28e28a48265ebe1c"
+      "bytes": 999500,
+      "sha256": "11c727854079ff7762fb9726ce83c6ac1badd7b2830ca7e81195afbf37b6471c"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-banded-krait.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 552964,
-      "sha256": "67dbcce50eecee763a96be90573dd65d628ab5dfedd93877ff54618c13a9beb1"
+      "bytes": 549716,
+      "sha256": "0cfc2291acca24343d840c6b43eaa0f95ac22c4213926c85e4ee970d9e55e309"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69854,26 +69854,26 @@
      {
       "level": 0,
       "path": "models/reptile/common-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1997612,
-      "sha256": "58bd1327d7735b2fa0c988f72542ae2ed86383a89540feea838fc21c1abb4812"
+      "bytes": 1998052,
+      "sha256": "0f6bb52917a96a7f14529c156e36c8d09ed4426ee674bbd1a7b7ef1b7ad2703d"
      },
      {
       "level": 1,
       "path": "models/reptile/common-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011460,
-      "sha256": "8e9cb1bfc4a81a7fbfd5bfbae7a4f331ddf486e6a9abda6cafce9864e82e3841"
+      "bytes": 1010900,
+      "sha256": "3e4ebabb1797dac32a4b7343ac43aa4dd649c3f5728cdd0477be4228b415a09b"
      },
      {
       "level": 2,
       "path": "models/reptile/common-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558620,
-      "sha256": "a1a679b8fcfea098f332a9532d8a6e3b48e04ad0fdcabd91aaa57f9a0debab0e"
+      "bytes": 555240,
+      "sha256": "b0147f7d7ca5959e7381312cd82549c14b063b481750a45a79bdc7629f7e703b"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69892,26 +69892,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-common-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1998328,
-      "sha256": "fbdd55bf176c4e9bd05847c32282d4478ca26df1e2ea9e70d4c75ed97472a8ec"
+      "bytes": 2002508,
+      "sha256": "5a5f90ceb448fcc139c848f18e182ce4bf3bc91e2e7a22d303c05eb96cda75e0"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-common-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011792,
-      "sha256": "d3dd7b8c696f0cf4899b011028e6964d571a0cb735948334b2f2a3b519ddc3e3"
+      "bytes": 1009968,
+      "sha256": "c04419367fd4b1a3140659f9a2a7a77ad196abea34feb9a1cf708567dc12dd1d"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-common-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558640,
-      "sha256": "9ca3c793efefa225509a7194d6b73ea8149c74ad284af56289b6a480eb67ca30"
+      "bytes": 554316,
+      "sha256": "ecf59306286ce06df11256db5f6b5d67ed1f6a327c5b52e56d0b464b07ad45f9"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69931,26 +69931,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-common-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1999292,
-      "sha256": "89453a3174e5af286a4a9d288fc88d3d376579d50e6967fb932c9d9ea593ee09"
+      "bytes": 2000024,
+      "sha256": "b271c32f3079d018fb929b4efad296b91bb5f016b0ee56a6395b8f865b23d5c7"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-common-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1012080,
-      "sha256": "83a87bc9f5a088ef79498b16b7de2871447d8806388b6cee1247dfb22deedb93"
+      "bytes": 1010588,
+      "sha256": "c3fe0d25782dcc000ae5b6a01f68c0eb4c8882763afd7f5f070f40c90f7d9b84"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-common-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558836,
-      "sha256": "38825ebc190b5a34812f45c6e62b2d4396cb4164eb855f920b83fa438b579d1a"
+      "bytes": 554780,
+      "sha256": "89a10a4a1c15d52587c76a5bfdd9bf39ed11d5a224a0694508e84937cfcf2b7e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -69987,26 +69987,26 @@
      {
       "level": 0,
       "path": "models/reptile/western-ribbon-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1983948,
-      "sha256": "d665699a02a218dfdebe3217c166598047e6cb26774a5cc5f8e3e169ad49c571"
+      "bytes": 1984468,
+      "sha256": "92526240758a244c37a437a3753b9ce0c4a260a2eb7be77fde5c6a5d8ee8e7f2"
      },
      {
       "level": 1,
       "path": "models/reptile/western-ribbon-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1001564,
-      "sha256": "bb659664fc5532b25bd5610014174b1172342f2137b652a2a557d3e46fe91a00"
+      "bytes": 1001020,
+      "sha256": "d39de66c4fb30aba71eb18190f6848a5b6b2cbb25c48f66f54df4ca1a697e2d7"
      },
      {
       "level": 2,
       "path": "models/reptile/western-ribbon-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 552840,
-      "sha256": "6bc56f9f5944c23a181af0f58ea2ac94b9da111e4176710dfe9e5937c4e206a9"
+      "bytes": 549564,
+      "sha256": "af081aea7e0eff1825cccec3daea6265eb19187b9afc455913a36e1ded7654b9"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70025,26 +70025,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-western-ribbon-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1982444,
-      "sha256": "e506517e22c7e6bf198a117322f2a8200f6b31ef2365379f5ee1db4c6eaa53f7"
+      "bytes": 1983052,
+      "sha256": "5b7944cff2b8fd9c3c7b0c0047f1e218ab6cd009bd479dd7abd703bd293d53c6"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-western-ribbon-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1001664,
-      "sha256": "59708f56a66c88103e2d4bb47841397d548a43b37af7d47f57a9595ef33204e9"
+      "bytes": 1001284,
+      "sha256": "b23ebadd637b471aae1f1996c9a48b73d04bba08035cb438fbc2291924656bc1"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-western-ribbon-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 552828,
-      "sha256": "1354dcd770358acfea7450e85235905139f0b647c63f26c4ded52cff1d91e756"
+      "bytes": 549636,
+      "sha256": "4de01a791394b6fa998305255393b78efd3d97d35eb159365b182ec43d959ab1"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70064,26 +70064,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-western-ribbon-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1983252,
-      "sha256": "87558e050f3872ebb3c80be0380c3be308b5231c4b7d39cbfaf00e9d04aea390"
+      "bytes": 1983820,
+      "sha256": "30990c87742fe99f9b1c5730463168379dcea3c23ec6a145afef37e4af0a970c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-western-ribbon-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1001440,
-      "sha256": "401dc31b5f808ca0bfc64c9aeb43c8506bda20a75d5833afc5a447f8b3a20a41"
+      "bytes": 1001004,
+      "sha256": "02e04deadb09e1ee55a05bea8a5f85c799038f31f30829359441253c8d660744"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-western-ribbon-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 553100,
-      "sha256": "6228a73875d069f3d47b7e0cd15f01debecf45dfd472797057edd10bb62e4a14"
+      "bytes": 549788,
+      "sha256": "62522c570deeb5d27d652e212968b21688cc89aca20447cfe76f8e1f4c6c3691"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70120,26 +70120,26 @@
      {
       "level": 0,
       "path": "models/reptile/plains-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1997776,
-      "sha256": "f979c255b1754ecccc4796df8fb09270dbf16d457db423915ee630305a0c35d3"
+      "bytes": 1998224,
+      "sha256": "9b4cfdd94b9126b7e568798862995997dfe77ab2194fe2c6ea74ae277aa71581"
      },
      {
       "level": 1,
       "path": "models/reptile/plains-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1009360,
-      "sha256": "1e1cf51a9f8d681770fe4fcd34e69b30b58a064f980b3c0c9fa6274ddbce4160"
+      "bytes": 1008944,
+      "sha256": "10ae6533e7d28151a36720c8691e43be4474db5cdf98ffde1f63689edf257965"
      },
      {
       "level": 2,
       "path": "models/reptile/plains-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 557148,
-      "sha256": "ba378fd284c41617ae34a1a2fb6b44d0727645f7b9d30cd826925a66481e7239"
+      "bytes": 553844,
+      "sha256": "de522d20e74f939caea6f6d7fb91c3e031ca24dbb2b7de8648f84a96eedd3dc0"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70158,26 +70158,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-plains-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1997376,
-      "sha256": "a48aa6d9ed4bcc9421d6c8b1342211437c7e75b137f94058b8f3f9d0a7542fdc"
+      "bytes": 1997832,
+      "sha256": "0f06ab697c50c2f6d7b49c696fd758725dddf1256bddfb5599214d0b4000a99b"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-plains-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1009780,
-      "sha256": "c65feedfaf3e27f71494e4aef5c5217c34169b79e78fb425929e6a68a43fbbfa"
+      "bytes": 1009308,
+      "sha256": "7f787c2db818917ddf2611d68341a0b23ae3232ba5c425c20dd422259f7bd438"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-plains-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 557328,
-      "sha256": "9e94b7e81dfdb26634cc445ab555387a503b286e4d603786da8db5c77453dd11"
+      "bytes": 554072,
+      "sha256": "f06ce34ada30c7133f816be7f78956412d54512d9bd385111c0c46472db1f63a"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70197,26 +70197,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-plains-garter-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1996516,
-      "sha256": "e879282cdd17a788b21e18ca52d070185eed5ef7de7df767cea229bf4b1db0ce"
+      "bytes": 1997000,
+      "sha256": "f614aa54fdc89e2b69c79df01211da2a4e8c65d2ff306dbff0325cbe681ce8aa"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-plains-garter-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1009176,
-      "sha256": "ee989c09af64bb0aac39db0107de7b98571b373368c72e7311f2c48ec4b85a68"
+      "bytes": 1008616,
+      "sha256": "3308cf90ce30e6edc2d0f055c73ce9738c2625b14d58435233daa127c899b55b"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-plains-garter-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 556888,
-      "sha256": "3963b584377c8430e9d574fe63875cf7b349cb196f1cb4d959d6bbbeacb51d91"
+      "bytes": 553636,
+      "sha256": "1b5d5ed689c130e320b9f63a41e1533eca194ca3157ff6f45823e08417799b7a"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70253,26 +70253,26 @@
      {
       "level": 0,
       "path": "models/reptile/ring-necked-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1967500,
-      "sha256": "29354d8388c6a449cf19fc716dcc89b7b28aaf357ad3fae621c9182eebebaca4"
+      "bytes": 1968164,
+      "sha256": "9cb5b66f50a8335c54cfdc007a509ed3a356894b8b8bbc126dce695540d32221"
      },
      {
       "level": 1,
       "path": "models/reptile/ring-necked-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 994208,
-      "sha256": "1a505726699c40983dd2f90b8b44badd4b3e84a08cd4bf502da6c2d12c1376f1"
+      "bytes": 993736,
+      "sha256": "62e6a3dc228e4908cefbcb72ab70b855a766383a70db5efd4c28ef3618841105"
      },
      {
       "level": 2,
       "path": "models/reptile/ring-necked-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 549032,
-      "sha256": "59140ef5c3ba51c9c8fc6ecd5b9aa10b13dfcecf22d88adb309c5f846a33e342"
+      "bytes": 545784,
+      "sha256": "b817acb9ea447d4e3ace362a74d70452ba72e8762133ecd263f3ba7f07c935d9"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70331,26 +70331,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-ring-necked-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1966612,
-      "sha256": "c298865c8a45a8f908cd8529e1bcd2fc59671910e5e9cb90d671eaa35aa09d7e"
+      "bytes": 1967316,
+      "sha256": "e8432a3d9697fffc2a7f1d711d1087165230f98c6a92ff4d2d3331ab118ca7eb"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-ring-necked-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 993784,
-      "sha256": "4df1d915b60633b3e1ecb0bd2338035efb7574a4f4af5638a63beddb668b7cfd"
+      "bytes": 993384,
+      "sha256": "b9c9aa0262408a074139d59b92148d48585280a91816480601dc226a1cc51fc2"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-ring-necked-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 548872,
-      "sha256": "5fba3e3f53bb4ce0f708480448e0609302b65cb14a94bbc7a5076cdde53727da"
+      "bytes": 545660,
+      "sha256": "9cd3d48477a3dd9bb324fca0e806f4b7e6a1ee7ef1046c657f4aacddc7e73a54"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70370,26 +70370,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-ring-necked-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1966896,
-      "sha256": "dd5abf4084ed5b16dd7aecd5897b6a7b35e371ae1e5083c02105f694f9f4cc96"
+      "bytes": 1967492,
+      "sha256": "3c50b8fceebd87a11995385d0c90bcddd9ca799397ef77619191e2fd2d2f9b22"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-ring-necked-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 993948,
-      "sha256": "92523e16529433d815784cd9b0c764581973ea572c2c614eb46e31d5b7ce8533"
+      "bytes": 993480,
+      "sha256": "d96ea29fee98c23e18d0b8666c195e82f65ce000c560dc1a9e99758418fde69c"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-ring-necked-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 548872,
-      "sha256": "0986b1f60572134da11634ceb5476c295e9e5df55ccb64fc7712e03f7363d1ed"
+      "bytes": 545628,
+      "sha256": "b02c7aaa05b5c0b54d7a6b3244d70dd7f844f67271cf28bd78dd90df94e5b3d1"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70426,26 +70426,26 @@
      {
       "level": 0,
       "path": "models/reptile/rough-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1992604,
-      "sha256": "50a62d85e5d2fde2c5c54a3678619295d1dcad87e783ebdbc5442bcccae15684"
+      "bytes": 1993264,
+      "sha256": "3758e8c9c1acad3c764cb8b293b732cd9e98069837f26df708504d6603a90aea"
      },
      {
       "level": 1,
       "path": "models/reptile/rough-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1004484,
-      "sha256": "acf2d0cc054a3e06857e7d888a8676c7e05b236c038dc8d1fa6ab97ec79c9047"
+      "bytes": 1004044,
+      "sha256": "96b1a76a23d9efce01d60e93547802f3de2c78dd5b3733e9d5a72e47be793bdc"
      },
      {
       "level": 2,
       "path": "models/reptile/rough-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 554276,
-      "sha256": "76df6e21033a48953c80ae319d7c0186c4241adb7f4db2a279932a53f33cb2c9"
+      "bytes": 551064,
+      "sha256": "10b07d3fe954cd119b1a26a422951bf38e9938cc03e31476e293a4dc55b919da"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70504,26 +70504,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-rough-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1993308,
-      "sha256": "6ef9e98d07b649ec063acafc4772f5a66cc8833bbacfa45d70290723bd500921"
+      "bytes": 1997672,
+      "sha256": "d5021e7f6101aa96dd78028f0c0e71bc0f5f3f01687bb36d3233f05da77d15c7"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-rough-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1004484,
-      "sha256": "5818bf26e633c66a9a04b40461907c9d462caddb77e12a9021f2c062d39a5e56"
+      "bytes": 1006072,
+      "sha256": "09c3204da8791ab9b45fc306bc738bc94b4297b7bbe93edd271674a576ce3e59"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-rough-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 554444,
-      "sha256": "34d8507a09764d5110610588144cf60484a2028c353db5ce0025308062f46463"
+      "bytes": 552132,
+      "sha256": "af0f62700099d59ef988f57992d5b8b9373929b8626379614d759e045b50bc33"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70543,26 +70543,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-rough-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1992352,
-      "sha256": "32ec9f5af52b7cb28c2d4d8342cfb9e1826eb562fd96d1d43c51010145559e49"
+      "bytes": 1995120,
+      "sha256": "4ff858fad9f9023ff9db5350de328e5ebe59c9d3e4699e2a793e14adf93c7b9d"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-rough-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1004356,
-      "sha256": "53eee291989c0964018a93b7cde4076bafdabe3b23e7c213e9abc3ed88a79da7"
+      "bytes": 1004664,
+      "sha256": "77380095d513569b048c0632fbd5dd839be2a4b460468daa0244e77f5eeddb18"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-rough-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 554056,
-      "sha256": "9aee2f5492e38f6a6f221106d4fccd7015e1ddc2f84e739f69d517933b863c93"
+      "bytes": 551464,
+      "sha256": "57ecef9b0e03ed44d5fbf783b3f19a40cdff095077d18c887c146ca6d1f3de94"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70599,26 +70599,26 @@
      {
       "level": 0,
       "path": "models/reptile/smooth-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1976104,
-      "sha256": "0543c01ad7ef751de5a67978e0231a20fe515ab37acb9e359b114fa45156361b"
+      "bytes": 1976780,
+      "sha256": "b518310a2dba149fbdc9e4318083af98b681378d60201bb3d2ef792c452c1703"
      },
      {
       "level": 1,
       "path": "models/reptile/smooth-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 996492,
-      "sha256": "43d3491ee46c00212c532ef6273ae8bdf6c3af083af1a3f0aa4422d62ab67875"
+      "bytes": 996056,
+      "sha256": "b55d7004bd6d708484095f6bb33dbbe119ba51d69d9787b13161669346b92458"
      },
      {
       "level": 2,
       "path": "models/reptile/smooth-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 550084,
-      "sha256": "96ec8851db115e15e582c21b1cf062965c163f448b8314550ee0b5c46a3daf75"
+      "bytes": 546840,
+      "sha256": "13ecdfd8a8815631d6c26a1b87cb45ae980fad1f75784092c82119fb7717cb24"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70677,26 +70677,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-smooth-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1975056,
-      "sha256": "4c11a325be5214519c14002075e29d66684c8a7a4c3d48b1820f0418a4e57c04"
+      "bytes": 1978456,
+      "sha256": "32f25c28b60519201db162abcc707bef83fd98fa4f8138273f061e5c6bf73b98"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-smooth-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 996300,
-      "sha256": "27959337a6c993e9369e0fac7752479c9ae392f5b034884d9e8e33d58390ecfd"
+      "bytes": 997172,
+      "sha256": "7064b720f51f69ddcb1df40d3e0345c997b38bc4c60526799a12cb70b1f3e6cd"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-smooth-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 550232,
-      "sha256": "a8f8832c3cdd41311055e7d5b0974f74b5a8e58f5b698d5e6f374f57e1f07495"
+      "bytes": 547236,
+      "sha256": "f03a23bc837d932a38a77076fafc301a43abbe9b34eece2011b0156b8ff87ef0"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70716,26 +70716,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-smooth-green-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1973180,
-      "sha256": "42629091106223de1100b6e2cbeb73a17b4547b8cb68d397076ee0d48560e01d"
+      "bytes": 1975900,
+      "sha256": "f5b7434ed1372b7b159910ffd06b0f01b4ed9961d0429361e5986ade1a47a16d"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-smooth-green-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 995768,
-      "sha256": "8a84a692f45a80426dcdb5eef81790ecd5c7514898e90aed8cf4e9309c488d02"
+      "bytes": 996184,
+      "sha256": "5612bf8326f2b6bff7532b562423423262d1db846b87e439fc1d0288f52f7381"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-smooth-green-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 549708,
-      "sha256": "a7420b223852e82fde1fdfab574d89c6bf2addcfc59e0e9c1e211494c4f07b4b"
+      "bytes": 546804,
+      "sha256": "87574cb4ff85227c76e0351f061b83b4009311b67fdca7ac134a761db3134936"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70772,26 +70772,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-indigo-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1923616,
-      "sha256": "da4ea89a70d1eecaba32630b525ead4e01a96b88684d0f85755b5c4136ab8c09"
+      "bytes": 1924180,
+      "sha256": "a7e12761c32095573291be2a94c98288a282099102a990781d19a2a1accc8633"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-indigo-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 969864,
-      "sha256": "7162540c297915794b600a21bbf0a2e40644052c0d2f30942ef4a1cb09ae967e"
+      "bytes": 969360,
+      "sha256": "671179e327ba3b826095976909e70a2cbeb3a5cc8b8b123fba10cf2287da2976"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-indigo-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 534108,
-      "sha256": "c9c509ecb4338d7c80f49af6c5431e41b59807994a3149acd0478ac70af50e3d"
+      "bytes": 530848,
+      "sha256": "aa5c5cac67ca992d86578d9a62a1e353a322bb024fe958c3c0ae227879b28d38"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70850,26 +70850,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-indigo-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1923020,
-      "sha256": "7789dcc6efd5a394dd36c0d4299b7782e75c56ab31e853d66a56affc7ad34748"
+      "bytes": 1923592,
+      "sha256": "88942f2cdbc0c2903ba2332fe0a9fc7ba3b9169727ea91078a5aa0bb418231ef"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-indigo-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 970016,
-      "sha256": "1d720485f3c87f325ff5647486d8b2dccb4ef2e1daf565aece3944a44c9e2a26"
+      "bytes": 969588,
+      "sha256": "c6081d217682c2f53e0ded2179b15e58603c82a43c73cca0eb730aa8b118fca5"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-indigo-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 534232,
-      "sha256": "cf6f993f9008f44a48a1b22a5bc75892405856b479ab7b7ff6920cd0116bbcba"
+      "bytes": 530932,
+      "sha256": "a678c58a665098963e176640eddd31a62c514f9092d75dcf52537c4f6c335fb6"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70889,26 +70889,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-indigo-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1923684,
-      "sha256": "20813db7bb69bef5b1c17aa84a36b5a2b1d7b0e4473b26d15eda12aa6b329c34"
+      "bytes": 1924284,
+      "sha256": "e62a6b22fceeb98b94eeb72296941ccd9c58f103a7a57f737adec142063427e5"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-indigo-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 970264,
-      "sha256": "2e24aa0ca5cbb23bba312dee69637159553957f8344b1c5de591033b551af851"
+      "bytes": 969812,
+      "sha256": "e4d7183668cad10fc6cbbb29d2e813d69231fe118da34cd07009acf22c10b460"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-indigo-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 534072,
-      "sha256": "9ff808a052d4f4a37480d743b400fb5c9e30b5fe72db28c8551ad7cb2ad5e5fc"
+      "bytes": 530824,
+      "sha256": "82b7175bcf3a0f85d211569029396a9c5df3ae10c5aec18d6360a36edd90476d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -70945,26 +70945,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-racer.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1901968,
-      "sha256": "6181f01ae107780a0735cb1b23cf837e1162dbd93ecf557a3ea6762d7ef1849f"
+      "bytes": 1902824,
+      "sha256": "1a5328e2cfeaf488fd728a1de524365331a9b4d8ce4e39ff95cfe1456f1189ec"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-racer.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 959808,
-      "sha256": "5d2083ec2e3b142ac9b6d98046bd4d6135850a5d6795898cc58d9194a40a2ebf"
+      "bytes": 959476,
+      "sha256": "e71d6cafe75942128f56966dd6091b4517f65dc4c39660c6e0c775b004f29041"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-racer.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 529976,
-      "sha256": "79b9649719f7fa1285df6adf33041c192710b43a3ac77abd0ae9e1a19e323a45"
+      "bytes": 526784,
+      "sha256": "1c8f51a4fb15bbf449cc858b767f34e94de0b7ecc81b8f255fea6cc71dd81211"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71023,26 +71023,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-racer.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1980524,
-      "sha256": "14360911d96049a0bfece00b0db890d497b0afd54a2f1feef6ceeeb62c6228d3"
+      "bytes": 1980928,
+      "sha256": "3378caf3beae6cbd5e72eda3908c82cf7fedaad3371a3d0dcd7e3bc05b897e68"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-racer.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1004012,
-      "sha256": "691319df97ba060254b91104d024a63e0c5ab3119e43bd213b516099e54b9697"
+      "bytes": 1003572,
+      "sha256": "4f812074fbdb508eea0c1b386b89eb066e6cc5fa131dcac975330032175f6521"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-racer.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 555336,
-      "sha256": "df67dca7ddae1a1cb36f719134ef6b2994e3f62532f8417e0105003262f082e4"
+      "bytes": 552052,
+      "sha256": "5c2dde9abb1c5fa89cdb044fe9f7db53beb3af99045f1789509579a1bf7cbb63"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71062,26 +71062,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-racer.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1981064,
-      "sha256": "b1eb2c560d725cbc241a87536ee35d061cba70564a904856f8edfb860744ce4c"
+      "bytes": 1981524,
+      "sha256": "d0c394e3bec407ecc83a578d08e43d4d954eec583725ba2653a71aa679c9e2b5"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-racer.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1004704,
-      "sha256": "4f9b1ac2f48478d121a70a0a35d501c22305efcfea7f813768d697e4fa908f52"
+      "bytes": 1004284,
+      "sha256": "27601b205ab139c2227eba6e000c104d6d143c09d5b8410d11518caff63d510c"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-racer.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 555256,
-      "sha256": "40cb7610103c032ba59109e2a62fb7a9892065ed066593d33901f94c468a81d7"
+      "bytes": 552036,
+      "sha256": "49407b06b76c0d5caa7dd1f5d4f2ef33ff4cd18cf9ca837dc88e869c8b1e9dce"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71118,26 +71118,26 @@
      {
       "level": 0,
       "path": "models/reptile/coachwhip.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1970272,
-      "sha256": "f6e57d328b3ba0af89b7905f0d77ca53543b97cdfdca7f55c9702ff9a6b90722"
+      "bytes": 1970708,
+      "sha256": "ef63df74258e48fc2558c8433f49e85e9f4a85d890168844fce45cc4a5756c31"
      },
      {
       "level": 1,
       "path": "models/reptile/coachwhip.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 991844,
-      "sha256": "bc2e888299e66728b4b8a7432a9a42d06cc5981703cac96617928c31dbf90d1a"
+      "bytes": 991464,
+      "sha256": "05475a411804c9062b2e9572409ae6f3e92fe62ab4437472248768cdb91eb60b"
      },
      {
       "level": 2,
       "path": "models/reptile/coachwhip.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 546392,
-      "sha256": "8102170152ccca139afeca043ff66d5c10e4a258602ef99f5d75b41db9bdc916"
+      "bytes": 543088,
+      "sha256": "40573b95eba2912ad34d3c9c1bd1ca9cd3a97628a61bbd3623f50755e511bd83"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71196,26 +71196,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-coachwhip.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1995544,
-      "sha256": "b33dda5baf9af47835f76855bc9e81e067b7b7fb88e368bf87b1c5fa0da06b2e"
+      "bytes": 1995944,
+      "sha256": "db93c2343b05499f043f4bdcaf886933bb8f266c4960ac70b6b5e2ab9d080cc8"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-coachwhip.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011156,
-      "sha256": "871a4f8a8730ff4b0256214f201d61a855361daf07b3cd22032a3b3dd7f13096"
+      "bytes": 1010652,
+      "sha256": "ed0895d5149a0a3250e51ad24afd77b6994d74d4f1fa966d22c2d48e1bac9e37"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-coachwhip.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558556,
-      "sha256": "1039eb630c07587d15b4664aba91732c6fdb4f5c5ee9792437a13b267b071a03"
+      "bytes": 555320,
+      "sha256": "a6fb9dfc02f84d8e4dcc51313eb9d11a21e7588fcb76ebf94bcc49e2b60710e7"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71235,26 +71235,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-coachwhip.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1998012,
-      "sha256": "563c2efe4e9ab527bd64f276f69256cc735f89e25b943c6f46e35ad4e6e537ea"
+      "bytes": 1998584,
+      "sha256": "413e4d1eeb6178cf51ae7d1c27b3aa31a619bc49bf60b5b84120c180c0c99b5f"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-coachwhip.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1012380,
-      "sha256": "c33d4de42a55d412e940932b96942618d297fb770c3ecfcc8479fc2e0f3fd133"
+      "bytes": 1011976,
+      "sha256": "af83341c4049593f3dcdaba56344888e94ebd98a2f908c812414df9a03e87111"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-coachwhip.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559012,
-      "sha256": "9168ecae0974f6f98b873bc068f61f6537f15c404b9ccd8d2fc471ee79aa4497"
+      "bytes": 555816,
+      "sha256": "00d3eacf61f56f4c7a4ac4fcbb54c57fe4405e86d96393705ea3b6ab09ffb34b"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71291,26 +71291,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2023660,
-      "sha256": "7d17dea5ae853a563c12c6694d86c500a8accccc64eacb6961b5afba0af5d9da"
+      "bytes": 2024236,
+      "sha256": "af9d012c853ae46ee2ee1090f88dff7cd7880bc9814da5b3e99855475d3da2a3"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1027304,
-      "sha256": "f792e90791060fd83b5a5bb08ab6d0f4bde5de8ee29f284ae8400bbe3d8a1edf"
+      "bytes": 1026844,
+      "sha256": "00a681699cbea871c42012540c365fb274890d16777d73cf55b42fe24f02f6b1"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 567432,
-      "sha256": "a60abd9fcb0bb7da607ab9b150c9e8dd6643d440af72e79fc662005fd3e3e892"
+      "bytes": 564172,
+      "sha256": "abc24cb748e8fbd1173f579eb2403feeebb98c0ced881d6e8824bdb4a359a1db"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71369,26 +71369,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2025084,
-      "sha256": "94f7a61c7cd6d3fb734de40d6034f64d06dcc04e8cbd7ba4fff53226574e742f"
+      "bytes": 2025660,
+      "sha256": "d09dba6d8b6dd2504b64e3ae06507be8b205973f25aec92168174f5fc537bdcb"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1027748,
-      "sha256": "49a0bfc06cd24e07f16142f2446edb615032fe38d7498d26e1e2f23b8fececce"
+      "bytes": 1027196,
+      "sha256": "0362aa29b86601acef223d92e796673bb5ff335992a01ecf24133fef7e2fbf71"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 567928,
-      "sha256": "e97fa6308587e02090c98abc656c4f9c058fe11ea2976bf0b8da9c7a8be6c5f5"
+      "bytes": 564696,
+      "sha256": "0589adf68fe8ae4f2e6860881d6130a3e3c1187152869a4db6e41b1c8a52acd5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71408,26 +71408,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2023744,
-      "sha256": "6bbabe8cd78f12c1965c1e43a92880963f67cb1c7d4b9deaa6d3cf3b0f449d25"
+      "bytes": 2024352,
+      "sha256": "f685df2b6c1fc79f4d9fbec2d11666d63cbdacb39a05dddd58337aa65e623303"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1027352,
-      "sha256": "2272dd39d701f45082451e3112520318aa0e1134e087bd9b81669b056cece1f0"
+      "bytes": 1026848,
+      "sha256": "989df0d835b38b9ff2aca36e821045575266013dc56180505a13b83e5a7c373e"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 567464,
-      "sha256": "c0eaa1f14ab16fb643191a8100b8bb3724307a3dde8826538af1c43de7ff29fa"
+      "bytes": 564276,
+      "sha256": "f83ebbe55db7c8f25ae12eed105fe34a11f4de77db638e3a37e6e88ab3735a86"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71464,26 +71464,26 @@
      {
       "level": 0,
       "path": "models/reptile/plains-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2059056,
-      "sha256": "0b1a6a30df7129695674e8776572037cc888c4d866c8147e87db7bf409875cb9"
+      "bytes": 2059628,
+      "sha256": "ca56941c6f7bac05bdb879b56429da6674b9a00d8c17c63867dbe1a9daa29737"
      },
      {
       "level": 1,
       "path": "models/reptile/plains-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1046384,
-      "sha256": "227106125cb0c6b1e10371ad3dd55af6cd8345398f9288ac42482794908d8134"
+      "bytes": 1045904,
+      "sha256": "ce6561093ede14ac699e59d77700b2d5622df24f1bf344f45f6160e331ce92be"
      },
      {
       "level": 2,
       "path": "models/reptile/plains-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 577432,
-      "sha256": "ecb58e560ccb46fd7a23c673efecaa6954e7fc92ba20853ff541d937324b5ae8"
+      "bytes": 574220,
+      "sha256": "9891bbf1d8a221d0499adf90a2d30a169d0b8b4742c20e81de1fad83bf15e46e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71542,26 +71542,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-plains-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2060304,
-      "sha256": "5d7c80fa50f318cdbc0cafe1a5f1397ddb9183d525b511d0d82384e4ac709ef9"
+      "bytes": 2060840,
+      "sha256": "86b2f1a4954faadee12756678bbed0844fa2f07e6627afba449b450df4314e2c"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-plains-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1047108,
-      "sha256": "9e6bf59de5a0af9c86869cf3c837888025c2b70caa12e01277d19c33f2965af7"
+      "bytes": 1046644,
+      "sha256": "1823acd64780cf30632de01d7886ffb8bd0a3623f171d5dee3f1a51d73ce3d89"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-plains-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 577912,
-      "sha256": "5472097d0085d2aa88cfcbc8f301bcb28259e193929cc14fbfeca3caabe36da6"
+      "bytes": 574676,
+      "sha256": "9a69c7381eb963a1c1d7e4acd07b09cb178cb95e42ee2c3c93d667a74312010f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71581,26 +71581,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-plains-hognose-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2059592,
-      "sha256": "32454004bc7be8d0205a65860dfd8ff60c06a22c62c30099b821e08d43caaf38"
+      "bytes": 2060060,
+      "sha256": "089cdb61987adf16f78914a0f991106a9ec7b74cdbbfe11bab566d1338eb8b10"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-plains-hognose-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1046872,
-      "sha256": "533df44945bef46ff1cd13fc2733c401122151faecbbe622f3d08500c51a986d"
+      "bytes": 1046368,
+      "sha256": "69030a5425dd294ad2ee2ae89e1261198586d8917cdcfe0b3d1a19eb8007d497"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-plains-hognose-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 577972,
-      "sha256": "2726b67b7715c72c9b98629fb7eeea03568bddddf4bc4ac55ff03ec74d027970"
+      "bytes": 574832,
+      "sha256": "447d6289adc300d231825b602d228e36d8377b203f6ffbed5a6bb573c84ebdfa"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71637,26 +71637,26 @@
      {
       "level": 0,
       "path": "models/reptile/gopher-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2017056,
-      "sha256": "5e9dba208cc5e4311e1772ad5cb6d0ff0ba568eac1817487b4f16a3f98908e9e"
+      "bytes": 2017644,
+      "sha256": "a5efc8ab4b417cccb0b7121e725d2a4700b2f15bfee0acb1fbb3c38f884a2670"
      },
      {
       "level": 1,
       "path": "models/reptile/gopher-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1022268,
-      "sha256": "b69dfa3c2b8779f6d20030d9eced3dbf8e34aff8926e0c312e8752822c4752d6"
+      "bytes": 1021832,
+      "sha256": "633ca726a38c6972a70ecd871b4d5a7c40ee8cf133217f75ab7c2786ab8ea771"
      },
      {
       "level": 2,
       "path": "models/reptile/gopher-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 564844,
-      "sha256": "afd27826e3421ef719ab62972acc00e2fa577045e3706fe2ecb9685ceb6cc3db"
+      "bytes": 561620,
+      "sha256": "15ad49eb5450b0dd21532aac1c634ffbaf001f02d0a061f838bcd21395573c80"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71715,26 +71715,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-gopher-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2016432,
-      "sha256": "1ca3615386e6f0270851dfe1e48275787ca82978a41f6e6465ce1f3aceafc3eb"
+      "bytes": 2016976,
+      "sha256": "c193da644b6beb73e1d455d6c702cd081826d9bf8609b0dc099eb03d4ba117ad"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-gopher-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1021848,
-      "sha256": "beb201353129d459cf83a7986246dcdd474ae1ad87b5bcaee3174184ea15040c"
+      "bytes": 1021340,
+      "sha256": "278fc30bfbeded87eb231ca9df6572e442542baf2e833455f5fa2f646e655b6a"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-gopher-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 564620,
-      "sha256": "f825dc5c1207a35ab41bb863d6ec5d87adc51bc07902db6d96fa2a4ed6fc7055"
+      "bytes": 561408,
+      "sha256": "165a61e2751d7792eadd9a7b794624afb67732b66f2b8cfbde0267777765edb2"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71754,26 +71754,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-gopher-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2018112,
-      "sha256": "7a8e9e8f05179759ec7b7e09a0fceb7d97c0dd3bad5cf4d46b19b7bc7e05a51d"
+      "bytes": 2018720,
+      "sha256": "3dda0c3f15329fb83e2fd07a8f6eafb7dc692e1cac86100d0b8836b633c5aeb3"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-gopher-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1022484,
-      "sha256": "9708c199bbb75f08577570b9b8f7433419d1d45a52b11a402636a616417a1483"
+      "bytes": 1021968,
+      "sha256": "6cf360583602966af37c12d000326b9deae7e991f3bb897e2ff9e4bed5d115fb"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-gopher-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 564912,
-      "sha256": "e88de11fa5d25246fe9b40d8a5382eda7326fc134b3acc7bae2a57fffa937c4b"
+      "bytes": 561668,
+      "sha256": "f36ee9122c0864e237e8456177bd31979d0b73da7d3bb6c7d1be7ca5f85193de"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71810,26 +71810,26 @@
      {
       "level": 0,
       "path": "models/reptile/grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1992216,
-      "sha256": "2a8a30efb71f802122d524528f11c11abbbd4b2edb7d9dd56395cd051513db76"
+      "bytes": 1992724,
+      "sha256": "034ac5eee73261a2588a3613c43cf46b7a163af14572a173ce30d30125d4c6c5"
      },
      {
       "level": 1,
       "path": "models/reptile/grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011120,
-      "sha256": "745be4f06f91281a1430be1ee5717f609af68dce7ca43efe06482c03c5fc5d8b"
+      "bytes": 1010580,
+      "sha256": "3ffa2648d0e53ca2aa4e411ba36aa2f47a16585cc4a7a78d0809275a8a90b895"
      },
      {
       "level": 2,
       "path": "models/reptile/grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558488,
-      "sha256": "69de34a005879dc002338ae89f2125d513435f1767d948a4161bf9c8a3983457"
+      "bytes": 555224,
+      "sha256": "99edcb632d475fa6bff69585bc305d256ee9f4466d68c721f90de66a066dcf94"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71888,26 +71888,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1993532,
-      "sha256": "a84c6e943a2468a69d12ca35763e18df360451174d730a3a0e69a3a766d04de2"
+      "bytes": 1994020,
+      "sha256": "9f0f7c8293ae5d5f68a2ff6065206faded4e2b95b5a0ac004cdff4e5f5e9e632"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011660,
-      "sha256": "18b614c797ab1cb9bda8aac67897b83e0f7d06b0b1173837f426d81c2bdff40a"
+      "bytes": 1011168,
+      "sha256": "ad24f7653129ac32e295250f7ed089583e61b62f093e276f72e1a285b171686d"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558672,
-      "sha256": "638b24d97c50fc0595ed20592575468f8fc3cf94faf009dc2f478a8764973cfd"
+      "bytes": 555476,
+      "sha256": "9a4fce6e2e631653658c0cd0fed6844d58a7a4565592947339da325e2ba99abd"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71927,26 +71927,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1992212,
-      "sha256": "eda56c5747040a542aeab32faf852dbf7b6b7792ab09942558356b2c8653dcce"
+      "bytes": 1992620,
+      "sha256": "f254b30a9e14fbfa8b1551cd0ce27eff2cf4400c89cf132bbe0a5122b68c0af3"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1011408,
-      "sha256": "eff1b12460f23305910662d911a3fc7ec551c7017cc98cbd8dcfe53cf591b2e8"
+      "bytes": 1010916,
+      "sha256": "f11d63a050134eb5483f9b4e137bca755845fa472e759479070b289a51d7b3a7"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 558800,
-      "sha256": "94cdccf6f0c0b44580eec6e5bee3c73867691bccab028684771629b4b5148b8f"
+      "bytes": 555580,
+      "sha256": "362907793d6974b70bc76823a8bdd210508736b3ffd8bb0646c85575f75d1fcb"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -71983,26 +71983,26 @@
      {
       "level": 0,
       "path": "models/reptile/barred-grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1995440,
-      "sha256": "70f40230498aa08fc132ac127fcd367c914d992b33aad4cb5235599ff23c7f6e"
+      "bytes": 1995960,
+      "sha256": "fdc433dcd3b4af9359476bcc99058521ce2f7a4e9fa3919bc4622f29d83f0e0e"
      },
      {
       "level": 1,
       "path": "models/reptile/barred-grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1012884,
-      "sha256": "e3b712505163ab02c7ff9f5c4894bc0793325dd255b4893335e04fe670af64e7"
+      "bytes": 1012396,
+      "sha256": "9a45988027c0d320b7f78708f5356c14fac111fdb3340563f16c87d7a95a747e"
      },
      {
       "level": 2,
       "path": "models/reptile/barred-grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559776,
-      "sha256": "4304eda906227937e7021667b85ba171a287a2c7e7e7e689683b70a6327e953c"
+      "bytes": 556612,
+      "sha256": "c527274e63f0d4e9ed516a85b41e11587c07be3305a66a52abb28bc93409e67e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72061,26 +72061,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-barred-grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1996612,
-      "sha256": "eb2ed3ec2c8d8689776b65b885f27cd9ff3ae3c8e542fb34e10b109da69736ba"
+      "bytes": 1997208,
+      "sha256": "712aa0f0a360d50a6d16cbc745441b87ac9acc1ae945c1e789e5b153bd908192"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-barred-grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1013496,
-      "sha256": "c5823b5b16171f1aee4266c1791ebce548012d535a3983153f7ef624566eea3d"
+      "bytes": 1013080,
+      "sha256": "7d8803929d125d31626fc482d703063400c3dfa80bf939af10979e539e019584"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-barred-grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559656,
-      "sha256": "0e28021ddede59e070d43ee7d1e7b1bb308d2f9d3fad5870238a65c2777e8e5f"
+      "bytes": 556468,
+      "sha256": "26064b06960bfa8afd1914ad6f6d633634297c36915748413186dd2a7a8e3af0"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72100,26 +72100,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-barred-grass-snake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 1995512,
-      "sha256": "99accbc8dfd526957320872f5112bf7840f91981592d01084997d1e76b1f5ece"
+      "bytes": 1995936,
+      "sha256": "87047497e577290c37626c34f46a03eb2ea5cdf41f83bbcf1e9dcdb174f10de1"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-barred-grass-snake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1013156,
-      "sha256": "068adc09af3dcff765d9ebee4f64200a8e6b9a381e923f07400080e81ebf6685"
+      "bytes": 1012628,
+      "sha256": "1305b07806cd7d458bf6d5a4c74bdfaae45c139402c0583756b05218c5888821"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-barred-grass-snake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559896,
-      "sha256": "515541fa476c66ba3fe3ab4a00c0a633f0eb32e04e64ad92acea36100c70aff2"
+      "bytes": 556564,
+      "sha256": "a209c0a0899605287397eb84733f8a108225d70f91e96bfbdab707a5371388a1"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72156,26 +72156,26 @@
      {
       "level": 0,
       "path": "models/reptile/common-watersnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2023524,
-      "sha256": "c96a9a0381b8db19980a816814ddeb05a02fc549690a695373bb6931ae719b98"
+      "bytes": 2024008,
+      "sha256": "85e215318a58c4413f19a9fe39ceb3b195166ef2dd57e3a7a7702b8ff5bf5444"
      },
      {
       "level": 1,
       "path": "models/reptile/common-watersnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1015580,
-      "sha256": "89aef70cc001e441ed54fbfe760781b6227e96ef8097c1dc6745186f32098915"
+      "bytes": 1015084,
+      "sha256": "a577dc646bb81ab19954bebe32782c4344fe2e6c4b929fce14942fc35f6072b1"
      },
      {
       "level": 2,
       "path": "models/reptile/common-watersnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559136,
-      "sha256": "4e0fee94b94d7dbe489e6b880747b569519f95c87892eb29da4b45cfac580d34"
+      "bytes": 555884,
+      "sha256": "35c3cee40d5581d144089d9ed5f4cf83686bfa940f57cc784f6d620b06fb6feb"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72194,26 +72194,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-common-watersnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2024676,
-      "sha256": "078fadff8f842bd89e24b2529dab944b0a94b09d6b2a6513e6ff8c50dd7d11d1"
+      "bytes": 2025132,
+      "sha256": "6a47bc1a814ce5927683c723b32c92709bc4a0679c996a9018a23be99b667394"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-common-watersnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1016268,
-      "sha256": "165d6bef43f90b06ba5db1e035cb79f11351c6c3cd945212d4daa18cba034881"
+      "bytes": 1015752,
+      "sha256": "ddca28afe9bff267213e8d0500c8648954b75db971009355f82bde013580bf67"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-common-watersnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559676,
-      "sha256": "82ab93cf5995e165ca1ea159db82ceb68a70b1f7375c6ee5a550a135a4ff7bd2"
+      "bytes": 556452,
+      "sha256": "247730c33ba3f3580657131076c3fb3e4d67e421679ef85fdc0efcb8089ce928"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72233,26 +72233,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-common-watersnake.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2024120,
-      "sha256": "b37a731cd0e3e69799bbfe13dcbe609bf62a6c997bebbc6d1dd5a18568e8efeb"
+      "bytes": 2024576,
+      "sha256": "a658722d086a893f789c48aa1814da69ce8b3229a623e9077d25db22d6b8fe50"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-common-watersnake.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1015892,
-      "sha256": "79d0f238443bb198ff93eef15e2ed2fa3ab74e7c912931227e437c465ece98ab"
+      "bytes": 1015464,
+      "sha256": "610f245d0e17b1a8a9b38ce65340ac4328546068e090fa83a17f0d94a089ebf7"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-common-watersnake.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 559376,
-      "sha256": "4c8bb2a3910f2ba6442f834f564b5cde30622dff4d016a4fd773ad93ce80ec8c"
+      "bytes": 556096,
+      "sha256": "be9b94b1b54b8df070de647e1e515bbeca03c93159d9eaf87b4ac2cc03acb78f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72289,26 +72289,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-copperhead.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2080388,
-      "sha256": "f5cd4d85b8ad8dafbf1a95915c5784777ac53960483c1c0896451ce52a4e314b"
+      "bytes": 2080904,
+      "sha256": "6b0a2edc6e4e3b146006a1b9121272c228811e117942c254b6748a108f21a4dc"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-copperhead.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1044028,
-      "sha256": "96a5ff7b6da99ea8fecaa7043da96a904ea990533697942d4ec78846cdad99e7"
+      "bytes": 1043444,
+      "sha256": "ae11f8ffbfa78bc21fe667e56055d30bd96f571b351e8b5cb3eb42f1d2b4da8c"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-copperhead.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 575544,
-      "sha256": "49dff62f3757242b9adc09355fb51666e247f59c84f575e9c6b13ee89b6373fa"
+      "bytes": 572336,
+      "sha256": "2c2762a1bc81be4329c7cbbe69d191c72274f33267eecf808c300e87dee6112c"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72327,26 +72327,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-eastern-copperhead.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2082180,
-      "sha256": "c0e0fa834d1331238214b44e46bd0939d83eba30148fa7558176380a43e5ea79"
+      "bytes": 2081612,
+      "sha256": "a0c96279e988ca1d46e60134888017e844f361433389943cc6faf1d376b49ed3"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-eastern-copperhead.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1044520,
-      "sha256": "9bd50301d5b21f332ac31aac7770d5578c08247b73277cc0cb1231b5c6f9c7b9"
+      "bytes": 1043724,
+      "sha256": "08ead69fd41b95c9ca87415118b71ffc5a02c534d7a9066949c4437c2429cd49"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-eastern-copperhead.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 575712,
-      "sha256": "853006e94090e5639269a7c0453b3a1411fe71d2ed81c6dea7fdcf48c5f66adb"
+      "bytes": 572412,
+      "sha256": "8e5c9f3a4e6a56eaae97c36b25f68ecce6bac7e7ba81181202e466f58d740a57"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72366,26 +72366,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-copperhead.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2082240,
-      "sha256": "ac5c373b3e4b65b6a80a9f4439db5380607aa931a11ee32e75ce59ba613f73e2"
+      "bytes": 2081840,
+      "sha256": "30cb9a7280b1d09d4cca22668d242fae9b89d30dae4c444d87590d4280b00a7b"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-copperhead.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1044296,
-      "sha256": "da2ba2090eab464c7191754b5b9b66ebb90e167296c108c8885fd2798340676f"
+      "bytes": 1043848,
+      "sha256": "bdcaca182671d86d98aedf3c39c78d3817fddc725f9d6e01ebf65692f95d807d"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-copperhead.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 575556,
-      "sha256": "40795398d4bb6333123cd90eb6e87837040b6c0d066fc14702f27cd804d0e9f3"
+      "bytes": 572388,
+      "sha256": "ed0995fcea4587f43811862a547586dbc2e8a760fe30c48cab7cbd36d6a37676"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72422,26 +72422,26 @@
      {
       "level": 0,
       "path": "models/reptile/northern-cottonmouth.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2031528,
-      "sha256": "a49f9214424f95f1f956c6579f1e8d29f1e01f6b7dbd86ecdc9af8224fc6017d"
+      "bytes": 2032092,
+      "sha256": "eaeb3d88affe151915a9802da531d32e6245e6c1a4902199409cf46a7b32c720"
      },
      {
       "level": 1,
       "path": "models/reptile/northern-cottonmouth.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1021492,
-      "sha256": "3f6c69597f72aa9fc07287d65c2b0440dfd49ab682f3aea3ff94f75bca6b9449"
+      "bytes": 1020964,
+      "sha256": "d41694cb6a60a18d7a2f8ede06d9de4788e63ff6d6294b741e4a70802e92f4d8"
      },
      {
       "level": 2,
       "path": "models/reptile/northern-cottonmouth.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 562208,
-      "sha256": "2121a92f78c7849029e8b1c5c669156ccde98edb3bb728826250010ba76d42a5"
+      "bytes": 558964,
+      "sha256": "0e278b89914331d6660df4c59d9616addc6515408ec9848b3cca7a13607a1dcf"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72460,26 +72460,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-northern-cottonmouth.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2057220,
-      "sha256": "2285f1a93256052bad20e1f83ede0125d9a91296865e6f7728acf45ad7ff72d6"
+      "bytes": 2061128,
+      "sha256": "8315e19dca2bca810686d8b7146f54cdc7ac3add72e3c36e1b782f67e8ac0582"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-northern-cottonmouth.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1032840,
-      "sha256": "a9125d2569ab0073bd2f0d9961949cd533f0bb4ac1d962a70c18d39ed73a415b"
+      "bytes": 1034344,
+      "sha256": "60c86f0ae6da010308ede3bb2877fc3ecb00b3b77babab5a431e1221c7e1d8e1"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-northern-cottonmouth.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 569040,
-      "sha256": "8d1573c5cbc5b9e02d50232b7f7a47eb58d06b79f13ff3556b5e858a855f8ca4"
+      "bytes": 566620,
+      "sha256": "b1fab3d370983420cfb40181d0b50f19c3d973d35bd5124d84cbad83635f421d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72499,26 +72499,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-northern-cottonmouth.lod0.glb",
-      "triangles": 28216,
+      "triangles": 28256,
       "textureBytes": 2433024,
-      "bytes": 2055616,
-      "sha256": "248d08f77cd44927b8266a0936f88d30ba8e49278b7ceb31c67287e0df0d0cc1"
+      "bytes": 2048748,
+      "sha256": "420f6d70da7a941e72cd273702a601e4f412ddecd917f0c2db5c8990cb46aa9d"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-northern-cottonmouth.lod1.glb",
-      "triangles": 12662,
+      "triangles": 12670,
       "textureBytes": 967680,
-      "bytes": 1032812,
-      "sha256": "63e0d946b2634917525e165f716f7384256d4b8d4eb03f068dbc2a76a0ccc3a6"
+      "bytes": 1028816,
+      "sha256": "5e1c2fb64e73e4800dde40bfc7a14f3e7a435393474933409e4b3900aeacac88"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-northern-cottonmouth.lod2.glb",
-      "triangles": 5222,
+      "triangles": 5166,
       "textureBytes": 499968,
-      "bytes": 569216,
-      "sha256": "c53db260b48044a27049eac36a7fdd6ab592a96a13d55b3c0e32d5f675855c53"
+      "bytes": 563232,
+      "sha256": "32cc82a6ee9b9b2e8f9474247b4e22554d02587df8fc143d03528b13bc40e8d5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72555,26 +72555,26 @@
      {
       "level": 0,
       "path": "models/reptile/european-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2010104,
-      "sha256": "2696710d55e85b39ac99fefaab6b13fc856210ceb072e558fa56111a8152c953"
+      "bytes": 2010824,
+      "sha256": "5e5f82ae4c3609eecc5dd2b695164f74ac0fa2f332da2ae90ab4b0bc921213ef"
      },
      {
       "level": 1,
       "path": "models/reptile/european-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1010732,
-      "sha256": "5c4c2805876efe0cac91121561a8982b4319a3e070b7dc5561dab8122f1fce05"
+      "bytes": 1010308,
+      "sha256": "acac27593460852a4631fb46cc85262bfee15a997e93b8f022e2c773e55ea72f"
      },
      {
       "level": 2,
       "path": "models/reptile/european-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 556692,
-      "sha256": "e694dc2f8b2bb1ef46bd1ded616ecfd723cbf929f907c6e72cc0d23df22d662f"
+      "bytes": 553508,
+      "sha256": "586104bc7431984a6fd616b7c07b9abe768e7db5a3fda833f182d656a9e1bc47"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72593,26 +72593,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-european-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2009568,
-      "sha256": "9fc8237ef6f54eb46bef5f7ae389c290c01b54f1b4dfe54d51a4fdacad49c63d"
+      "bytes": 2010184,
+      "sha256": "2a0b9fd514741af004b2d0f49ea19cc64acae1a14cb34df1696dad9ecb102a49"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-european-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1010072,
-      "sha256": "bdc3d4a491e93bc4609601d92c35d5a7a6e30cb1f8a756bd7659831e618f6d89"
+      "bytes": 1009624,
+      "sha256": "cd14b24703074c3436c8f47a04baf41f1642d15019cd83a4b7334dbdccadea0a"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-european-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 556484,
-      "sha256": "2bf98e844627d9c603c2b42c8a416411f72c97cb796ab34b3d9014c4a5585272"
+      "bytes": 553296,
+      "sha256": "18b551692c9b3a4bec395fb2103992537e02b0147fa1c5a0cb0e6b681ec6e8b4"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72632,26 +72632,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-european-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2010692,
-      "sha256": "f82941df3abb0a080798e1a55b12e0b77f87c1095f3e2ff5a548d28c77fd6fa4"
+      "bytes": 2011244,
+      "sha256": "932f3d09c0dbb585a698b2f09a7b8a3fc97c3bba26d138deaf9fee55bc1a98a4"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-european-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1010684,
-      "sha256": "8313b98928092d974b252dc061f32bf58837f1bbd696b6cfd0cc02563945bef6"
+      "bytes": 1010292,
+      "sha256": "c206918d93eab88d0591f6c468e0e15aa8f9ce17af7734986d8d701502fe1b0f"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-european-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 556808,
-      "sha256": "682dabf5dab187209a534c79c40f849bc46dc3ee24e51d6e6480dfcd3bb58c34"
+      "bytes": 553616,
+      "sha256": "f9039248e4c8cf519fc475674ea06f8b92b56f65463c40976bbdd96a5b2f4cb7"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72688,26 +72688,26 @@
      {
       "level": 0,
       "path": "models/reptile/nose-horned-viper.lod0.glb",
-      "triangles": 28056,
+      "triangles": 28096,
       "textureBytes": 2433024,
-      "bytes": 2051952,
-      "sha256": "cd02853ec4e57228db1f8abb9d4cddc5119f1ec8a05dd504722c00b17c018b77"
+      "bytes": 2052540,
+      "sha256": "887d51c16108b346a864a1445ef044ffd81ce609fc55384541f9ef87a736f0bc"
      },
      {
       "level": 1,
       "path": "models/reptile/nose-horned-viper.lod1.glb",
-      "triangles": 12568,
+      "triangles": 12576,
       "textureBytes": 967680,
-      "bytes": 1032236,
-      "sha256": "1ea9b9c711d2f07fa188e54d9b7baa8d5944c1552b42fc6d9d5afc7f7607b4ca"
+      "bytes": 1031772,
+      "sha256": "d63a40b3d18e4c6ebd4150aea00e6691899644c8d9bab9428821314dc75bf531"
      },
      {
       "level": 2,
       "path": "models/reptile/nose-horned-viper.lod2.glb",
-      "triangles": 5176,
+      "triangles": 5120,
       "textureBytes": 499968,
-      "bytes": 568760,
-      "sha256": "1de029f675d1b17059359005c1fc438ccf5f05a24c23bad4d73bbeb2067c4719"
+      "bytes": 565616,
+      "sha256": "07637a2aeb64d3c21858b5fe38b32f9ee299efcf9f05d34dd5e524846cc98101"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72726,26 +72726,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-nose-horned-viper.lod0.glb",
-      "triangles": 28056,
+      "triangles": 28096,
       "textureBytes": 2433024,
-      "bytes": 2052676,
-      "sha256": "42aad7d8ea06447f8e1955ee41c63fbd5c9114d0d98d301823adbb407937b8ab"
+      "bytes": 2053180,
+      "sha256": "96df45cf0ef17be97760188475fbb1c2ae9012ffe3b62bcb5ffc8423e7fe718b"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-nose-horned-viper.lod1.glb",
-      "triangles": 12568,
+      "triangles": 12576,
       "textureBytes": 967680,
-      "bytes": 1032184,
-      "sha256": "0282805adb697f3d8f6c57ffedf0305ad830891c32e546f2d9056d4cf7abab52"
+      "bytes": 1031624,
+      "sha256": "6674f8f0c8bf17ef5653f93eb16dcbb1dcde09e2d80882e2316652494b8728e6"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-nose-horned-viper.lod2.glb",
-      "triangles": 5176,
+      "triangles": 5120,
       "textureBytes": 499968,
-      "bytes": 568688,
-      "sha256": "48c809afe71fa70a60f5a73efce7f8aa30e55a5ce4bbc1ab8cbbfc7549780b65"
+      "bytes": 565592,
+      "sha256": "6f57bc9e259b8e43a33456613159872d2187192d4027cad755de091bf849d150"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72765,26 +72765,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-nose-horned-viper.lod0.glb",
-      "triangles": 28056,
+      "triangles": 28096,
       "textureBytes": 2433024,
-      "bytes": 2051916,
-      "sha256": "c5bbb88c4062ca939b1f4b0162f5db26221068e9b6c6fa0558ee56030fe6d255"
+      "bytes": 2052524,
+      "sha256": "7dd6270a55589e6ef902de4158e4d5c07f991cbff3877a6f1da22bc33c72c49b"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-nose-horned-viper.lod1.glb",
-      "triangles": 12568,
+      "triangles": 12576,
       "textureBytes": 967680,
-      "bytes": 1031928,
-      "sha256": "4d69eb48d038e99778c37b1e03a2c87fb3118ce59ecb4973e59a3745017ef32e"
+      "bytes": 1031440,
+      "sha256": "43c22649a693b547c07578e47b86262bac6bb14da32ac8a972e4f963c45854ea"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-nose-horned-viper.lod2.glb",
-      "triangles": 5176,
+      "triangles": 5120,
       "textureBytes": 499968,
-      "bytes": 568924,
-      "sha256": "19db5ad23bb20462618996f4d0860f93a66617f80e46a24fdc889c26e66b74bc"
+      "bytes": 565732,
+      "sha256": "1c8aef48aed13e5fa94853cce2a24db20833404c37b9c2122764479a149afcf1"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72821,26 +72821,26 @@
      {
       "level": 0,
       "path": "models/reptile/puff-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2051456,
-      "sha256": "2fffcc7696a3d10d7155e56e868f7ba1ffba07f78cb6565eb12245c4d1d8adaa"
+      "bytes": 2052180,
+      "sha256": "f0872f8ecb12014e6768d55ccbb0109bc69228ada101875839078dcf4078edb7"
      },
      {
       "level": 1,
       "path": "models/reptile/puff-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1031896,
-      "sha256": "6f8f7bf01d64323d08d7a0907060a81c84dff09709d429d1bfc67aceff976367"
+      "bytes": 1031444,
+      "sha256": "540bca5c78e744e4658e8bf6054f8ce9b9040fa95e2ba7251c81bfda4fac0251"
      },
      {
       "level": 2,
       "path": "models/reptile/puff-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 568848,
-      "sha256": "3dfc9812b7ea6c66d2e771df0a86345e6d40443856aff1508ae4cdd3099f91c2"
+      "bytes": 565644,
+      "sha256": "f87d4ae1ec86d4cd14078bdd7c6fc146fdc52384aef0dcd7c427872029a5cad4"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72859,26 +72859,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-puff-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2051564,
-      "sha256": "36eaf06c3a342cdad200052ba410fe0014151cffded505653082e59253859b7e"
+      "bytes": 2052404,
+      "sha256": "384c11f6feb3db4847c94a095b1f0c56c42e9a8a73b79a9059445344208df9f0"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-puff-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1031428,
-      "sha256": "897e0a26d39c6c664f47c1a027ed426dc06d9d9ff5ffb784175f09ee9c5d2c45"
+      "bytes": 1030980,
+      "sha256": "1105d1e24444bbcac6f9ca2417ea097975c854bb081bceab2b111bfb1484f4f9"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-puff-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 569164,
-      "sha256": "da1e3ef00af653498bc3285fa0e4512c11bf77657c1ec1b83659c2bb3321d686"
+      "bytes": 566016,
+      "sha256": "9054a25cfcb56939ef3b55a0ebdf69c14b9c060854e90c9590468eaa4798115d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72898,26 +72898,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-puff-adder.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2052396,
-      "sha256": "99b84b9fb3fc69a93fefeaf1622e033e88fdd255d81f90009c6a082449b4c28d"
+      "bytes": 2053128,
+      "sha256": "b55f24575e67d02de05cc27d32f590cb49650eb1f8a4aa6240a2c80fa2292619"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-puff-adder.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1032060,
-      "sha256": "4b69fd3ae341d75e894120eb1b1d7247f24cecb420a564e9b3345a9b8878e30f"
+      "bytes": 1031604,
+      "sha256": "ccc0c94b8affed80b986efa3a03414e1b45082591f52ac23497f5e018a21c6f3"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-puff-adder.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 569284,
-      "sha256": "833a323113341675edf4affd679f1309d44d0b0098839dba759a40e2399abf06"
+      "bytes": 566096,
+      "sha256": "3d3487aebc4ba73573c8eefa89933eb0ed1368eb464058430fe4682f098718b4"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72954,26 +72954,26 @@
      {
       "level": 0,
       "path": "models/reptile/gaboon-viper.lod0.glb",
-      "triangles": 28256,
+      "triangles": 28296,
       "textureBytes": 2433024,
-      "bytes": 2078624,
-      "sha256": "5c994fb46d277458c707582b9a47d18c134299aeb1304374dc32f42be0adcb5e"
+      "bytes": 2079320,
+      "sha256": "7793827ece11af8cffe23f834a52af25d9efef644b841ede69ce2c3790c5ef30"
      },
      {
       "level": 1,
       "path": "models/reptile/gaboon-viper.lod1.glb",
-      "triangles": 12666,
+      "triangles": 12674,
       "textureBytes": 967680,
-      "bytes": 1045580,
-      "sha256": "9238deae3051bf6a146636cc386e14b45bdbacbc8a17c490eed04e7c0776347c"
+      "bytes": 1045144,
+      "sha256": "73a0f8c152cf7c55881a6d9bda274c83db3bcbd4be4af4db776129a8268b24dc"
      },
      {
       "level": 2,
       "path": "models/reptile/gaboon-viper.lod2.glb",
-      "triangles": 5226,
+      "triangles": 5170,
       "textureBytes": 499968,
-      "bytes": 576376,
-      "sha256": "03a03fbdcc6215f30dc701a55f4c9183ab5aefe2a0cf426bfca2ec9f34a6a3f3"
+      "bytes": 573164,
+      "sha256": "df934a9aa1b22d1e3a6f078fece6a0b201cdaaa4c524f649bcf9605918fe94d7"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -72992,26 +72992,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-gaboon-viper.lod0.glb",
-      "triangles": 28256,
+      "triangles": 28296,
       "textureBytes": 2433024,
-      "bytes": 2078804,
-      "sha256": "b95058e330085fd66d1ca88a02b790dd2573a3286fc0f8c6868f7103fa64103c"
+      "bytes": 2079612,
+      "sha256": "9b6dc4347e3c090920da3a7864ecab82bc4c0e208d9ad74073543d921d029332"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-gaboon-viper.lod1.glb",
-      "triangles": 12666,
+      "triangles": 12674,
       "textureBytes": 967680,
-      "bytes": 1045604,
-      "sha256": "ca46fd5dd83aee78477e9853abdf87be37f5bc43e9e3e7ea3e2127085b66e02d"
+      "bytes": 1045200,
+      "sha256": "4088844d37d1d979522372b94520a2ea40c322e8831f353607fd529869e84091"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-gaboon-viper.lod2.glb",
-      "triangles": 5226,
+      "triangles": 5170,
       "textureBytes": 499968,
-      "bytes": 576488,
-      "sha256": "be7242afa5466dc31884f4bf4becaa39de27dbc3ca6a2078af9b552013e396e1"
+      "bytes": 573316,
+      "sha256": "6baef903dc8ba2343df741156315d8db861d4a4d194ca094cd3b28de6e97702c"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73031,26 +73031,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-gaboon-viper.lod0.glb",
-      "triangles": 28256,
+      "triangles": 28296,
       "textureBytes": 2433024,
-      "bytes": 2078280,
-      "sha256": "b7f93f61847d5afaa07c985efe50161c9129f69c042bb89107cb7f79ba31caba"
+      "bytes": 2079084,
+      "sha256": "d4c5076e2642a419a7249bcc6b6589a32fc3bb8f257a14d5c74eaaf78c0299fb"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-gaboon-viper.lod1.glb",
-      "triangles": 12666,
+      "triangles": 12674,
       "textureBytes": 967680,
-      "bytes": 1045528,
-      "sha256": "3cb311a17bf1f07fdc4e4380c9498527791a46c93821fa6117108ba5e60840d6"
+      "bytes": 1045244,
+      "sha256": "88b20e19cbdeb589cb465751d6c5af363923649ec39723d9ec8582da8e97dac1"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-gaboon-viper.lod2.glb",
-      "triangles": 5226,
+      "triangles": 5170,
       "textureBytes": 499968,
-      "bytes": 576268,
-      "sha256": "6fa68aef898b119a7d3d4de14eb183d4b422f6eda32e5d0e1392fe147bb2fcf7"
+      "bytes": 573076,
+      "sha256": "eca646097b9ba8d4e8555de8d131dfebe64aaf2d6297d5bceeeb966ac9972980"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73087,26 +73087,26 @@
      {
       "level": 0,
       "path": "models/reptile/western-diamondback-rattlesnake.lod0.glb",
-      "triangles": 29784,
+      "triangles": 29824,
       "textureBytes": 2433024,
-      "bytes": 2151656,
-      "sha256": "5a11b206a90a332d32f320140de33af28ae6f12b47facb34cfd4722d3df50f26"
+      "bytes": 2152324,
+      "sha256": "fdc02ddae20ffd6ab91bf790b83ba62738e53fc3168355b3ce5e0c295b350bf7"
      },
      {
       "level": 1,
       "path": "models/reptile/western-diamondback-rattlesnake.lod1.glb",
-      "triangles": 13462,
+      "triangles": 13470,
       "textureBytes": 967680,
-      "bytes": 1083840,
-      "sha256": "82a793c71913ac473cbdb268813a2a69ad63516106ad4b81fa4c7361c98652e5"
+      "bytes": 1083356,
+      "sha256": "e826ec60494c6b9ecdf184787c190d8c186098599b05a968ecf43fe7996ed3e4"
      },
      {
       "level": 2,
       "path": "models/reptile/western-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5734,
+      "triangles": 5678,
       "textureBytes": 499968,
-      "bytes": 602708,
-      "sha256": "6c98de3d70706d3c34c55b49ddf584c7f6e44e7411566294cb8b5b435a14212e"
+      "bytes": 599552,
+      "sha256": "28aea8eff06e07027893fb0b8a4a001c8e7025ac7f1f89190831b88552628dd8"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73125,26 +73125,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-western-diamondback-rattlesnake.lod0.glb",
-      "triangles": 28412,
+      "triangles": 28452,
       "textureBytes": 2433024,
-      "bytes": 2084780,
-      "sha256": "92e9af49f694c60de28722451873a5e33e3a58b82c57a364ddd30d09f2440bf7"
+      "bytes": 2085412,
+      "sha256": "d22579242f772845452533dabf0735c08fdb130cd99be5607f9bb16d35652350"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-western-diamondback-rattlesnake.lod1.glb",
-      "triangles": 12762,
+      "triangles": 12770,
       "textureBytes": 967680,
-      "bytes": 1047816,
-      "sha256": "fa4ed7b9018e01369540c6f479b89d3dee254cd0ae35dc90f830ca1c6a76533e"
+      "bytes": 1047380,
+      "sha256": "d32110cd9b7ac87da16c51f0ee3b26015450b9b38b8a9227c85eba4e35cfa80c"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-western-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5286,
+      "triangles": 5230,
       "textureBytes": 499968,
-      "bytes": 578168,
-      "sha256": "e106eb1c99ec1ad25a70ab2dd0125eb1c68d1da500781a5dfd9ea7431ecf4035"
+      "bytes": 574932,
+      "sha256": "b70e27cd7a4e9fbf07da9aa2270c736c84be7908243af117d23eadcd69aee7ff"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73164,26 +73164,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-western-diamondback-rattlesnake.lod0.glb",
-      "triangles": 29000,
+      "triangles": 29040,
       "textureBytes": 2433024,
-      "bytes": 2113564,
-      "sha256": "ae9fd73726a050c222d2e0fe9509e55ef0a15b6504da90362655824fcb95262a"
+      "bytes": 2114272,
+      "sha256": "32a95d18dc8555be88452f3c7dac52793370e3fc0916423c9dfcb8f52a9b5929"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-western-diamondback-rattlesnake.lod1.glb",
-      "triangles": 13062,
+      "triangles": 13070,
       "textureBytes": 967680,
-      "bytes": 1063484,
-      "sha256": "ba4e3ee1b9ce122107fa1842d46731f4ba04767564ea097dd069f29e6d748dc6"
+      "bytes": 1063036,
+      "sha256": "ecad5e4b53656af9c9cd296454170c4a7b9fb71383931863196ac9f134085cb3"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-western-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5478,
+      "triangles": 5422,
       "textureBytes": 499968,
-      "bytes": 588536,
-      "sha256": "b6c0c2accabcc5b0226572bc23400ffca6fdf10b446ed1cc7dc4ec2f86f001f0"
+      "bytes": 585408,
+      "sha256": "51e68aa9d65e1e6d2379933b1a82f93d16fd8247fc57f6766ca34e48f56c02f6"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73220,26 +73220,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-diamondback-rattlesnake.lod0.glb",
-      "triangles": 29784,
+      "triangles": 29824,
       "textureBytes": 2433024,
-      "bytes": 2129284,
-      "sha256": "8e319d8e9db2b195ba3f63c77ab8d3a230c540d0ba61e18910158db6058408f9"
+      "bytes": 2129892,
+      "sha256": "b1eadddcde83c47927a05d811f24e34d30d829ac60799e3b97afaf986591f0dc"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-diamondback-rattlesnake.lod1.glb",
-      "triangles": 13462,
+      "triangles": 13470,
       "textureBytes": 967680,
-      "bytes": 1075412,
-      "sha256": "3b975dc284cd6e640f7cf47f404b4a241975ce9161474abe795e67156f6a7aed"
+      "bytes": 1074936,
+      "sha256": "b6eec3a6b0b1d2f9e046415a13536ca464f9319fc4a8bd4be61e6d88885ad6fc"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5734,
+      "triangles": 5678,
       "textureBytes": 499968,
-      "bytes": 597596,
-      "sha256": "b66b89c8df211e44c8cf9d53d3ca0d4319dac072208fcde082dda7832fe58eaf"
+      "bytes": 594464,
+      "sha256": "c4de9e6ccf07eda2a7eb0291ed12f2786e9bedc4f1f336141ac04767b1eae45e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73258,26 +73258,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-eastern-diamondback-rattlesnake.lod0.glb",
-      "triangles": 28412,
+      "triangles": 28452,
       "textureBytes": 2433024,
-      "bytes": 2064212,
-      "sha256": "026ed25e3bd1cedfc2a603a4b66f838af4167ecb0923499e8385952211de2967"
+      "bytes": 2064768,
+      "sha256": "2169b29840bdeac01334ab6b23cab811cd7171acaab4be755bcab9f90729ad84"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-eastern-diamondback-rattlesnake.lod1.glb",
-      "triangles": 12762,
+      "triangles": 12770,
       "textureBytes": 967680,
-      "bytes": 1040236,
-      "sha256": "e33f0f4f65ae5ec521583349995f692c9bd84be73daced5c70ce83d579441658"
+      "bytes": 1039812,
+      "sha256": "c25af07e537b57690f1567d7d6ef3526f88622b89c75f30ddcbfd2d5c0af7957"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-eastern-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5286,
+      "triangles": 5230,
       "textureBytes": 499968,
-      "bytes": 573796,
-      "sha256": "b474fde985604b385ead3c45fb8acbd212165899ee71d77336dcc336fc98859e"
+      "bytes": 570572,
+      "sha256": "2914534e1fb0b5b2cca0aa7987b2ff843362cd4eebe17381148747e807200cb5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73297,26 +73297,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-diamondback-rattlesnake.lod0.glb",
-      "triangles": 29000,
+      "triangles": 29040,
       "textureBytes": 2433024,
-      "bytes": 2091716,
-      "sha256": "f6e965489b6fe177a10e21bc3597f2e7da5cf7be636cad0297ad56bdff210f01"
+      "bytes": 2092508,
+      "sha256": "f7c9d913c68729ca68e3b622af979e4cdf250a2e93be437ca01ec92726e25313"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-diamondback-rattlesnake.lod1.glb",
-      "triangles": 13062,
+      "triangles": 13070,
       "textureBytes": 967680,
-      "bytes": 1055264,
-      "sha256": "309085a88e8544b1f114735f84fde0998e19b2612a5bfc71a32946393cc0be17"
+      "bytes": 1054832,
+      "sha256": "ef70f89e23abb17bc0ad1b7a3696bb614c032f713409ec1f6fec105871ad2cc0"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-diamondback-rattlesnake.lod2.glb",
-      "triangles": 5478,
+      "triangles": 5422,
       "textureBytes": 499968,
-      "bytes": 583996,
-      "sha256": "70cea2c8c99cb4336fd4dc53e5fea42bcd4fc773841915552f8050e84f09ed13"
+      "bytes": 580764,
+      "sha256": "72dd2fe6475864fada5f35c0321825890175881969fd3bc26aece8be93768294"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73353,26 +73353,26 @@
      {
       "level": 0,
       "path": "models/reptile/timber-rattlesnake.lod0.glb",
-      "triangles": 29784,
+      "triangles": 29824,
       "textureBytes": 2433024,
-      "bytes": 2138960,
-      "sha256": "bd1f40768b21422dc13acebedbb3127b6971741d260475b3858ba4f991d3ecc3"
+      "bytes": 2139720,
+      "sha256": "10f199a0053882337fb4f8b8bc96bed4a74bd0470e474a886fb4a4ab92858f81"
      },
      {
       "level": 1,
       "path": "models/reptile/timber-rattlesnake.lod1.glb",
-      "triangles": 13462,
+      "triangles": 13470,
       "textureBytes": 967680,
-      "bytes": 1077716,
-      "sha256": "1020d1de87f45255f6381535762e4f4f93de662860b43b8573bd256c530abf75"
+      "bytes": 1077348,
+      "sha256": "0391d89c848319effe1f2e16bd49d48a27d5824a842da696806086ac9686fc55"
      },
      {
       "level": 2,
       "path": "models/reptile/timber-rattlesnake.lod2.glb",
-      "triangles": 5734,
+      "triangles": 5678,
       "textureBytes": 499968,
-      "bytes": 598700,
-      "sha256": "a764cf3ec76955e299eff9aa9fa1dc40d75f71d8be678e7dced09d510b59ff9c"
+      "bytes": 595496,
+      "sha256": "503064a74a8c2a563edfabf8b1de98b9d963fd67b270f6c27d1c349ddd23baf5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73391,26 +73391,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-timber-rattlesnake.lod0.glb",
-      "triangles": 28412,
+      "triangles": 28452,
       "textureBytes": 2433024,
-      "bytes": 2074348,
-      "sha256": "b964d44ab439ded6d844d8f725301e0115cfaed9c949e7539e3967fc99bcaca6"
+      "bytes": 2074944,
+      "sha256": "2df6fe54c448de270ad57a19083f949ad3c26ab9ced30ec466bcece49427cdbb"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-timber-rattlesnake.lod1.glb",
-      "triangles": 12762,
+      "triangles": 12770,
       "textureBytes": 967680,
-      "bytes": 1042360,
-      "sha256": "d63ff461007b4013ee25a4ed2d5eec1385bdd22abc7387f38a741c7b72de39fb"
+      "bytes": 1041908,
+      "sha256": "669fe90552a61ff76509b56807c3ee95545b0f9dd525ad35a55bf5a99f11ca61"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-timber-rattlesnake.lod2.glb",
-      "triangles": 5286,
+      "triangles": 5230,
       "textureBytes": 499968,
-      "bytes": 574832,
-      "sha256": "2d7045a33d4a4178013fbd6e6fadfdb451a43fc1357e87cdf25abb7358e3fc0d"
+      "bytes": 571624,
+      "sha256": "cb6349007f6aa8a3d3fa1cab1a37bb061287ccbb470263e1b265fa7894667bf5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73430,26 +73430,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-timber-rattlesnake.lod0.glb",
-      "triangles": 29000,
+      "triangles": 29040,
       "textureBytes": 2433024,
-      "bytes": 2102360,
-      "sha256": "dbd9771c3fceae6d9407a4c4eb7ff76b5e0a7be768fb36880468dd19268b1419"
+      "bytes": 2103132,
+      "sha256": "18c5909b0ed50ffaa101cfcb6d5e1999678de74b76b7eea200150228f086a44f"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-timber-rattlesnake.lod1.glb",
-      "triangles": 13062,
+      "triangles": 13070,
       "textureBytes": 967680,
-      "bytes": 1057776,
-      "sha256": "e02fca1dc5312927502e277fa92c2521fb82a6b1e213f5ab8994c1d7f4005d32"
+      "bytes": 1057400,
+      "sha256": "bbb4a17aaa58966e7c1c690bf96abbb9690e96a03116395eccdba591079507be"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-timber-rattlesnake.lod2.glb",
-      "triangles": 5478,
+      "triangles": 5422,
       "textureBytes": 499968,
-      "bytes": 584876,
-      "sha256": "7cda591c0f826f14bf48d34defb1cc33718e47ee6030cdc2f87fbdda08854341"
+      "bytes": 581652,
+      "sha256": "78ff1621dccb0738f2dd441891fb23c7320ae7cbce4228518724c6748ddaf478"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73486,26 +73486,26 @@
      {
       "level": 0,
       "path": "models/reptile/ball-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2101564,
-      "sha256": "4066f13ffc821e890781576f678949851b769edf0a6519ef68f56c6a8f34872c"
+      "bytes": 2102180,
+      "sha256": "022460a0e5523f0748cb91bf7df4c10420e7d062dc410bba9538c14ff06e85a0"
      },
      {
       "level": 1,
       "path": "models/reptile/ball-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1066964,
-      "sha256": "725ff9641d372cd35d5bfeaf5a3a8685e526ced42d0c05e26ce059d1b60ee488"
+      "bytes": 1066560,
+      "sha256": "31eb2e687851cae2d57d6ddea7c005918056b39b85abb08925b4e10b4a73b69c"
      },
      {
       "level": 2,
       "path": "models/reptile/ball-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 587608,
-      "sha256": "df5496d9d44c9bac77a70ad14eb4efffe3b6c95c5600669105d32b6d8e72e642"
+      "bytes": 584340,
+      "sha256": "5d29a828f6e4e7595fd8de85c90d9a13d4f0eb936135d599f69c0a7eff4b66a3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73564,26 +73564,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-ball-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2100360,
-      "sha256": "9e097a005cf3fccd9eeea8037c8d29964967aeb6a224865060ba9937710d5d32"
+      "bytes": 2101036,
+      "sha256": "c81f4bbd6564297a837eb5580555339bd508e73529ea31d4f877df2719335d0d"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-ball-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1066040,
-      "sha256": "1369b55ac25bd1233c4ca148fd7463840c4fc7487b3b5c9ffb5d6cc24f8f0d78"
+      "bytes": 1065648,
+      "sha256": "ba93e2b4f3233a3fd45c11710373f685758ff6e597b036e020c9c109400a1440"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-ball-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 586788,
-      "sha256": "ca5cf09574f4698da4842c23c66b549c9fd5666d8716c8e4482549485cc9bc93"
+      "bytes": 583600,
+      "sha256": "c5d10e38fdf655ad8f067dc932654dd8b62c0f08b2053d78192a24750e7d9488"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73603,26 +73603,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-ball-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2102308,
-      "sha256": "488f3d2e360740ff58e7487c2fdded9eca8d140c7b7dc9c7dc5389057788c4ce"
+      "bytes": 2103072,
+      "sha256": "3a668479e426063c385bd0df848a645294bacebb1132d1cadae912dbea7dbc6f"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-ball-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1066396,
-      "sha256": "7a082acd6a81c8d0c27b7431c65ba7f4a29ef9bf28cc5272537c0f1aad348316"
+      "bytes": 1066048,
+      "sha256": "f3f4e6cb39be2e4e2a83beab4e91ff4277420d223b1671d26d3e946a96bd9515"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-ball-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 587296,
-      "sha256": "fbfb5cb0d72bc306a325a24015db3cd47e5e8ea008b27f86a363891cf5868466"
+      "bytes": 584068,
+      "sha256": "04b2472416e98838c8d76ce2d0e977f165f583b8b5b74ab45b77fda636500d6b"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73659,26 +73659,26 @@
      {
       "level": 0,
       "path": "models/reptile/burmese-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2098992,
-      "sha256": "262eb32a9e8de2905b602eb13b43a2a1beb2282396ea9ddc7bba0a305b6eee48"
+      "bytes": 2099652,
+      "sha256": "172889d1c4da39781cd72287434b0c082bc671c11f20ae92b18d96237d57e3c7"
      },
      {
       "level": 1,
       "path": "models/reptile/burmese-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1063084,
-      "sha256": "c8e501b51fd45f1a36e8ba2fbc4e76e838ac70e62db08bf9bdbd395619993fad"
+      "bytes": 1062684,
+      "sha256": "d0973f6b5a73d852d676de3d649b5b3af076a06917c156c721b6025b909b989d"
      },
      {
       "level": 2,
       "path": "models/reptile/burmese-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 585308,
-      "sha256": "562bc20d0f5b9b466bd85bcb1fa4562d42256284e7e9178e16d47a0b4e368120"
+      "bytes": 582056,
+      "sha256": "48d691c297c930880570d099f01570b753032132d2654ccfce4b4e87fa4be8f3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73737,26 +73737,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-burmese-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2100332,
-      "sha256": "3eef057135cf87f015e558d6f84752e3cd0ebcf283c216997eba755a710c82bf"
+      "bytes": 2101184,
+      "sha256": "1fb155cfb0103eaf6187824b13c0b7e0d6680a96366c3a4298f6005975f8229e"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-burmese-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1063316,
-      "sha256": "57fe5c2cdc98ea7c1d48b8bad6b3bead4e5ced9752ce98d35e85ce23086dc907"
+      "bytes": 1062972,
+      "sha256": "9cd26f2784305e7d96bc7012b60333fd5c3b576db16b7de80952838ee73320c9"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-burmese-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 585616,
-      "sha256": "0b872ce42911e5e56157412f4698da97c446e50c1a2ba338016ac8ce384ad5c2"
+      "bytes": 582396,
+      "sha256": "1992661524c1f73459aabfef0f62aa261d48635b08821e673bce8f9eb63e0ef3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73776,26 +73776,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-burmese-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2099592,
-      "sha256": "88d349f139a8689c480c583e5f8c678d5a2c4d2d67fbaba14bca006e05171b45"
+      "bytes": 2100308,
+      "sha256": "c12fc68fda3c7228c524e063618240be8dd1080ace7d2299f5966f2d8178c8cd"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-burmese-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1063408,
-      "sha256": "3d0bb3970b34c96622691e451d1c515c1c98ed69d1684475be30669e3c08e689"
+      "bytes": 1062964,
+      "sha256": "275e841241722ccd59a9e678b06ae9ceb9fb6a5c60e327419ba82d58536402f2"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-burmese-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 585372,
-      "sha256": "f6e3a9d1c03a71577fc0ec8a089d7581b45d11b36e348dc5464214e1dfc29d39"
+      "bytes": 582160,
+      "sha256": "6fd25c1e64e2afe3bcb8ef89dfbd2f732dd11c65f6ea0d128032a1d5ebd9552d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73832,26 +73832,26 @@
      {
       "level": 0,
       "path": "models/reptile/green-tree-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2070364,
-      "sha256": "7d3e41ed46497ed795027d4ab8263aae1636ec864be060a13f1fba0b7b6e6454"
+      "bytes": 2071180,
+      "sha256": "0f57c83f6233d5c0276f7e8cbc4afed3e1f92aed422c6d5c4ef7fa5e0c0f2ff0"
      },
      {
       "level": 1,
       "path": "models/reptile/green-tree-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1052708,
-      "sha256": "41a4513015a7b6488df7c8152b4feb80f32a6400639844c2e31d3e0e9ca4d2f9"
+      "bytes": 1052272,
+      "sha256": "cd435b13a3ea8a20b75810d2eca41e2eba537c6729c1050ae76885c6b6d26ea6"
      },
      {
       "level": 2,
       "path": "models/reptile/green-tree-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 581104,
-      "sha256": "bc3e462b1d2b12a7210ede0c4891361ab9ac10772fd92aa5d179f05376384f1b"
+      "bytes": 577848,
+      "sha256": "17fd375ce12a36b942946d4fd9b28d40d63460c407e5862ed9dd6210f80e157a"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73910,26 +73910,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-green-tree-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2089568,
-      "sha256": "6b57472a7f5c753ae4d5bb91321c05ca6fe016bbb9295969cdf9bd6af6a742ec"
+      "bytes": 2090288,
+      "sha256": "d7e25ebd21186b816882dca90e245af6ea2bf145da530911c715fbf902b0ee57"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-green-tree-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1060032,
-      "sha256": "cd9edee4f5bf8abe794597a49da6b43540576f69d2ff45e583f4932197b68d35"
+      "bytes": 1059552,
+      "sha256": "4cd64b845b840e4d596442e5eaffb86801a6cab16b2722ecbada969b0f7dad0b"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-green-tree-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 584852,
-      "sha256": "6c9477909855d9dc2c3624891b631e2a5d3b7b78232864e6db333809651adc64"
+      "bytes": 581520,
+      "sha256": "a25b375abdc50c796dded5933047ad2800bf2a466866d956b906fd1d70c44fe6"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -73949,26 +73949,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-green-tree-python.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2088608,
-      "sha256": "70641c295c0c16dc9679960b8f73e16aaff9d481701fb17dd20f7b2d1f965926"
+      "bytes": 2089360,
+      "sha256": "794b12c4b2d00ee0b6a2e056fe6d0986de06a6cec9703ecf93304c27be9d2f7c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-green-tree-python.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1059516,
-      "sha256": "8a7a14dd0de332d9ada8bfee7ead70c76e8550041a4970bd3f05c8b80db9d4a8"
+      "bytes": 1059160,
+      "sha256": "18c48aacc71d90748cc4b5c825d32c6eb07ce9721573f69840129b407fb6f454"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-green-tree-python.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 584796,
-      "sha256": "9b1a4802e1d80d84063b2cd1237d168bb28e016d60188f57e088f0aa2e260eca"
+      "bytes": 581536,
+      "sha256": "cfc2e80105337c5237a531c7ec19342edf33801a4315c98a805940d838bae447"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74005,26 +74005,26 @@
      {
       "level": 0,
       "path": "models/reptile/emerald-tree-boa.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2093052,
-      "sha256": "2dc644af83ace5b337a1e5458c35da3abff62df9034907a8ede9f2f962e20371"
+      "bytes": 2093984,
+      "sha256": "39e8b1bc9d0018ebe32e7dc04b040e499e8f79bf4eca84a8997e62ee0fa3beec"
      },
      {
       "level": 1,
       "path": "models/reptile/emerald-tree-boa.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1059232,
-      "sha256": "0d2fde2fcab4f34e24488f155f593e4af565820652c2dd4c82e5296100fbfe75"
+      "bytes": 1058968,
+      "sha256": "7c431e8d5abf78a74a661d763a311c1aa00f466a9a2a263ac62866e572c76092"
      },
      {
       "level": 2,
       "path": "models/reptile/emerald-tree-boa.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 583680,
-      "sha256": "701b51cfbed65dd5a39be26c8eb987408ac16e74e923a010655eb22410f0712f"
+      "bytes": 580424,
+      "sha256": "25f5cf24815540528e64a8c1eaf6247b3fd27f06df533ff9027dabfec3ce3429"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74043,26 +74043,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-emerald-tree-boa.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2091744,
-      "sha256": "391b1ceeba5daa8c50d5d7417704fbab0816903e20e20faee7ac68fc09d6f75e"
+      "bytes": 2092720,
+      "sha256": "20562e6b0505afd617c9535cca5b6e009481257ff8410a20c1258ac9d39eceb7"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-emerald-tree-boa.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1058624,
-      "sha256": "89eb9ec9bb44d43189ba16eb10b13d11bf9dcc77d01e9eee368581f540db955c"
+      "bytes": 1058212,
+      "sha256": "a078d36bdadc80a6603e6ffe9a6a1d40907cf98c4b9a85a457aeaad4930da796"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-emerald-tree-boa.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 583368,
-      "sha256": "4d95ae6d4ea2bf707bfcc1ab77686e1d6feef919789283cd43276b6658c4e69a"
+      "bytes": 580152,
+      "sha256": "647576ca77b885d7eb0dc245f36cc70defe146916367be8aa0e5caca55e6c100"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74082,26 +74082,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-emerald-tree-boa.lod0.glb",
-      "triangles": 29296,
+      "triangles": 29336,
       "textureBytes": 2433024,
-      "bytes": 2091180,
-      "sha256": "955af5e553b06dfbfcea46c9e25611e7f65c1dd91d7e58c0542c6ffacb234ec1"
+      "bytes": 2091860,
+      "sha256": "4f4ba199156a77212abbd5944861cde1b8adb7f17726c8b1a506b51d399c4c7c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-emerald-tree-boa.lod1.glb",
-      "triangles": 13238,
+      "triangles": 13246,
       "textureBytes": 967680,
-      "bytes": 1058180,
-      "sha256": "a4ac3e36a3687a6d28b7aadfcf3d2e69206c9a885076ff273f81deb4fbd13939"
+      "bytes": 1057768,
+      "sha256": "bcf531d5642e67dc59a9114c13befc7ef89bf19cc41d6643adecccb04d988a01"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-emerald-tree-boa.lod2.glb",
-      "triangles": 5510,
+      "triangles": 5454,
       "textureBytes": 499968,
-      "bytes": 582708,
-      "sha256": "2ffc8d9e2429aadec418b768ce5e67b08c38f5a5ee7cd909f147e917bf4c8af5"
+      "bytes": 579392,
+      "sha256": "04acf5e1cbf52e16ef7a3180fe41e84034c65abcfff0b7664c8832058f346b6e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74138,26 +74138,26 @@
      {
       "level": 0,
       "path": "models/reptile/boa-constrictor.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2022300,
-      "sha256": "1bb10769e1d774aa3a4a52a1085643745770282800f0497ccc826d8592d12e32"
+      "bytes": 2022948,
+      "sha256": "fdef18115721369e0e7fd95dfd8b26102afaf34a78fc6d03efbe49b34231f237"
      },
      {
       "level": 1,
       "path": "models/reptile/boa-constrictor.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1022128,
-      "sha256": "2a0dfd9610b712954618f66fa388b474d747002efef3370f5010c3c5640a65fa"
+      "bytes": 1021684,
+      "sha256": "9ba883019188f8529990ffc5a7eecc72b3c7113509bb6acd7fd0c60472c83f67"
      },
      {
       "level": 2,
       "path": "models/reptile/boa-constrictor.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 563032,
-      "sha256": "a21bf8569e2ea23f61691529b5304bd782af06e3f4d05c4a817cde2aaa0ce448"
+      "bytes": 559780,
+      "sha256": "a74ceaae8b4ee6f4ad3d8028909a233f2d41fd7c423c1dd574f76398fcaa4a45"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74176,26 +74176,26 @@
      {
       "level": 0,
       "path": "models/stage/neonate-boa-constrictor.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2023160,
-      "sha256": "f6c313fa9d7bb0ebaed56e10d7b73bd93fbdf398ffa8636481c86532ae9cd7ae"
+      "bytes": 2023948,
+      "sha256": "b4a2a5c1b275c98808c7d3c3e2afc845f5c59adfc00630a34c6d97bff59c56ec"
      },
      {
       "level": 1,
       "path": "models/stage/neonate-boa-constrictor.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1022440,
-      "sha256": "b5467ac8ed884bdfdaaf17c3adccc79f3eab95baa10b48150fe7c740a733be4b"
+      "bytes": 1022056,
+      "sha256": "e0e2bb1a90c7720c86a24189d9b6597353146e69aa6256c5c8bb07ef11a75c57"
      },
      {
       "level": 2,
       "path": "models/stage/neonate-boa-constrictor.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 563224,
-      "sha256": "7a057f4cf1d3fa2bfd9298fe8b2b54196cf71ac2984b8ae8d8a126b8450bfb4d"
+      "bytes": 560104,
+      "sha256": "987b4ae63b986abad7f21830b6debf2413c421384baccd0ed42e33a383498069"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74215,26 +74215,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-boa-constrictor.lod0.glb",
-      "triangles": 27856,
+      "triangles": 27896,
       "textureBytes": 2433024,
-      "bytes": 2022696,
-      "sha256": "6733ecbafc8512d37db6d9696aef8a284a34c6e53673d64ae3baf3f0e26d5046"
+      "bytes": 2023484,
+      "sha256": "28d1617efeb2c9db8a13fe5efc3094737f9591035a84b6b0ef38e22b4fd5c2f4"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-boa-constrictor.lod1.glb",
-      "triangles": 12470,
+      "triangles": 12478,
       "textureBytes": 967680,
-      "bytes": 1022108,
-      "sha256": "9a609db91507ceaaab93f1c693e0af363b5c2ae2af4e48e35792cdd70d2e3846"
+      "bytes": 1021544,
+      "sha256": "059d768e8934f0c64f6eee2f19914f84effe5430c3de05b2bd9275bbe2beec9a"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-boa-constrictor.lod2.glb",
-      "triangles": 5126,
+      "triangles": 5070,
       "textureBytes": 499968,
-      "bytes": 563176,
-      "sha256": "414bfe5ddcc89d40e83ff1f2a3c8813a5c34e222f1eb11f4c0f43782144c42c1"
+      "bytes": 559904,
+      "sha256": "7639456911520306b859dc530cbefb82ab9d8575a9a719b0c1d4dda202f9a2d6"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74271,26 +74271,26 @@
      {
       "level": 0,
       "path": "models/reptile/hermanns-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2131636,
-      "sha256": "3ed359453299be111c7b8b819b0e0fedb0979a5f09807ad4009ed4dce53e666f"
+      "bytes": 2131412,
+      "sha256": "ebaa0e6e6e2a023da84f3f212ff9e837a4666deafd1ad7dddebdf364a462efb0"
      },
      {
       "level": 1,
       "path": "models/reptile/hermanns-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1049404,
-      "sha256": "7b5312482064398c9fac4e1c64af3b72ffe75f2f33e89c9f49e44dc1526eaf3a"
+      "bytes": 1048708,
+      "sha256": "7cb5641053d89f6a971e763f2b40cc821c30fe7d8f8fbd627f099ad92a5e9e7a"
      },
      {
       "level": 2,
       "path": "models/reptile/hermanns-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 513100,
-      "sha256": "a279c2978a39ed0789b812c1eab62a70d565d566d60b446f88895a8e317b17d6"
+      "bytes": 509756,
+      "sha256": "809d368966c1631f071fdc186a442c435948ec44e4b30c3291b30104cf1b0cad"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74350,26 +74350,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-hermanns-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2079504,
-      "sha256": "ed6ea7a9c6b8416ad5d38bb84d7555b5cce1bdc9482665a18cf03b01999ac2b8"
+      "bytes": 2079440,
+      "sha256": "c8524f80795a5a2657473ae4b49a410d202a01face75ba02ed2d7a6507a66ff6"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-hermanns-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1037312,
-      "sha256": "28e04ff2a7c8671cd9731399629d4bea10a3f5af63ca12ae65adba0fc23bc968"
+      "bytes": 1036684,
+      "sha256": "c1e869833aed3465bfbb6a91d56d625fe870bca241edaa36630caa675dc60ed4"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-hermanns-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 509768,
-      "sha256": "1815a5ab6e6e7e6b8396641b8c4c321c973eabc54e52a6db02b1b3a7b431f3eb"
+      "bytes": 506540,
+      "sha256": "a266c766bc685a3bad748ff56ddf0c146ee6477780d97d29ce0f8b4e8094e971"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74390,26 +74390,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-hermanns-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2109044,
-      "sha256": "396478f4b38471a3b63ba19f4eb7073e12eca5afea37e02e9269948acb55fbd0"
+      "bytes": 2108768,
+      "sha256": "7f7eacfcf83b25595adc7b868f3d4b5131ae4628f40763e5b4002306f69254a3"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-hermanns-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1044224,
-      "sha256": "ed90130ed67ed526b5409d3dcbe95f78a9dc8a82b9c5cd56c798f78aadafe006"
+      "bytes": 1043520,
+      "sha256": "ba2e7837d7b21cad12258a0f626519a7b2d5f526221ce1e3b0e69e29fe93794f"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-hermanns-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 512052,
-      "sha256": "52eae9404fe27785366bbd1e845ef656562b7b09f22587d6c30e4b133e30d277"
+      "bytes": 508720,
+      "sha256": "e86a39114bcb246af68a35c5ea8846086f9a22419a114e0f4c9e5c24bfe6782d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74447,26 +74447,26 @@
      {
       "level": 0,
       "path": "models/reptile/greek-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2113488,
-      "sha256": "ff85a0e9910775efe50324db4863d316a5a9b9e7c3b22445af73bf3b81dfcf9c"
+      "bytes": 2113408,
+      "sha256": "9a7b17adbba42f2da2cb89b4aaab4bfd21b100991bbf34ba50f98c29809ce05a"
      },
      {
       "level": 1,
       "path": "models/reptile/greek-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1043300,
-      "sha256": "642d9f995fe0d4218d02391513850a667ef0b8677914b5486896e56a0b9fb75f"
+      "bytes": 1042604,
+      "sha256": "a30f4117cb3ab50378c2ab86a052f9a957cb811ddec7270c0d698410918cd40b"
      },
      {
       "level": 2,
       "path": "models/reptile/greek-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 510632,
-      "sha256": "e448e8d90b7c4b5b1ce30a4047203a474a214a94c5caa6f81fbcd0c057448b3a"
+      "bytes": 507380,
+      "sha256": "a04fe98620ac492afcb95210ea719f6cea2721d3b16e76b4d23da74f22a29966"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74526,26 +74526,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-greek-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2065984,
-      "sha256": "213b50c596bfe845cb30f8ea1c12552998b77555a4f675ab74717b732fa0a677"
+      "bytes": 2066112,
+      "sha256": "2bcb0e0fa811e529775ace4e6b740118a399bd7061ba8930bc3b1eaa178753da"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-greek-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1030604,
-      "sha256": "a7b2d8e0812b54492544bd2709be4ea05b587a5ea839ec21c6bf39112d116b48"
+      "bytes": 1029896,
+      "sha256": "70c91535c215346d0cc2b723a577e41d03b27ccf85405ece4921539a947de41a"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-greek-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 506332,
-      "sha256": "9607735498b4f32771e28e140f687573343f78b9a83d2b7ad172ce033beef100"
+      "bytes": 503092,
+      "sha256": "a0f3d1ebf549c8093d340c7845cc1946246264f5ca612da2aecaae4fc712ab35"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74566,26 +74566,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-greek-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2092324,
-      "sha256": "a619a27db7c9d95b3b0e30a1b2f3c5a2af3cea571166daed7cf746095f2e9d87"
+      "bytes": 2092124,
+      "sha256": "884a0a79524952d906a4e798ef6643d84f135afd651fd46968130ac636655b71"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-greek-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1036868,
-      "sha256": "2d704414c5cadede2cb36b563a5a8021fe98788003de197a6b5131133f6bd05e"
+      "bytes": 1036228,
+      "sha256": "84a1b5db1e1340138876d171a3d50d5ec3132161770f62adbb0f5f76c5dbf179"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-greek-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 508732,
-      "sha256": "f0163e116d78388c576cba65f7214e56ebffc4c9443e47f3612b9f5cdd0ab6c7"
+      "bytes": 505508,
+      "sha256": "a41f0c3f841f1896531cb9cbefca54483854bc94fec1413ae9316efb73b14b47"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74623,26 +74623,26 @@
      {
       "level": 0,
       "path": "models/reptile/russian-tortoise.lod0.glb",
-      "triangles": 31012,
+      "triangles": 31052,
       "textureBytes": 2433024,
-      "bytes": 2079000,
-      "sha256": "a666fbddf747a70c8d427f65e86c2412a796f2517c168aa0832fd86f2d084ecf"
+      "bytes": 2079080,
+      "sha256": "40f0b9eab43d1070eafbfbc8bf1478f3cad44974a3c0d9f2ac52ebccea373758"
      },
      {
       "level": 1,
       "path": "models/reptile/russian-tortoise.lod1.glb",
-      "triangles": 14726,
+      "triangles": 14734,
       "textureBytes": 967680,
-      "bytes": 1027100,
-      "sha256": "efc52c3f9ee10565efac6c41a64167e6b996c1111ab65e0b580cc9f559e9c764"
+      "bytes": 1026644,
+      "sha256": "88c5e6d4ff7440c741b858d33927a0c4a558660aa1930645c4b483135252cadd"
      },
      {
       "level": 2,
       "path": "models/reptile/russian-tortoise.lod2.glb",
-      "triangles": 6090,
+      "triangles": 6034,
       "textureBytes": 499968,
-      "bytes": 501228,
-      "sha256": "8ba7a1e84fce23e6a5b50c0f0d1a8deedb6d7e6352cd0db801184f1b121f342c"
+      "bytes": 497920,
+      "sha256": "c3a4a16ea012fbde066a87d52b165ef2b85bfcc924aec082fb8b5490535a3b35"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74702,26 +74702,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-russian-tortoise.lod0.glb",
-      "triangles": 31012,
+      "triangles": 31052,
       "textureBytes": 2433024,
-      "bytes": 2041336,
-      "sha256": "7a2975ac8ca178cef410b116e9fa7a67597482355075ae4f66aafd29ab197e06"
+      "bytes": 2055920,
+      "sha256": "596b07ef8f165bbf2b05a7cccee4fb33710e728ec632e4a5c321c496444011f6"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-russian-tortoise.lod1.glb",
-      "triangles": 14726,
+      "triangles": 14734,
       "textureBytes": 967680,
-      "bytes": 1015872,
-      "sha256": "3ecd207332a2d5c0e9bf2b6a7df4355693ea5545251ffbf73c0e993cf01576c8"
+      "bytes": 1023016,
+      "sha256": "dbd304abbd0b074806f092dcc5bf59d23ba5f1b6becfb41fcebcfdf6e6472e92"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-russian-tortoise.lod2.glb",
-      "triangles": 6090,
+      "triangles": 6034,
       "textureBytes": 499968,
-      "bytes": 496464,
-      "sha256": "7bd4465d85d069bd4024c720085a4aa92d7b3d6365e898aaba363594a29d8519"
+      "bytes": 497896,
+      "sha256": "95c7d723dde295aca6b0c18e66fe98511373d8b922a4be8af99761b28a494f51"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74742,26 +74742,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-russian-tortoise.lod0.glb",
-      "triangles": 31012,
+      "triangles": 31052,
       "textureBytes": 2433024,
-      "bytes": 2060608,
-      "sha256": "ac6c37c38034dd3f043881c6f7768da041833ff199e0e2041ea4b53488e39aa7"
+      "bytes": 2063188,
+      "sha256": "e30720a464c84a4fdc7723a21c494a704c3b825417fea83fc1b688b28136c338"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-russian-tortoise.lod1.glb",
-      "triangles": 14726,
+      "triangles": 14734,
       "textureBytes": 967680,
-      "bytes": 1023044,
-      "sha256": "4eb14bc69ad2f95c4d63bb7c9190a78792a221dc05b41be7444675d899ca6ff0"
+      "bytes": 1023240,
+      "sha256": "1c88908c001f9684062c8cae9db3cc3da1ca8d8a4bd945995c3ede6528f482c0"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-russian-tortoise.lod2.glb",
-      "triangles": 6090,
+      "triangles": 6034,
       "textureBytes": 499968,
-      "bytes": 500132,
-      "sha256": "3e2b59f9180067aece7deb894abb36ce32ac68186c7ae091fb1f423b6284b402"
+      "bytes": 497100,
+      "sha256": "fa68af79b13f253c42ff5469c5901458ff42c6d906ec0cc8d538e966bd85d750"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74799,26 +74799,26 @@
      {
       "level": 0,
       "path": "models/reptile/marginated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2129504,
-      "sha256": "6ce59cc1790967c201f57b81dbe8da80699171ef2c03737e7e670e772d3e1acc"
+      "bytes": 2129572,
+      "sha256": "d7633cca85fedb01118be804e6f1741506e48fa3c02b781377c58203e7ae9347"
      },
      {
       "level": 1,
       "path": "models/reptile/marginated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1039876,
-      "sha256": "5a856cbc483e4d017740bd95e776f6033d149fe852fe4c636d4720cda91e6822"
+      "bytes": 1039216,
+      "sha256": "3316d12be4bc4ba4ffc677ff20c64c81b80d5c7788e907b454c60b63cd6eec77"
      },
      {
       "level": 2,
       "path": "models/reptile/marginated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 505244,
-      "sha256": "532ca3d6f07908076080cf2ce65b058df38956ac9f2b16d25cb95b15916d3c65"
+      "bytes": 501944,
+      "sha256": "b8aff8d54d08d711511fb9337800c7062c7a68156efe396019ddb97f7ab52302"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74878,26 +74878,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-marginated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2069016,
-      "sha256": "dbdef75d5aa7f743d0e190f0600abd35313988af1b9fa395451d34615448646a"
+      "bytes": 2078180,
+      "sha256": "267777375f5a6e4f25adfbc31b2ab4715cae9581de6b2e5269b7b8f67fa136f8"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-marginated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1025648,
-      "sha256": "d2d4fdc324f9c5634c9d52afb280dd159138f70b76fbc6177829a61a662a7ad0"
+      "bytes": 1032052,
+      "sha256": "656bf62a7d72327fa9611afe4d7ddc9c9bc8b226e198e4977ee05b0a5f003953"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-marginated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 502396,
-      "sha256": "473b9ed74d235adc503fa8ea4c82a994100297e2fb36f2a418aa6b90cc732cee"
+      "bytes": 502944,
+      "sha256": "0be152b188a8661a6c4a591e50d6ef60558c9fc39e516452fe643a0924015251"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74918,26 +74918,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-marginated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2104076,
-      "sha256": "f62c3060ecd14bdbaf0fc53532fe90aa1a4674bc266df16e56a3a2d8a309256f"
+      "bytes": 2104880,
+      "sha256": "98aa4000dce3128ee7868a9672ac7c884271da07f1a2d2f92a63f682d546d79c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-marginated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1035416,
-      "sha256": "c410d2779c2181001800e7c42bef0c185ea9614817a987944cb96cefcfc99c69"
+      "bytes": 1036108,
+      "sha256": "e41b9413b53b0d64a0a8382eafb2da97e6937d2b5cb413c61b1b85da68c5d35b"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-marginated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 504908,
-      "sha256": "b7e4c864c8beca06fefc7123f55c5612f4865deadc75b3941ac9cb6aea90291d"
+      "bytes": 502048,
+      "sha256": "a785472b414c7c8758f18c1d3b484d49c766ad868588415d9472d0b71c058ab3"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -74975,26 +74975,26 @@
      {
       "level": 0,
       "path": "models/reptile/african-spurred-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2195052,
-      "sha256": "6a9d928d5c6f3a7ad9f2d936cda55f184460879a5942bfeac35a673cc678896c"
+      "bytes": 2194880,
+      "sha256": "42e4bf72a0792b0cefd94c72de2e33693231413e1274370994a221fff1f23f98"
      },
      {
       "level": 1,
       "path": "models/reptile/african-spurred-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1062620,
-      "sha256": "dc3972cbd52395367e13169ca49a8d8ce89e2b1628b75966c9334203ecc712fe"
+      "bytes": 1062104,
+      "sha256": "b3039b271654af4b1e3fda04ea954e7743416425e7ba3d678344026256b204fa"
      },
      {
       "level": 2,
       "path": "models/reptile/african-spurred-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 516964,
-      "sha256": "305147ea781ea5c4ca7bc91669456658d57a9e97bc8d968edb9d8411ef9e6f02"
+      "bytes": 513656,
+      "sha256": "7795054764d09702a2a8c0545c58cc86955c8bb0b56c8ba14bb6b9def7b2803c"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75054,26 +75054,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-african-spurred-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2116980,
-      "sha256": "42253f1613802dd9400ba47e76094ba5057274b034353035c926c32ef8cc1740"
+      "bytes": 2116868,
+      "sha256": "7c55eda892936d9546b411c3c16bd6e87670c055ff3b0916026291d238a5697a"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-african-spurred-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1046396,
-      "sha256": "04e0e4fb4a787da3fc09ddb765260929b8cf1287f00a6873b1a912334265b881"
+      "bytes": 1045724,
+      "sha256": "2592e0af98c871ba0b74d52dddeb6cd4cb624e3f4e685a7c818bb706756112b7"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-african-spurred-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 513416,
-      "sha256": "fd2a9484f86a25e085e2beab2815b4f0f2f1fe743d91be1bc5bd835d943c70ef"
+      "bytes": 510116,
+      "sha256": "13464f69e1f1f86d285fb8b4fd350f7f11e469ce9c8b99bdafd972aa834f3847"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75094,26 +75094,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-african-spurred-tortoise.lod0.glb",
-      "triangles": 31332,
+      "triangles": 31372,
       "textureBytes": 2433024,
-      "bytes": 2154448,
-      "sha256": "2b2567bba1de2a46f502f55e584ece59e3fb4f463cfcfa48ffe3d8251e8507b9"
+      "bytes": 2154288,
+      "sha256": "4cfaf499089ef84846c43bb07969652cc201d44d37b3a5e24bb30d6cdfae142c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-african-spurred-tortoise.lod1.glb",
-      "triangles": 14894,
+      "triangles": 14902,
       "textureBytes": 967680,
-      "bytes": 1053812,
-      "sha256": "9b09ab023a8dfea9261c1ae60368fef01514419a7343724352a3af4311a0f7e0"
+      "bytes": 1053060,
+      "sha256": "69f8731c55b0aef2090ef75f0b7419b508f09dd3feb42b9fe3c73ac8ebf618fe"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-african-spurred-tortoise.lod2.glb",
-      "triangles": 6210,
+      "triangles": 6154,
       "textureBytes": 499968,
-      "bytes": 514300,
-      "sha256": "b91e13e45c5db0ab2ab54068f9a5d4f40361fbf0f772b173484092cf487abb4c"
+      "bytes": 511052,
+      "sha256": "c9e1820694f773bec4137647e8321765a80f5f8f40de3f670f9fade46938fb3a"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75151,26 +75151,26 @@
      {
       "level": 0,
       "path": "models/reptile/leopard-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2193364,
-      "sha256": "a92c9d0d1e07925cd83663d5c2facfe1afeac5eb678f2f709abd26eb3a44b2da"
+      "bytes": 2193256,
+      "sha256": "d07045982ed7c4977da1767ca6c10a6f102b5b005de150f41c843633265ed155"
      },
      {
       "level": 1,
       "path": "models/reptile/leopard-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1074972,
-      "sha256": "5f426d5080a2dda9211658cbcbe91434a24e5ec087f4308a2103b6f672247c83"
+      "bytes": 1074308,
+      "sha256": "4cfb2ba7f9c86ea119c3d1071564eedabb9e288660ea57c50e4c223ec30ac972"
      },
      {
       "level": 2,
       "path": "models/reptile/leopard-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 525044,
-      "sha256": "414700d4d360950eb354bdb47a2fd9723828c6dfcf7312ce7e68d6fac98bd3cf"
+      "bytes": 521720,
+      "sha256": "dcc1ca2bc2839e373ebdeb5b6d5f701419f89799754c6ebba469565c5c426ddb"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75230,26 +75230,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-leopard-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2099308,
-      "sha256": "e915a0eac5259791a46f3cce2df2bf2bd6321da4eb80e3d0a369e25d114637ff"
+      "bytes": 2107208,
+      "sha256": "7b1f727a25dec79ce008474813a7df9daf8f5f07abadcd1dc4a74b17be13f65a"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-leopard-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1037412,
-      "sha256": "36ee0bf598f11dbba9a639fd375201c2ce1f2ba18b9bc3dd3229e918efe82ce8"
+      "bytes": 1041640,
+      "sha256": "5ca9dc9d3152fe18b23302b1956a847d74dfa5569c5c17f4e1cc3e8969beafbe"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-leopard-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 508244,
-      "sha256": "7c9cfa9be1c334c3e5bc8e2ab3cc0239e1d5b4af319b15c8511b12829c367d65"
+      "bytes": 507864,
+      "sha256": "a0e347982914db48ad99d600b3c486f66d39312e002ff3b9108acde86842521f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75270,26 +75270,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-leopard-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2158944,
-      "sha256": "a041e5b3e238c78dde0fa01abce7c89f54642172972beb2408e351dd6a27f96a"
+      "bytes": 2160972,
+      "sha256": "2991a5b00688da6fe3c5206ebe39d65ccc867c34ecc59710f6f655ac137594a1"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-leopard-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1061128,
-      "sha256": "0b947a8ff924a7cdfdd6e4ef62b84f158a0c0c7bb1f448e0ae76eea4045e1f4f"
+      "bytes": 1061800,
+      "sha256": "8060c71e8db0073e8956d211f5d7457f623b6962437dbeb19d1c532b5ad32c35"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-leopard-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 517988,
-      "sha256": "451245a105493cb3062ab36d87af9fb4e0a3f8614d08a586a5052eafdd292eb3"
+      "bytes": 515708,
+      "sha256": "521379d90d9fe3c97421a57af1fb4ebb07f96d3297dbaded7346f9e6db2efb88"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75327,26 +75327,26 @@
      {
       "level": 0,
       "path": "models/reptile/indian-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2175744,
-      "sha256": "69f4cafbcdfcd8966f53416e9d5da988faa88c17046a3ba43b6e994b9769c63d"
+      "bytes": 2175560,
+      "sha256": "46a89cabbb5fbcf38c6841245c0e243d56eab22b59f0428d8c805bdc1495d630"
      },
      {
       "level": 1,
       "path": "models/reptile/indian-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1069224,
-      "sha256": "f322d44a4bbe792b4537417e5e93ea6a35755381fabd5c0fc920d5b36798eab8"
+      "bytes": 1068616,
+      "sha256": "d578baa8141eb10d8f1a3d4d5dbde75c272f374a3bf52fb84c842b07da5234f4"
      },
      {
       "level": 2,
       "path": "models/reptile/indian-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 523944,
-      "sha256": "c593b2aaa4e74483826189f801a9234fcc45e8150414eedf183bc46301cfdd23"
+      "bytes": 520708,
+      "sha256": "82c15d264eeb71171b7e013488a36f43715f0e71d164bb89b4504e471977d563"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75406,26 +75406,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-indian-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2094644,
-      "sha256": "e957334ad97dd86b9e2a5a36f6981dc2d9c5ea49922dccafa4b34eee592aa446"
+      "bytes": 2094500,
+      "sha256": "86c234db8849b0da9945549b8914d17a8c73b7bc6f843060e46bd0ddb3c8a7e3"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-indian-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1042892,
-      "sha256": "771e7fdd78385655826aefc2935e8b40b2739f4999fd2c62513ea5114cd90297"
+      "bytes": 1042276,
+      "sha256": "8aa8967db3861e098fb3ff7850469d95b0fba55c3e06f6ea9e2f8a880cd5a772"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-indian-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 512780,
-      "sha256": "4439ff443d426920aded748ebce5d6a9b6212a5dc3044f86aaf81f49d5e0f355"
+      "bytes": 509468,
+      "sha256": "43c7702b136ead74ce1d3a2b68f08b45a682caa0ba95e047e52c77cf41f5e3ca"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75446,26 +75446,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-indian-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2141684,
-      "sha256": "e417923aa05cf647f0d0fe993529182054ba4565e0052c7977f2b71fed3f6ace"
+      "bytes": 2141640,
+      "sha256": "6c63b65e7cd82cb9771f742316fba2d503e6ab762904d894c50c81f6b995406c"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-indian-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1057116,
-      "sha256": "6b2e49b876badab7268aa24aee2ebf7996d3b835130e06b81e22562a8ca57bd9"
+      "bytes": 1056404,
+      "sha256": "cac975df3dec9fc53eda6bfd88377776a4bb64a90922c07275f0955aaec57293"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-indian-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 518836,
-      "sha256": "271e60e3ccf8719c981f538fba0e493d13ff70958527a51a244bc5662ae8c882"
+      "bytes": 515492,
+      "sha256": "00d4b8710acc6738aa92e00cd253f8f759ab3e0ab47b8b4c951b216909fbb601"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75503,26 +75503,26 @@
      {
       "level": 0,
       "path": "models/reptile/radiated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2225948,
-      "sha256": "2f6ff6af76df599e387f89a58cd2bea35edfc3d34acb617aaf72793ffd2d2d96"
+      "bytes": 2225792,
+      "sha256": "a7945b546f16df1da17d11b603e4fb4de8d340c5c15daa46aef6ccd7bc4bf291"
      },
      {
       "level": 1,
       "path": "models/reptile/radiated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1076728,
-      "sha256": "e49cb5ae641dec674cd55f6eeff99c382bee65ebdb8cf0d5a2ffeca4ee8af1ac"
+      "bytes": 1076080,
+      "sha256": "5908905854022de96ba0d22c98f50e6465d767155b2b159c4533630756c056d2"
      },
      {
       "level": 2,
       "path": "models/reptile/radiated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 523616,
-      "sha256": "94e5bef120dfd8db7de7dcb39ae3824f58817479ec9388274bbad04628378218"
+      "bytes": 520392,
+      "sha256": "4b03805429005781097ff3a098fcde4bbfbea5bfea2c215d683510335ee6e33d"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75582,26 +75582,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-radiated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2122168,
-      "sha256": "c191d3a19bb6075b94cc2e0b31f023b96ca99f419843714362f74cd20a9fd74b"
+      "bytes": 2121904,
+      "sha256": "326a1ce9e4e72164320d89583806f6d858ebafe22a2dff89e00f3affa41350b9"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-radiated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1048268,
-      "sha256": "746780324728f79794349de91a4a738a174868d26d8f2c4447a1025c86abf660"
+      "bytes": 1047728,
+      "sha256": "ec93964efd8968b0b2b9a90b5e2aef1e3c230f23da06f7ac32e4d42230ce8f8a"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-radiated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 514028,
-      "sha256": "1ca720432803158e1a061ed3fd0e41586d900e482f2600ca40e3e76410526f6d"
+      "bytes": 510728,
+      "sha256": "063fe9dfcfe540661c9e1e3427c1e56135b429b0de11d3424660bf225aacb453"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75622,26 +75622,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-radiated-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2182132,
-      "sha256": "6584e220d09653d63f634ac18eb8815597d21ec3517f9483f98e721e0cc4e921"
+      "bytes": 2182136,
+      "sha256": "104d946e8de3af9705ab2394b10590568d4db7896d0c87f2c372f5e8dc1c4907"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-radiated-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1065324,
-      "sha256": "aa929446239026701d57b62915692e5cb021a9bb884c7b88aaed6bfbc1a400fd"
+      "bytes": 1064620,
+      "sha256": "8c3cbf40113300153e8bbf7582dce740a15cb03c2264a21c545cdd79a727848b"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-radiated-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 520308,
-      "sha256": "a9500f60a9f7e2080a15f252c4617c30ebcac746c7201319e21beebdc0fb4a05"
+      "bytes": 517020,
+      "sha256": "f560cef43b4239eeda09a7aec6052e93c4678a2ef0d5f0098aa5ef6847c86e67"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75679,26 +75679,26 @@
      {
       "level": 0,
       "path": "models/reptile/burmese-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2157692,
-      "sha256": "b4a443f52b23482426097d9a05f61a8a60b2f8c9e1e01113069820ca11a620b9"
+      "bytes": 2157412,
+      "sha256": "3a8d37cc5c6a398689cdc225ea93f77d188ba408c5c7934f3107276d34c4bfe2"
      },
      {
       "level": 1,
       "path": "models/reptile/burmese-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1063304,
-      "sha256": "763dab0ef5e0cac65170116f0d58b17c2e31a062279b18cf102bc90600d2539d"
+      "bytes": 1062624,
+      "sha256": "547753758694ceb94eade944f057eab27ab77c438659f610fee9b12a7fbb7847"
      },
      {
       "level": 2,
       "path": "models/reptile/burmese-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 521744,
-      "sha256": "7ef76c2df62929e3c894ffcc5a048ba17513687532b7e702367a1dd3cf16ccfc"
+      "bytes": 518280,
+      "sha256": "08b7e07525e4e4155322be8ba811a20adf623fcd274cb49e069630f0e4d21b6e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75758,26 +75758,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-burmese-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2084892,
-      "sha256": "5af1a45ba3b6c65c94f69b366b99af0a0591a89deeebf6ac87aeaa6b2dcd4610"
+      "bytes": 2084720,
+      "sha256": "ec86e6dec33fe7510c0f27e4739da434ae1d1fb25208b207bd654f88dd0ba255"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-burmese-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1040144,
-      "sha256": "941c8ddab06d2e68c54e57642139890e5b809ea9826db60393eecc20f9b93aa4"
+      "bytes": 1039388,
+      "sha256": "ed3086ff8c264f8232ae290445d381f9a8682b58eed14dad989c1bce70092898"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-burmese-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 511864,
-      "sha256": "256e10d0bad93b95b1d8bb9b3b89df77cdf3364fc7dcfd6825e860117c1faf0b"
+      "bytes": 508536,
+      "sha256": "cca6405272ba9e3b2318b9202ee7e38b5d3cf138a8c65e91f3b1ec319f6c6c8e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75798,26 +75798,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-burmese-star-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2127948,
-      "sha256": "52fb3bcda438eb3c52f5c730dba39a8112a25763cf81cf9b6175e8cbf6b8332e"
+      "bytes": 2127736,
+      "sha256": "31a45c4b99bdbe70ad68f7e77dc7d735a6f08538a3be1759a3754f6517f66cfc"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-burmese-star-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1052104,
-      "sha256": "1ba94508f92ed949b23afb5177c7eea403743d178fd3c1d0c82e663250ce9b4c"
+      "bytes": 1051460,
+      "sha256": "75c8887b7b123977cd38a9b039a81d31e5a9bcd483534c0dc5c5f4ccd36c1c5e"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-burmese-star-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 516712,
-      "sha256": "5ec06c4cf914e546be1a496ea649d0dce65003cf587a73aa3854a58e4c51baf0"
+      "bytes": 513380,
+      "sha256": "c09990bdf65df467e00f84a824978474a5133acbcf11bdc020ed93f763a75c2f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75852,26 +75852,26 @@
      {
       "level": 0,
       "path": "models/reptile/red-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2128420,
-      "sha256": "ab1228777790f70c686cf1b3980dfaf49531eba9e6265bfc926f1b0b1a77a997"
+      "bytes": 2128220,
+      "sha256": "6cbb2da94b6aede530959cc04e4ac6c3595d030de1d98f51dc4a5d5813b28ff0"
      },
      {
       "level": 1,
       "path": "models/reptile/red-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1044080,
-      "sha256": "ab8c1b9ed54f315e5ebea40115793c1fb7b93a5ebf9340560a395d381bc6a429"
+      "bytes": 1043436,
+      "sha256": "209df149264362ec69ce932b4756de466c830f7fe4ae9d10f246ed999249bdc1"
      },
      {
       "level": 2,
       "path": "models/reptile/red-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 508192,
-      "sha256": "0247d40cd4d12723de513423e0a59aa32cb7392a53d21f1783d6273c6decfb68"
+      "bytes": 504896,
+      "sha256": "230a76bf919a9a5f7b59d7365d837cccb0e74220243fbd4013f9f2c000decc19"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75931,26 +75931,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-red-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2069468,
-      "sha256": "93cba8abf295b40dfe08e970089dec7676ac1eff1a26759b213d750cd38f4ce4"
+      "bytes": 2069368,
+      "sha256": "fcd77415e81068ee4f5059eab4b8615f2d46bebf70301b07654fcd9bc0c1c38a"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-red-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1030280,
-      "sha256": "9ee5455b376bf0e193c4b686323e53cee3b521b41d0c365b4aab92b1d7e02d12"
+      "bytes": 1029616,
+      "sha256": "206f1de39c4994eb586df8c7f329b2194da19049807ead8005117283bc0215cc"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-red-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 505616,
-      "sha256": "3c993b4bcb6ed5c94681004ee6176f8c7631c9b3c35f688f37653801f3cb33c4"
+      "bytes": 502380,
+      "sha256": "e0492a89d46c32c37592a4e8904afcb4999832ca0837d31c4fd1bc601034d1bd"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -75971,26 +75971,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-red-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2103556,
-      "sha256": "de158290bef3656d853a4cabc294c181a6346882c58560fb76240a05fa426195"
+      "bytes": 2103552,
+      "sha256": "9aa3488fad0d11d0e2ac4b947669e010ef55b90d2260e383165ea9b129bd6034"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-red-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1039156,
-      "sha256": "28733b32fb4db5338c658e2bd5ac38f951fa0c6950138b4a1ef3e2b413ddb207"
+      "bytes": 1038612,
+      "sha256": "7e3208235505dee1353f1a91d52adb868d454f1af7ab9dddb4e6b6c9ea7190c7"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-red-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 507480,
-      "sha256": "5209c10b09b96dcda7c07b17169d069c611a25117d1c82bfc4dc9b049f045b14"
+      "bytes": 504156,
+      "sha256": "127a064b8dad895abe6b09b9283145a93f830ca0eb234fa67f39cbd6f9082d9c"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76028,26 +76028,26 @@
      {
       "level": 0,
       "path": "models/reptile/yellow-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2123816,
-      "sha256": "c138d9c3f4510e8acd8995197ff116bd709d125a02cf72543d058496bb682ec6"
+      "bytes": 2123884,
+      "sha256": "f436a0b354a368205333a3edb15c9eed96aeda00bb8b6c1130150fb66d1814ed"
      },
      {
       "level": 1,
       "path": "models/reptile/yellow-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1046088,
-      "sha256": "c6a04e4fcb7e87b984b769979150e908f954e3484d23585f2b5410e674f8af1f"
+      "bytes": 1045380,
+      "sha256": "d7b93a2bcef1a6d2287adfe8dcc93103cf7f67f713474379c9cc585af5e470cc"
      },
      {
       "level": 2,
       "path": "models/reptile/yellow-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 510064,
-      "sha256": "29260af7b143e6b35351240e6d7c61c06865c7e1c10564cc190db973d9076bdc"
+      "bytes": 506712,
+      "sha256": "7562709d367ef8ad7752a3b65a7f80ccb9039dfa5f69222d857644272f497f06"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76107,26 +76107,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-yellow-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2069400,
-      "sha256": "0533ffe97ac686fd8316d72db7a17a3c08d6832d899f5de7310193efc66f8e16"
+      "bytes": 2069212,
+      "sha256": "557d23794e775c8d05f253fecc51ee8f903436cfc106e04aaa6d57da05fd491a"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-yellow-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1031932,
-      "sha256": "ef48d6f78b3edc4be27ae5628a85d5ef969ade783ecebe6e2629e7a48453671f"
+      "bytes": 1031296,
+      "sha256": "6b02f6fa850d995f4e8dd593c1e933d974dc01e30935e0911e55f17f6feccd35"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-yellow-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 506412,
-      "sha256": "48346f07f6bb72bef16896115523b1d0f95126167270a5063cb7d80d37d3719e"
+      "bytes": 503164,
+      "sha256": "a34235b935f34c52d3261a12c2994cc99905535d6bfd52931970cf9ee8291a50"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76147,26 +76147,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-yellow-footed-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2101184,
-      "sha256": "708ce30226060ec18bc0f940c9aa96dca012469a947c7bb9539b04c1fa4055a5"
+      "bytes": 2100972,
+      "sha256": "31785b9bd51502ca933f60ddec7d03a47598999b5113135d773a05f698049856"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-yellow-footed-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1041768,
-      "sha256": "8c9a6c2353dfb308ab0f1e8602551ba793cb8877c117c207aac8ffbaf4393dad"
+      "bytes": 1040944,
+      "sha256": "ac5e516a94f6078bb2462f6b3f8fd20c034cb83f71cf2b9b755ec147c0cecaa3"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-yellow-footed-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 509780,
-      "sha256": "82dea771c11135245492bd816950ae044a408846dda254534755fee161a0f968"
+      "bytes": 506436,
+      "sha256": "119821ee248e3c2fe57c9c464bd1ce0b2e1ac75233a0cc9f8c9c715a5f5d93a1"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76204,26 +76204,26 @@
      {
       "level": 0,
       "path": "models/reptile/aldabra-giant-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2162400,
-      "sha256": "ced386651c1f29b66cbd0fb067d12b25b1eee415b022d963b85559c25d87ab25"
+      "bytes": 2162424,
+      "sha256": "503e4f7aceaa9140f17a26dd3cd1c9c23b93beacc6d4b9eb451d3fff234a3189"
      },
      {
       "level": 1,
       "path": "models/reptile/aldabra-giant-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1044200,
-      "sha256": "3b7728f04bda901493e863ee99f5ce5c6017179bf863b8465ed8ef6a999df0ac"
+      "bytes": 1043604,
+      "sha256": "86df8ab46aef47d214b9f15688da6e65656766d3a872388899de1691b8cb34f5"
      },
      {
       "level": 2,
       "path": "models/reptile/aldabra-giant-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 503720,
-      "sha256": "0ac6f2feee9303e753666632580917b2d7074e87c70c9168c04adc21191215f3"
+      "bytes": 500524,
+      "sha256": "471c153223af40274089b2cae9ac0abfdcc10af6b9176c6d814773c9b279e72f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76283,26 +76283,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-aldabra-giant-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2089312,
-      "sha256": "f37a01cd2fa7e342aa2ab318683755d2efa8de7c182306957c447328d151bb4f"
+      "bytes": 2089024,
+      "sha256": "d0d8e35622f9b0f545c11ea131708b2af705b8cb34b682b093251e4c00698f2c"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-aldabra-giant-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1031088,
-      "sha256": "dcc319840dc14f78bf0b8eb2feed64f0bffaf804270ee9e8906f3f4023154d74"
+      "bytes": 1030432,
+      "sha256": "407d190f8e1fe6f0e9c401f7823a0fdfe8ca4ca4b65b1f9f604a61bc92f9b36f"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-aldabra-giant-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 502464,
-      "sha256": "2cc7cd1c24271bed1314463862343af7055cbc0ca682d7827c2c90ea458bc833"
+      "bytes": 499220,
+      "sha256": "48b3f71a779ec9fd0632668e09fe160ea1af32f77fdee5d759a70d67c5e17a9c"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76323,26 +76323,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-aldabra-giant-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2133404,
-      "sha256": "aeb3aa11116fa671f5d0cb0992c8145d98642d68b5909d8406c9e5e2f7042ec8"
+      "bytes": 2133352,
+      "sha256": "d9c72282acb65f91358c1743aed87aa6a91dc4475d2c8c12379c065cfcc59743"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-aldabra-giant-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1038616,
-      "sha256": "cc273955425a314c67cba1e09d85cb2a09b15c0019de738c5b8926943ae399cf"
+      "bytes": 1038020,
+      "sha256": "52920c2c028b20f9c05e0db490d33350e6fc56daeea3c8bfde3d253e84e6827b"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-aldabra-giant-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 502972,
-      "sha256": "c7d7eb4b2ac5797b6b03812e20868121ffdebb2a08599ac38d433c2e3b5ee456"
+      "bytes": 499648,
+      "sha256": "7d9dc048c9ca51e423898b8db3f495ed5247886c069df9af4bb9fc7f9a413a29"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76380,26 +76380,26 @@
      {
       "level": 0,
       "path": "models/reptile/gopher-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2149372,
-      "sha256": "786a3617dc6bf445b323f05c8774b45258ba715351a86340f1d45761b442ca65"
+      "bytes": 2149460,
+      "sha256": "c9fa7f920153751c69a9018cee5f9f4c8de779506cdec6e9c031205ca37aad72"
      },
      {
       "level": 1,
       "path": "models/reptile/gopher-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1044548,
-      "sha256": "c7d68159121dd2d1e304b4a6d19fd97f3468dbd89036a41310a642b7d5596d96"
+      "bytes": 1043952,
+      "sha256": "2b7f2ca939c4b97b74aba86e1b76925873b7b7bb4555d09ea18121a1f7a9f214"
      },
      {
       "level": 2,
       "path": "models/reptile/gopher-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 506040,
-      "sha256": "e13a0514bcdc4cbac2a85afcc20e50515a9c6798ac665b68edbfc05c50928e36"
+      "bytes": 502696,
+      "sha256": "a2167350bc43ace0994cc2657f44f55312b3366c6c148bf32c501f4bbf302dd9"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76459,26 +76459,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-gopher-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2098456,
-      "sha256": "b7fae0f3cb52e87bef34a8864cb54e4ad2568756c980e0d782cdcf0911259c3c"
+      "bytes": 2099096,
+      "sha256": "91a62b6c5e27d6cad62079b22af9c0903f9bac4e7b3a367e4588605d4ca7c7ea"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-gopher-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1038644,
-      "sha256": "8baa3d1a2b485c10a277cd69a85a82a7b5d7ed6a60160af1e1b4456743c1c2a2"
+      "bytes": 1038540,
+      "sha256": "821b6d8f1f10b435e7e73887574dfef37e3a6ac767a308fe0318748e39579db4"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-gopher-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 509296,
-      "sha256": "6dd5b5e06941a17bf24712f94534608cafba7acfec89ed1e0740a3f1adb5c27f"
+      "bytes": 506228,
+      "sha256": "6640e3f8efd8c0138442bc92b8e011ea035a7c040997ae157c5eeeafd9b8e491"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76499,26 +76499,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-gopher-tortoise.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2129936,
-      "sha256": "d0b6eec5e7424772b143fb53de4854f0447dccf72eb3367a2ac3eaee24426ade"
+      "bytes": 2129312,
+      "sha256": "1021cf8a148a3293ddfb5a8c6f5ab9b992d0bcde266bf6e72a1076ded161f9ba"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-gopher-tortoise.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1043628,
-      "sha256": "4d7e32021d45f4ca80a282fd17bf04e2e2167fa685d9217d9bd1b94c756a8aa3"
+      "bytes": 1042748,
+      "sha256": "3cdbe8669b66f5988e7383fc93af67edc09bef2054a20f93bd3189c909ee1710"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-gopher-tortoise.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 508884,
-      "sha256": "29003003fed4924ae4e9ad717432929ceda3e04baae676da3ea2c95c35eede49"
+      "bytes": 505272,
+      "sha256": "8d4920c0ff8c996e6c3a31813c3bbb8ab4f1eb58a1b04a37fdd15cead06fa73f"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76556,26 +76556,26 @@
      {
       "level": 0,
       "path": "models/reptile/eastern-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2193696,
-      "sha256": "808cfd6fba27944ccaea455fa5f00442fb07d95e9eed2e5b714979b1cd5bf0f3"
+      "bytes": 2193924,
+      "sha256": "0bc7022fb132734a8f7bb154e37151ef944d9c487f6ab0e5d8373c7deeca0b16"
      },
      {
       "level": 1,
       "path": "models/reptile/eastern-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1090052,
-      "sha256": "b89d729e03cfd7bceb26f015e4723bbe30b760acc697543e3c0d57034f74c341"
+      "bytes": 1089404,
+      "sha256": "353679134de00e4278ac8697ca85f26b0102271153965fc39cdb8465977fdb67"
      },
      {
       "level": 2,
       "path": "models/reptile/eastern-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 535852,
-      "sha256": "082b6c99ab87b8a1f5ab36775fcf89ce62b61f2ed5290be62bd4c25a5644e490"
+      "bytes": 532612,
+      "sha256": "2fcce955df96a030f04a042bed962616abcd8e63f754b61ed772d58914678d47"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76635,26 +76635,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-eastern-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 1996824,
-      "sha256": "9a0e129d96145b9f6a4c550e8517254e50e3633b0945409cc060b8145199e426"
+      "bytes": 1996748,
+      "sha256": "e87004e07adfe46794b347fb38bc6e7a4ff8fc7e54fcf9f9833916edb598bb1c"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-eastern-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 995716,
-      "sha256": "43e2b99705b2cc7d2716788cee46b1651ae7c2e7243f38db63b9896ff6ecfa96"
+      "bytes": 994988,
+      "sha256": "ce8a583f67d23bc01d569f6191818222a9c74f115f640a737e84c4ce5fdaad0d"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-eastern-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 487140,
-      "sha256": "2f8051017a947c709f416c61ca334354a58c37e747786224e0f0535d0cbaa7d0"
+      "bytes": 483840,
+      "sha256": "b292c70faecea219f6bfc4d16dee5d90aac6f1d336cf3639c23fdd1e4d3375c5"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76675,26 +76675,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-eastern-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2126792,
-      "sha256": "175eee62b8e7002844f2360e14d0083d49aa788c02419b9bd4808b6f9160762f"
+      "bytes": 2126848,
+      "sha256": "c0519e99588c784b8cf6b88a3b3d25aa95184a492f505f98793d6f67664ee3b0"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-eastern-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1056720,
-      "sha256": "e80d005652e9e3b3515f80496c6208a7b7310b7c579f05fa0779bc18cdda3a02"
+      "bytes": 1056004,
+      "sha256": "1a1e0353e4b44c9cea0f0927e65c66c8c55f006ce6957a34ef3d24a466f92825"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-eastern-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 518648,
-      "sha256": "d6a78b240954a86eb2f3ee89b3b3e8c0acde329ab91ea7b1724d36c5c0caaf2e"
+      "bytes": 515304,
+      "sha256": "d13108dbf0515355033a1e9eb556660b29f74bf4759d1644788cd01839b2559e"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76732,26 +76732,26 @@
      {
       "level": 0,
       "path": "models/reptile/ornate-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2237872,
-      "sha256": "ecce1c47effa8c6a8ada34c9405b152df54d9b6ac9cc5bd69097bee91456c27d"
+      "bytes": 2237536,
+      "sha256": "4c112bd1e02cb9874cdfb28448d8b503368fa8be9bb0cb5e26db09788d208782"
      },
      {
       "level": 1,
       "path": "models/reptile/ornate-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1083080,
-      "sha256": "9fdff6f92536d46fcab906ae7a9fa08306d00f15f10fba8bef6884edec407108"
+      "bytes": 1082468,
+      "sha256": "852c82a8236d4e9e4359bec416d3f5161f0c41237abd208d3f2d8ecae83a8347"
      },
      {
       "level": 2,
       "path": "models/reptile/ornate-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 527400,
-      "sha256": "076f3cfd41bd22b48c9ae2eb4ec23aba3b92faad232a90e78e93727db7fb74dd"
+      "bytes": 524132,
+      "sha256": "6d4d89a91bb228319180a1dec505a299b96302f7e7f4ff355b37b107c573ade8"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76811,26 +76811,26 @@
      {
       "level": 0,
       "path": "models/stage/hatchling-ornate-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2158604,
-      "sha256": "4641adebde67f910375dcb13d197a6f36d6c8bc73228b30c222dc74725988d10"
+      "bytes": 2084780,
+      "sha256": "8becb3b9dbb187dd5046ce4ea823c304200a789630d5f10c835ce19f46ce87e2"
      },
      {
       "level": 1,
       "path": "models/stage/hatchling-ornate-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1068120,
-      "sha256": "bbb9c921e94f84a5ffff1d9dba5b4d9d12baf7ffd24d7c85ccfe4e8e23e9db61"
+      "bytes": 1030580,
+      "sha256": "57cb49d0f9294258ae44fc0fa3fa62ea64eb1952d2af71ee1382caac73fa68f7"
      },
      {
       "level": 2,
       "path": "models/stage/hatchling-ornate-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 524644,
-      "sha256": "cdefb6467283d539c1fcccbe37546587c574cf98a44eb8d89077260c76620746"
+      "bytes": 500712,
+      "sha256": "1fc025cc1c47e063f19cfe3f16e772b1c0f7b80c716f5c4939a1eb5027e63524"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",
@@ -76851,26 +76851,26 @@
      {
       "level": 0,
       "path": "models/stage/juvenile-ornate-box-turtle.lod0.glb",
-      "triangles": 31132,
+      "triangles": 31172,
       "textureBytes": 2433024,
-      "bytes": 2208448,
-      "sha256": "d73b7eac935e226c8b0785fba6fa8b1e7c4177b528b171fca6e8568e9d67f841"
+      "bytes": 2182772,
+      "sha256": "2b2709a4ecad521b0f6af3c3225af226e89182ec284d69956b380a902228a860"
      },
      {
       "level": 1,
       "path": "models/stage/juvenile-ornate-box-turtle.lod1.glb",
-      "triangles": 14810,
+      "triangles": 14818,
       "textureBytes": 967680,
-      "bytes": 1078516,
-      "sha256": "96d406638aee96b27cbc8148c1770980735db56bb005ad82c5786fdee19d7716"
+      "bytes": 1064924,
+      "sha256": "d259e7c63d027850678c28fd1f7948315dea0c4f4a9964caf9a73e6463b72b53"
      },
      {
       "level": 2,
       "path": "models/stage/juvenile-ornate-box-turtle.lod2.glb",
-      "triangles": 6150,
+      "triangles": 6094,
       "textureBytes": 499968,
-      "bytes": 526316,
-      "sha256": "2488e7dff89d929c91931ac7155dc1c14f29ee71dfdc9334b511e2145e732cb1"
+      "bytes": 516008,
+      "sha256": "fb9d35979360ae60313ccca40b8ffec3dcc8b4338f0eb5fc2348809b77096c28"
      }
     ],
     "credit": "Henry Luo · MIT for original work.",

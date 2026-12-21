@@ -5,7 +5,12 @@ const loader=new GLTFLoader();
 const root=new URL('../',import.meta.url);
 const assets=root.hostname==='henry-luo.github.io'
   ? 'https://raw.githubusercontent.com/henry-luo/polyanimal/main/' : root;
-export const address=asset=>new URL(asset.path,assets).href;
+export function address(asset) {
+  const url=new URL(asset.path,assets);
+  // Keep browser caches separate when a model is republished under its stable ID.
+  if(url.origin!==root.origin) url.searchParams.set('v',asset.sha256.slice(0,16));
+  return url.href;
+}
 
 export async function catalog() {
   const response=await fetch(new URL('data/models.json',root));
