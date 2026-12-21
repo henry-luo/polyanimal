@@ -34,7 +34,8 @@ export function categories(row) {
   const groups=[title(kind)+'s'];
   if(kind==='insect' && ['butterfly','moth'].includes(form)) groups.push('Butterflies and moths');
   if(kind==='insect' && ['beetle','ladybird'].includes(form)) groups.push('Beetles');
-  if(kind==='reptile') groups.push(form==='snake'?'Snakes':'Tortoises and turtles');
+  if(kind==='reptile') groups.push(form==='lizard'?'Lizards':form==='snake'?'Snakes':'Tortoises and turtles');
+  if(kind==='amphibian') groups.push(form==='toad'?'Toads':'Frogs');
   if(kind==='mollusc') groups.push(form==='snail'?'Snails':'Slugs and semi-slugs');
   return groups;
 }

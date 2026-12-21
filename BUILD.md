@@ -20,7 +20,7 @@ Run `npm ci` for the development dependencies. The browser tests and preview too
 
 For a focused render, pass model keys such as `node tools/preview.mjs monarch larva-monarch`. Get keys from the catalog’s variant records. The tool writes pixel counts to `preview.log` and images to `docs/cards/` and `docs/views/`.
 
-The reptile and mollusc exports include signed tangents for their normal maps. Their unused joint slots have zero indices and weights. Run `npm run test:all` to check every published GLB. The validator summary should show zero errors and an empty `filesByIssue` map.
+The reptile, amphibian and mollusc exports include signed tangents for their normal maps. Their unused joint slots have zero indices and weights. Run `npm run test:all` to check every published GLB. The validator summary should show zero errors and an empty `filesByIssue` map.
 
 ## Refresh from the authoring checkout
 
@@ -34,6 +34,6 @@ npm run test:all
 npm run test:browser
 ```
 
-The exporter follows the six allowed animal groups and their referenced variants. It verifies the keys against the Animal section of the World registry and checks all three source digests before a release. Shared assets are stored once. It copies no photo archives, local review sheets or generator source. It rejects unexpected keys, external buffers and stale model files. After a failed sync, correct the input and rerun it before committing. Review any new third-party credits and changes to the catalog totals in the README.
+The exporter follows the seven allowed animal groups and their referenced variants. It verifies the keys against the Animal section of the World registry and checks all three source digests before a release. Shared assets are stored once. It copies no photo archives, local review sheets or generator source. It rejects unexpected keys, external buffers and stale model files. After a failed sync, correct the input and rerun it before committing. Review any new third-party credits and changes to the catalog totals in the README.
 
 The [sync record](sync.json) identifies the source inventories by digest. Each published GLB has the same hash as the file in the source inventory. The [model catalog](docs/data/models.json) also records the species-specific scale to use when multiple stages share a file.

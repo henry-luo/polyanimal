@@ -7,7 +7,7 @@ import struct
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = {'insect', 'arachnid', 'myriapod', 'mollusc', 'reptile', 'crustacean'}
+GROUPS = {'insect', 'arachnid', 'myriapod', 'mollusc', 'reptile', 'amphibian', 'crustacean'}
 OMIT = {'bird', 'mammal'}
 ORIGINAL = 'Henry Luo · MIT for original work.'
 COPY = ('length', 'form', 'detail', 'scale', 'dimensionsMM', 'basis', 'clips', 'web')
@@ -73,6 +73,8 @@ def main(source):
                 if key.startswith('animal:') and entry['kind'] not in OMIT}
     snail = read(animal/'tools/mollusca/sources.json')
     reptile = read(animal/'tools/reptiles/sources.json')
+    herps = read(animal/'tools/herps/sources.json')
+    development = read(animal/'tools/herps/development.json')
     excluded = {m['sha256'] for row in catalog if row['kind'] in OMIT for m in row['levels']}
     assets, inventory, rows = {}, {}, []
     def export(item, key, kind):
@@ -121,6 +123,8 @@ def main(source):
                 check(item['kind'] == kind, key)
             model = export(item, key, 'stage' if stage else kind)
             check(label not in row['variants'], label)
+            if stage and ident in herps:
+                model['references'] = [p['page'] for p in development[ident].get(label, [])]
             row['variants'][label] = {**model, **{k:item[k] for k in COPY if k in item}}
         add('adult', entry)
         for worker in entry.get('workers', []):
@@ -134,10 +138,11 @@ def main(source):
             if 'clutch' in item:
                 add('clutch', item['clutch'], True)
         refs = animal / 'previews/review/species' / ident / 'references.json'
-        links = [photo['page'] for photo in (snail.get(entry['scientific']) or reptile.get(ident, {})).get('photos', [])]
+        links = [photo['page'] for photo in (snail.get(entry['scientific']) or reptile.get(ident) or herps.get(ident, {})).get('photos', [])]
         if refs.is_file():
             links.extend(ref.get('src','') for ref in read(refs) if ref.get('stage') == 'adult')
-        row['photos'] = list(dict.fromkeys(url for url in links if url.startswith('https://')))[:5]
+        photos = list(dict.fromkeys(url for url in links if url.startswith('https://')))
+        row['photos'] = photos if ident in herps else photos[:5]
         rows.append(row)
     check(registry.keys() == assets.keys(), registry.keys() ^ assets.keys())
     check({str(p.relative_to(ROOT)) for p in (ROOT/'models').rglob('*.glb')} == inventory.keys(),

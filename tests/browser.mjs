@@ -79,6 +79,19 @@ await chrome(async (page,local)=>{
   await page.click('[data-level="2"]');
   await check('japanese-carpenter-ant-major',2);
   assert.equal(await text('#clips [aria-pressed=true]'),'Groom');
+  for(const [group,count] of [['Lizards',20],['Amphibians',30],['Toads',7],['Frogs',23]]) {
+    await page.select('#family',group);
+    assert.equal(await text('#total'),String(count));
+  }
+  await page.goto(url+'#american-bullfrog&stage=tadpole&lod=2');
+  await check('tadpole-american-bullfrog',2);
+  await page.select('#variant','adult');
+  await check('american-bullfrog',2);
+  assert((await text('#clips')).includes('Swim'));
+  await page.goto(url+'#common-toad&stage=froglet&lod=1');
+  await check('froglet-common-toad',1);
+  await page.goto(url+'#veiled-chameleon&lod=2');
+  await check('veiled-chameleon',2);
   await page.select('#family','Reptiles');
   assert.equal(await text('#total'),String(rows.filter(r=>r.kind==='reptile').length));
   await page.type('#query','Pantherophis guttatus');

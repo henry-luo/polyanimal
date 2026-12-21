@@ -33,6 +33,8 @@ Nine adult and worker ant variants use **Antscan** worker data by Julian Katzke,
 - The dragonfly, damselfly, honeybee and bumblebee use [CC0](https://creativecommons.org/publicdomain/zero/1.0/) photographs via iNaturalist. Their GLBs list the source images under `plates`.
 - [Three.js](https://github.com/mrdoob/three.js) © 2010–2026 three.js authors, [MIT](licenses/three.txt). The viewer bundles version 0.187.0 with OrbitControls, GLTFLoader and supporting modules. The interface and development tools adapt [PolyAqua](https://github.com/henry-luo/polyaqua) by Henry Luo, [MIT](LICENSE).
 
+The 20 lizards and 30 amphibians use original procedural geometry, textures, rigs and animations. Field photographs served as visual references. Some early-stage proportions are estimates.
+
 Reference links open the photographers’ pages. The photographers retain their rights. The repository contains model renders and the credited texture adaptations, with no separate collection of reference photographs.
 
-The current 557-entry catalog has no green sea turtle model. Homer Animal’s two green sea turtle photographs are reference-only and are not copied into PolyAnimal.
+The current 607-entry catalog has no green sea turtle model. Homer Animal’s two green sea turtle photographs are reference-only and are not copied into PolyAnimal.

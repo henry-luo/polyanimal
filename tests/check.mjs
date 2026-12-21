@@ -12,7 +12,7 @@ const sync=JSON.parse(readFileSync('sync.json'));
 assert.equal(hash(source),sync.catalog);
 assert.equal(rows.length,sync.species);
 assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
-const groups=new Set(['insect','arachnid','mollusc','reptile','myriapod','crustacean']);
+const groups=new Set(['insect','arachnid','mollusc','reptile','amphibian','myriapod','crustacean']);
 const inventory=new Map(), keys=new Set();
 for(const row of rows) {
   assert(groups.has(row.kind),row.id);
