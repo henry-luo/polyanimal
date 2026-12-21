@@ -22,6 +22,18 @@ For a focused render, pass model keys such as `node tools/preview.mjs monarch la
 
 The reptile, amphibian and mollusc exports include signed tangents for their normal maps. Their unused joint slots have zero indices and weights. Run `npm run test:all` to check every published GLB. The validator summary should show zero errors and an empty `filesByIssue` map.
 
+## Wiki
+
+The wiki in `docs/wiki/` is a set of static pages, one for each catalog entry, and a searchable index. Each page joins the catalog, a note in `docs/wiki/text/<id>.md` and a reference photo recorded in `docs/wiki/photos.json`. A note starts with `key: value` facts, such as `order`, `family`, `native`, `habitat`, `size`, `diet` and `status`, then a `---` line and the article in light Markdown: a lead paragraph, `## ` headings, `*italic*`, `**bold**`, `[text](url)` links and `[[id]]` links to other pages. Phylum and class follow from the entry's group unless the note names them.
+
+| Command | What it does |
+|---|---|
+| `node tools/wiki-photos.mjs` | Find a photo on Wikimedia Commons for each page without one, from the lead image of the English Wikipedia article for the `article` fact, the scientific name or the common name. Pass page IDs or `--refresh` to look them up again. |
+| `node tools/wiki.mjs` | Write the pages and the index, and remove the pages of entries no longer in the catalog |
+| `node tools/wiki.mjs --check` | List entries without a note or photo, and write nothing |
+
+To choose a photo by hand, add `photo: File:Name.jpg` to a note's facts, or `photo: none` to keep the page without one, then run both commands. The pages link to the photos on Wikimedia with their credits; the repository holds no copies. A page frames the viewer at `../?embed#id`, which hides the library, header and title. The page hash, such as `#stage=larva&lod=1`, selects the stage and level for the three views, the frame and the viewer link.
+
 ## Refresh from the authoring checkout
 
 The meshes, rigs and textures are authored separately. A complete authoring checkout includes the Animal catalogs, the World model registry and the GLBs to which they point. Work from a stable snapshot and run these commands in PolyAnimal.
@@ -30,10 +42,12 @@ The meshes, rigs and textures are authored separately. A complete authoring chec
 python3 tools/sync.py /path/to/authoring-checkout
 npm run pack:models
 node tools/preview.mjs
+node tools/wiki-photos.mjs
+node tools/wiki.mjs
 npm run test:all
 npm run test:browser
 ```
 
-The exporter follows the seven allowed animal groups and their referenced variants. It verifies the keys against the Animal section of the World registry and checks all three source digests before a release. Shared assets are stored once. It copies no photo archives, local review sheets or generator source. It rejects unexpected keys, external buffers and stale model files. After a failed sync, correct the input and rerun it before committing. Review any new third-party credits and changes to the catalog totals in the README.
+The exporter follows the seven allowed animal groups and their referenced variants. It verifies the keys against the Animal section of the World registry and checks all three source digests before a release. Shared assets are stored once. It copies no photo archives, local review sheets or generator source. It rejects unexpected keys, external buffers and stale model files. After a failed sync, correct the input and rerun it before committing. Review any new third-party credits and changes to the catalog totals in the README. Write a wiki note for each new entry and check that its photo shows the right animal.
 
 The [sync record](sync.json) identifies the source inventories by digest. Each published GLB has the same hash as the file in the source inventory. The [model catalog](docs/data/models.json) also records the species-specific scale to use when multiple stages share a file.

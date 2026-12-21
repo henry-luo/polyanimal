@@ -37,4 +37,6 @@ The 20 lizards and 30 amphibians use original procedural geometry, textures, rig
 
 Reference links open the photographers’ pages. The photographers retain their rights. The repository contains model renders and the credited texture adaptations, with no separate collection of reference photographs.
 
+The wiki pages show reference photos hosted on [Wikimedia Commons](https://commons.wikimedia.org). Each photo links to its Commons page and names its author and license under the image. The repository records only the file names and credits in `docs/wiki/photos.json`. The wiki text was written for PolyAnimal and is covered by the MIT license.
+
 The current 607-entry catalog has no green sea turtle model. Homer Animal’s two green sea turtle photographs are reference-only and are not copied into PolyAnimal.
